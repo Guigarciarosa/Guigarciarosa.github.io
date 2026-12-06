@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratório de tuning SQL</title>
+<meta name="description" content="Laboratório de performance de banco de dados que roda no navegador: 600 mil pedidos, planos de execução e índices medidos de verdade.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+<script src="../../assets/app.js"></script>
+<script src="../../assets/vendor/echarts.min.js"></script>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="../../"><span class="mono">GD</span>Guilherme Dias</a>
+  <nav class="nav-links">
+    <a href="#cenarios">Cenários</a>
+    <a href="#console">Console</a>
+    <a href="#monitor" class="hide-sm">Top SQL</a>
+    <a href="#bastidores" class="hide-sm">Como funciona</a>
+    <a href="../../docs.html?doc=laboratorio-sql" class="hide-sm">Docs</a>
+  </nav>
+  <button class="theme-btn" onclick="alternarTema()" aria-label="Alternar tema">◐</button>
+</div></header>
+
+<main>
+<section class="hero" style="padding-bottom:28px"><div class="wrap">
+  <div class="eyebrow">Projeto 02 · Administração de banco de dados</div>
+  <h1>Laboratório de<br>tuning SQL</h1>
+  <p class="lead">Um banco de dados de verdade rodando no seu navegador, com 600 mil pedidos e 60 mil clientes gerados na hora. Escolha um problema de performance clássico, veja o plano de execução, aplique a correção de DBA e meça a diferença.</p>
+  <div class="tags" style="margin-top:16px">
+    <span class="tag">SQL</span><span class="tag">SQLite</span><span class="tag">WebAssembly</span><span class="tag">Índices</span><span class="tag">Planos de execução</span><span class="tag">Web Worker</span><span class="tag">ECharts</span>
+  </div>
+  <p style="margin-top:16px"><span class="badge"><span class="led"></span><span id="status">carregando o motor…</span></span></p>
+  <div class="grid grid-4" style="margin-top:26px">
+    <div class="stat"><b id="k-pedidos">–</b><span>pedidos</span></div>
+    <div class="stat"><b id="k-clientes">–</b><span>clientes</span></div>
+    <div class="stat"><b id="k-bytes">–</b><span>tamanho do banco (em memória)</span></div>
+    <div class="stat"><b id="k-carga">–</b><span>para gerar a base no seu aparelho</span></div>
+  </div>
+</div></section>
+
+<section id="cenarios"><div class="wrap">
+  <h2>Sete problemas de performance, com correção medida</h2>
+  <p class="muted">Cada cenário começa da base sem índices, roda a consulta, aplica a correção e roda de novo. Os tempos são do seu aparelho.</p>
+  <div class="lab">
+    <div>
+      <div class="lista-cen" id="lista-cenarios"></div>
+      <button class="btn" id="rodar-todos" style="margin-top:12px;width:100%;justify-content:center" disabled>▶ Rodar todos</button>
+    </div>
+    <div class="card" id="cenario"></div>
+  </div>
+</div></section>
+
+<section id="resumo"><div class="wrap">
+  <h2>Antes e depois, lado a lado</h2>
+  <p class="muted">Tempo por execução em escala logarítmica: cada linha do eixo é 10 vezes a anterior.</p>
+  <div class="card" style="margin-top:18px">
+    <p class="small muted" id="resumo-vazio" style="margin:0">Clique em <b>Rodar todos</b> (ou rode cenários um a um) para montar o gráfico.</p>
+    <div id="ch-resumo" class="chart" hidden></div>
+  </div>
+</div></section>
+
+<section id="console"><div class="wrap">
+  <h2>Console SQL</h2>
+  <p class="muted">A base é sua: consulte, crie e apague índices, rode <code>ANALYZE</code>, altere dados. Ctrl+Enter executa. Para voltar ao início, <button class="btn" id="recarregar" style="padding:3px 10px;font-size:13px" disabled>gere a base de novo</button>.</p>
+  <div class="controls" style="margin-top:14px;margin-bottom:10px">
+    <select id="exemplos" aria-label="Consultas de exemplo"></select>
+    <button class="btn primary" id="executar" disabled>▶ Executar</button>
+  </div>
+  <textarea class="editor" id="editor" spellcheck="false" aria-label="Editor SQL"></textarea>
+  <div id="saida"></div>
+</div></section>
+
+<section id="monitor"><div class="wrap">
+  <h2>Top SQL da sessão</h2>
+  <p class="muted">Como a <code>V$SQL</code> do Oracle ou a <code>pg_stat_statements</code> do PostgreSQL: as consultas são agrupadas pelo SQL normalizado (literais viram <code>?</code>) e ordenadas pelo tempo total. É a primeira tela que um DBA abre quando "o banco está lento". Passe o mouse no SQL para ver o plano.</p>
+  <div class="table-wrap" id="topsql" style="max-height:420px;margin-top:14px"></div>
+  <h2 style="margin-top:40px">Dicionário de dados</h2>
+  <p class="muted">Tabelas e índices que existem agora na base (<span id="n-indices">–</span>). Muda conforme você roda cenários ou cria índices no console.</p>
+  <div class="table-wrap" id="dicionario" style="margin-top:14px"></div>
+</div></section>
+
+<section id="bastidores"><div class="wrap">
+  <h2>Como funciona</h2>
+  <div class="grid grid-3" style="margin-top:18px">
+    <div class="card"><div class="eyebrow">1 · Motor</div><h3>SQLite em WebAssembly</h3>
+      <p class="small muted" style="margin:0">O <a href="https://sql.js.org" target="_blank" rel="noopener">sql.js</a> é o SQLite compilado para WebAssembly. Ele roda num Web Worker, então a página continua respondendo enquanto o banco trabalha. Nada vai para servidor nenhum.</p></div>
+    <div class="card"><div class="eyebrow">2 · Massa de dados</div><h3>Gerada em SQL puro</h3>
+      <p class="small muted" style="margin:0">Clientes e pedidos saem de CTEs recursivas (<code>WITH RECURSIVE</code>) com distribuição realista: 84% dos pedidos entregues, 4% cancelados, ticket concentrado em valores baixos. Sem laço em JavaScript.</p></div>
+    <div class="card"><div class="eyebrow">3 · Medição</div><h3>Plano + cronômetro</h3>
+      <p class="small muted" style="margin:0">Cada consulta passa por <code>EXPLAIN QUERY PLAN</code> e é cronometrada várias vezes (mediana, ou média de um lote quando dura menos de 5 ms). O Top SQL usa o SQL normalizado do próprio SQLite.</p></div>
+  </div>
+  <p class="small muted" style="margin-top:18px">Os mesmos princípios valem para Oracle, PostgreSQL e SQL Server; muda o nome das operações no plano. Veja o <a href="../oracle-dba/">Projeto 03</a>, com Oracle Database de verdade. Código: <a href="https://github.com/Guigarciarosa/guigarciarosa.github.io/tree/main/projetos/laboratorio-sql" target="_blank" rel="noopener">projetos/laboratorio-sql</a>.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">© <span id="ano-atual"></span> Guilherme Dias · <a href="../../">voltar ao portfólio</a></div></footer>
+<script>document.getElementById("ano-atual").textContent = new Date().getFullYear();</script>
+<script src="lab.js"></script>
+</body>
+</html>

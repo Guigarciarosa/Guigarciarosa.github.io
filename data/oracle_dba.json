@@ -1,0 +1,1101 @@
+{
+ "gerado_em": "2026-12-06T14:07:02Z",
+ "duracao_s": 86.9,
+ "versao": "Oracle AI Database 26ai Free Release 23.26.4.0.0 - Develop, Learn, and Run for Free\nVersion 23.26.4.0.0",
+ "carga": {
+  "clientes": 3000,
+  "contas": 4000,
+  "lancamentos": 404000,
+  "particoes": 24,
+  "saldo_total": 27613846.35
+ },
+ "etapas": [
+  {
+   "nome": "Criando usuário e privilégios (SYS)",
+   "ms": 1049
+  },
+  {
+   "nome": "Criando schema, pacotes e carga",
+   "ms": 13026
+  },
+  {
+   "nome": "Rodando os testes do pkg_conta",
+   "ms": 269
+  },
+  {
+   "nome": "Medindo planos de execução (antes x depois)",
+   "ms": 6548
+  },
+  {
+   "nome": "Teste de concorrência (deadlock)",
+   "ms": 64388
+  },
+  {
+   "nome": "Check-up de DBA (SYSTEM)",
+   "ms": 1519
+  }
+ ],
+ "testes": [
+  {
+   "nome": "depósito soma no saldo",
+   "ok": true,
+   "msg": ""
+  },
+  {
+   "nome": "saque sem saldo é recusado",
+   "ok": true,
+   "msg": ""
+  },
+  {
+   "nome": "recusa gravada na auditoria (autonomous transaction)",
+   "ok": true,
+   "msg": ""
+  },
+  {
+   "nome": "transferência conserva o total",
+   "ok": true,
+   "msg": ""
+  },
+  {
+   "nome": "transferência gera débito e crédito com a mesma transação",
+   "ok": true,
+   "msg": ""
+  },
+  {
+   "nome": "transferência para a mesma conta é recusada",
+   "ok": true,
+   "msg": ""
+  },
+  {
+   "nome": "valores negativos, zero e com 3 casas são recusados",
+   "ok": true,
+   "msg": ""
+  },
+  {
+   "nome": "conta bloqueada não movimenta",
+   "ok": true,
+   "msg": ""
+  },
+  {
+   "nome": "trigger audita mudança de status",
+   "ok": true,
+   "msg": ""
+  },
+  {
+   "nome": "saque até o limite do cheque especial",
+   "ok": true,
+   "msg": ""
+  },
+  {
+   "nome": "saque além do limite é recusado",
+   "ok": true,
+   "msg": ""
+  },
+  {
+   "nome": "CHECK impede saldo abaixo do limite",
+   "ok": true,
+   "msg": ""
+  },
+  {
+   "nome": "extrato termina no saldo atual",
+   "ok": true,
+   "msg": ""
+  },
+  {
+   "nome": "conciliação sem divergências",
+   "ok": true,
+   "msg": ""
+  },
+  {
+   "nome": "partição mensal criada automaticamente",
+   "ok": true,
+   "msg": ""
+  }
+ ],
+ "planos": [
+  {
+   "id": "indice_local",
+   "titulo": "Extrato do mês: partition pruning + índice local",
+   "descricao": "Lançamentos de uma conta em um mês. Sem índice, o Oracle já lê só a partição do mês (PARTITION RANGE SINGLE), mas varre ela inteira. Com um índice LOCAL em (conta_id, data_hora), cada partição ganha seu pedaço do índice e a leitura vira um INDEX RANGE SCAN.",
+   "sql": "SELECT /*+ GATHER_PLAN_STATISTICS */ data_hora, tipo, valor, historico\n  FROM lancamentos\n WHERE conta_id = :conta\n   AND data_hora >= TIMESTAMP '2026-03-01 00:00:00'\n   AND data_hora <  TIMESTAMP '2026-04-01 00:00:00'\n ORDER BY data_hora",
+   "ddl_depois": [
+    "CREATE INDEX ix_lanc_conta_data ON lancamentos (conta_id, data_hora) LOCAL"
+   ],
+   "antes": {
+    "ms": 0.852,
+    "buffer_gets": 196,
+    "linhas": 6,
+    "plano": [
+     "SQL_ID  fbwj4wzwbk93w, child number 0",
+     "-------------------------------------",
+     "SELECT /*+ GATHER_PLAN_STATISTICS */ data_hora, tipo, valor, historico  ",
+     " FROM lancamentos  WHERE conta_id = :conta    AND data_hora >= ",
+     "TIMESTAMP '2026-03-01 00:00:00'    AND data_hora <  TIMESTAMP ",
+     "'2026-04-01 00:00:00'  ORDER BY data_hora",
+     " ",
+     "Plan hash value: 2406808533",
+     " ",
+     "----------------------------------------------------------------------------------------------------------------------------------------",
+     "| Id  | Operation              | Name        | Starts | E-Rows | Cost (%CPU)| A-Rows |   A-Time   | Buffers |  OMem |  1Mem | Used-Mem |",
+     "----------------------------------------------------------------------------------------------------------------------------------------",
+     "|   0 | SELECT STATEMENT       |             |      1 |        |   275 (100)|      6 |00:00:00.01 |     196 |       |       |          |",
+     "|   1 |  PARTITION RANGE SINGLE|             |      1 |      4 |   275   (1)|      6 |00:00:00.01 |     196 |       |       |          |",
+     "|   2 |   SORT ORDER BY        |             |      1 |      4 |   275   (1)|      6 |00:00:00.01 |     196 |  2048 |  2048 | 2048  (0)|",
+     "|*  3 |    TABLE ACCESS FULL   | LANCAMENTOS |      1 |      4 |   274   (0)|      6 |00:00:00.01 |     196 |       |       |          |",
+     "----------------------------------------------------------------------------------------------------------------------------------------",
+     " ",
+     "Predicate Information (identified by operation id):",
+     "---------------------------------------------------",
+     " ",
+     "   3 - filter(\"CONTA_ID\"=:CONTA)",
+     " "
+    ],
+    "operacoes": [
+     " SELECT STATEMENT",
+     "  PARTITION RANGE SINGLE",
+     "   SORT ORDER BY",
+     "    TABLE ACCESS FULL"
+    ]
+   },
+   "depois": {
+    "ms": 0.419,
+    "buffer_gets": 9,
+    "linhas": 6,
+    "plano": [
+     "SQL_ID  fbwj4wzwbk93w, child number 0",
+     "-------------------------------------",
+     "SELECT /*+ GATHER_PLAN_STATISTICS */ data_hora, tipo, valor, historico  ",
+     " FROM lancamentos  WHERE conta_id = :conta    AND data_hora >= ",
+     "TIMESTAMP '2026-03-01 00:00:00'    AND data_hora <  TIMESTAMP ",
+     "'2026-04-01 00:00:00'  ORDER BY data_hora",
+     " ",
+     "Plan hash value: 3538115815",
+     " ",
+     "--------------------------------------------------------------------------------------------------------------------------------",
+     "| Id  | Operation                          | Name               | Starts | E-Rows | Cost (%CPU)| A-Rows |   A-Time   | Buffers |",
+     "--------------------------------------------------------------------------------------------------------------------------------",
+     "|   0 | SELECT STATEMENT                   |                    |      1 |        |     7 (100)|      6 |00:00:00.01 |       9 |",
+     "|   1 |  PARTITION RANGE SINGLE            |                    |      1 |      4 |     7   (0)|      6 |00:00:00.01 |       9 |",
+     "|   2 |   TABLE ACCESS BY LOCAL INDEX ROWID| LANCAMENTOS        |      1 |      4 |     7   (0)|      6 |00:00:00.01 |       9 |",
+     "|*  3 |    INDEX RANGE SCAN                | IX_LANC_CONTA_DATA |      1 |      4 |     2   (0)|      6 |00:00:00.01 |       3 |",
+     "--------------------------------------------------------------------------------------------------------------------------------",
+     " ",
+     "Predicate Information (identified by operation id):",
+     "---------------------------------------------------",
+     " ",
+     "   3 - access(\"CONTA_ID\"=:CONTA AND \"DATA_HORA\">=TIMESTAMP' 2026-03-01 00:00:00.000000000' AND \"DATA_HORA\"<TIMESTAMP' ",
+     "              2026-04-01 00:00:00.000000000')",
+     " "
+    ],
+    "operacoes": [
+     " SELECT STATEMENT",
+     "  PARTITION RANGE SINGLE",
+     "   TABLE ACCESS BY LOCAL INDEX ROWID",
+     "    INDEX RANGE SCAN"
+    ]
+   }
+  },
+  {
+   "id": "pruning",
+   "titulo": "Função na chave de partição desliga o pruning",
+   "descricao": "O total de um mês. Com TO_CHAR(data_hora, 'YYYY-MM') o Oracle não consegue saber qual partição contém o mês e lê todas (PARTITION RANGE ALL). Reescrevendo como intervalo na coluna pura, ele lê uma só (PARTITION RANGE SINGLE).",
+   "sql": "SELECT /*+ GATHER_PLAN_STATISTICS */ count(*), sum(valor)\n  FROM lancamentos\n WHERE TO_CHAR(data_hora, 'YYYY-MM') = '2026-10'",
+   "sql_depois": "SELECT /*+ GATHER_PLAN_STATISTICS */ count(*), sum(valor)\n  FROM lancamentos\n WHERE data_hora >= TIMESTAMP '2026-10-01 00:00:00'\n   AND data_hora <  TIMESTAMP '2026-11-01 00:00:00'",
+   "antes": {
+    "ms": 55.722,
+    "buffer_gets": 7597,
+    "linhas": 1,
+    "plano": [
+     "SQL_ID  gwhvtwntzmdx6, child number 0",
+     "-------------------------------------",
+     "SELECT /*+ GATHER_PLAN_STATISTICS */ count(*), sum(valor)   FROM ",
+     "lancamentos  WHERE TO_CHAR(data_hora, 'YYYY-MM') = '2026-10'",
+     " ",
+     "Plan hash value: 2643208360",
+     " ",
+     "--------------------------------------------------------------------------------------------------------------------",
+     "| Id  | Operation            | Name        | Starts | E-Rows | Cost (%CPU)| A-Rows |   A-Time   | Buffers | Reads  |",
+     "--------------------------------------------------------------------------------------------------------------------",
+     "|   0 | SELECT STATEMENT     |             |      1 |        |  6557 (100)|      1 |00:00:00.08 |    7597 |   4208 |",
+     "|   1 |  SORT AGGREGATE      |             |      1 |      1 |            |      1 |00:00:00.08 |    7597 |   4208 |",
+     "|   2 |   PARTITION RANGE ALL|             |      1 |   4040 |  6557   (1)|  17890 |00:00:00.08 |    7597 |   4208 |",
+     "|*  3 |    TABLE ACCESS FULL | LANCAMENTOS |     25 |   4040 |  6557   (1)|  17890 |00:00:00.08 |    7597 |   4208 |",
+     "--------------------------------------------------------------------------------------------------------------------",
+     " ",
+     "Predicate Information (identified by operation id):",
+     "---------------------------------------------------",
+     " ",
+     "   3 - filter(TO_CHAR(INTERNAL_FUNCTION(\"DATA_HORA\"),'YYYY-MM')='2026-10')",
+     " "
+    ],
+    "operacoes": [
+     " SELECT STATEMENT",
+     "  SORT AGGREGATE",
+     "   PARTITION RANGE ALL",
+     "    TABLE ACCESS FULL"
+    ]
+   },
+   "depois": {
+    "ms": 0.648,
+    "buffer_gets": 196,
+    "linhas": 1,
+    "plano": [
+     "SQL_ID  b29tjxbybg1wb, child number 0",
+     "-------------------------------------",
+     "SELECT /*+ GATHER_PLAN_STATISTICS */ count(*), sum(valor)   FROM ",
+     "lancamentos  WHERE data_hora >= TIMESTAMP '2026-10-01 00:00:00'    AND ",
+     "data_hora <  TIMESTAMP '2026-11-01 00:00:00'",
+     " ",
+     "Plan hash value: 3553274",
+     " ",
+     "--------------------------------------------------------------------------------------------------------------",
+     "| Id  | Operation               | Name        | Starts | E-Rows | Cost (%CPU)| A-Rows |   A-Time   | Buffers |",
+     "--------------------------------------------------------------------------------------------------------------",
+     "|   0 | SELECT STATEMENT        |             |      1 |        |   274 (100)|      1 |00:00:00.01 |     196 |",
+     "|   1 |  SORT AGGREGATE         |             |      1 |      1 |            |      1 |00:00:00.01 |     196 |",
+     "|   2 |   PARTITION RANGE SINGLE|             |      1 |  17890 |   274   (0)|  17890 |00:00:00.01 |     196 |",
+     "|   3 |    TABLE ACCESS FULL    | LANCAMENTOS |      1 |  17890 |   274   (0)|  17890 |00:00:00.01 |     196 |",
+     "--------------------------------------------------------------------------------------------------------------",
+     " "
+    ],
+    "operacoes": [
+     " SELECT STATEMENT",
+     "  SORT AGGREGATE",
+     "   PARTITION RANGE SINGLE",
+     "    TABLE ACCESS FULL"
+    ]
+   }
+  }
+ ],
+ "concorrencia": {
+  "sem_ordem": {
+   "ok": 20,
+   "deadlocks": 20,
+   "outros_erros": 0,
+   "tentativas": 40,
+   "segundos": 63.46,
+   "tps": 0.3,
+   "soma_preservada": true
+  },
+  "com_ordem": {
+   "ok": 40,
+   "deadlocks": 0,
+   "outros_erros": 0,
+   "tentativas": 40,
+   "segundos": 0.45,
+   "tps": 88.0,
+   "soma_preservada": true
+  },
+  "pacote": {
+   "ok": 598,
+   "saldo_insuficiente": 2,
+   "erros": 0,
+   "sessoes": 4,
+   "segundos": 0.27,
+   "tps": 2202.5,
+   "divergencias": 0
+  }
+ },
+ "checkup": {
+  "versao": {
+   "titulo": "Versão do banco",
+   "colunas": [
+    "versao"
+   ],
+   "linhas": [
+    [
+     "Oracle AI Database 26ai Free Release 23.26.4.0.0 - Develop, Learn, and Run for Free\nVersion 23.26.4.0.0"
+    ]
+   ]
+  },
+  "parametros": {
+   "titulo": "Parâmetros de memória e limites",
+   "colunas": [
+    "parametro",
+    "valor"
+   ],
+   "linhas": [
+    [
+     "compatible",
+     "23.6.0"
+    ],
+    [
+     "db_block_size",
+     "8192"
+    ],
+    [
+     "open_cursors",
+     "300"
+    ],
+    [
+     "optimizer_mode",
+     "ALL_ROWS"
+    ],
+    [
+     "pga_aggregate_target",
+     "512M"
+    ],
+    [
+     "processes",
+     "200"
+    ],
+    [
+     "sga_target",
+     "0"
+    ],
+    [
+     "undo_retention",
+     "900"
+    ]
+   ]
+  },
+  "tablespaces": {
+   "titulo": "Ocupação dos tablespaces",
+   "colunas": [
+    "tablespace",
+    "tipo",
+    "usado_mb",
+    "max_mb",
+    "pct_usado"
+   ],
+   "linhas": [
+    [
+     "UNDOTBS1",
+     "UNDO",
+     367.1,
+     33554432,
+     0
+    ],
+    [
+     "SYSTEM",
+     "PERMANENT",
+     297.8,
+     51680.2,
+     0.58
+    ],
+    [
+     "SYSAUX",
+     "PERMANENT",
+     284.6,
+     51753.8,
+     0.55
+    ],
+    [
+     "USERS",
+     "PERMANENT",
+     215.8,
+     32768,
+     0.66
+    ],
+    [
+     "TEMP",
+     "TEMPORARY",
+     0,
+     32768,
+     0
+    ]
+   ]
+  },
+  "segmentos": {
+   "titulo": "Maiores segmentos do schema BANCO",
+   "colunas": [
+    "segmento",
+    "tipo",
+    "particoes",
+    "mb"
+   ],
+   "linhas": [
+    [
+     "LANCAMENTOS",
+     "TABLE PARTITION",
+     24,
+     192
+    ],
+    [
+     "IX_LANC_CONTA_DATA",
+     "INDEX PARTITION",
+     24,
+     14.4
+    ],
+    [
+     "PK_LANCAMENTOS",
+     "INDEX",
+     1,
+     8
+    ],
+    [
+     "UQ_CONTAS_NUMERO",
+     "INDEX",
+     1,
+     0.3
+    ],
+    [
+     "CONTAS",
+     "TABLE",
+     1,
+     0.3
+    ],
+    [
+     "CLIENTES",
+     "TABLE",
+     1,
+     0.2
+    ],
+    [
+     "PK_CLIENTES",
+     "INDEX",
+     1,
+     0.1
+    ],
+    [
+     "IX_CONTAS_CLIENTE",
+     "INDEX",
+     1,
+     0.1
+    ],
+    [
+     "PK_CONTAS",
+     "INDEX",
+     1,
+     0.1
+    ],
+    [
+     "UQ_CLIENTES_CPF",
+     "INDEX",
+     1,
+     0.1
+    ]
+   ]
+  },
+  "particoes": {
+   "titulo": "Partições de LANCAMENTOS (linhas e blocos por mês)",
+   "colunas": [
+    "particao",
+    "posicao",
+    "linhas",
+    "blocos",
+    "analisada_em"
+   ],
+   "linhas": [
+    [
+     "P_ANTES_2025",
+     1,
+     0,
+     0,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P898",
+     2,
+     20649,
+     1006,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P911",
+     3,
+     16052,
+     1006,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P904",
+     4,
+     17750,
+     1006,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P903",
+     5,
+     17229,
+     1006,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P900",
+     6,
+     18102,
+     1006,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P918",
+     7,
+     17264,
+     1006,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P920",
+     8,
+     17775,
+     1006,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P906",
+     9,
+     17935,
+     1006,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P902",
+     10,
+     17380,
+     1006,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P905",
+     11,
+     17835,
+     1006,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P909",
+     12,
+     17387,
+     1006,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P913",
+     13,
+     17633,
+     1006,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P908",
+     14,
+     17843,
+     1006,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P915",
+     15,
+     16001,
+     1006,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P912",
+     16,
+     17658,
+     1006,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P919",
+     17,
+     17338,
+     1006,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P899",
+     18,
+     17700,
+     1006,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P914",
+     19,
+     17294,
+     1006,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P907",
+     20,
+     17819,
+     1006,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P917",
+     21,
+     18059,
+     1006,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P901",
+     22,
+     17258,
+     1006,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P916",
+     23,
+     17890,
+     1006,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P910",
+     24,
+     16149,
+     1006,
+     "2026-12-06 14:05"
+    ],
+    [
+     "SYS_P921",
+     25,
+     0,
+     1006,
+     "2026-12-06 14:05"
+    ]
+   ]
+  },
+  "top_sql": {
+   "titulo": "Top SQL do schema por tempo total (V$SQL)",
+   "colunas": [
+    "sql_id",
+    "execucoes",
+    "tempo_total_ms",
+    "ms_por_exec",
+    "buffer_gets",
+    "gets_por_exec",
+    "linhas",
+    "sql_texto"
+   ],
+   "linhas": [
+    [
+     "bfup67tncw9tw",
+     80,
+     126817.2,
+     1585.216,
+     3004,
+     38,
+     60,
+     "DECLARE v_primeira NUMBER; v_segunda NUMBER; v_saldo NUMBER; v_tx NUMBER; BEGIN IF :ordenado = 1 THEN v_primeira := LEAST(:origem, :destino); v_segunda := GREAT"
+    ],
+    [
+     "11v8m0gxw5qxm",
+     160,
+     126759.2,
+     792.245,
+     1238,
+     8,
+     140,
+     "SELECT SALDO FROM CONTAS WHERE ID = :B1 FOR UPDATE"
+    ],
+    [
+     "35u07jx57nsuc",
+     1,
+     5387.2,
+     5387.22,
+     49238,
+     49238,
+     1,
+     "begin dbms_stats.gather_table_stats(:1,:2); end;"
+    ],
+    [
+     "bvdmhw24kxz4x",
+     23,
+     1135.1,
+     49.352,
+     1577,
+     69,
+     400001,
+     "select substrb(dump(val,16,0,64),1,240) ep, freq, cdn, ndv, (sum(pop) over()) popcnt, (sum(pop*freq) over()) popfreq, substrb(dump(max(val) over(),16,0,64),1,24"
+    ],
+    [
+     "98khxrtc4094b",
+     23,
+     771,
+     33.524,
+     4652,
+     202,
+     404000,
+     "select substrb(dump(val,16,0,64),1,240) ep, freq, cdn, ndv, (sum(pop) over()) popcnt, (sum(pop*freq) over()) popfreq, substrb(dump(max(val) over(),16,0,64),1,24"
+    ],
+    [
+     "gwhvtwntzmdx6",
+     8,
+     536.1,
+     67.018,
+     60787,
+     7598,
+     8,
+     "SELECT /*+ GATHER_PLAN_STATISTICS */ count(*), sum(valor) FROM lancamentos WHERE TO_CHAR(data_hora, 'YYYY-MM') = '2026-10'"
+    ],
+    [
+     "awu535m8yzdk5",
+     1,
+     339.5,
+     339.542,
+     1554,
+     1554,
+     1,
+     "select /*+ opt_param('_optimizer_use_auto_indexes' 'on') no_parallel_index(t, \"IX_LANC_CONTA_DATA\") dbms_stats cursor_sharing_exact use_weak_name_resl dynamic_s"
+    ],
+    [
+     "57matzq3943dh",
+     600,
+     324.7,
+     0.541,
+     20928,
+     35,
+     598,
+     "begin :retval := pkg_conta.transferir(:1,:2,:3); end;"
+    ],
+    [
+     "3ab8mur7b83fn",
+     23,
+     280.1,
+     12.176,
+     1553,
+     68,
+     23,
+     "select /*+ opt_param('_optimizer_use_auto_indexes' 'on') no_parallel_index(t, \"IX_LANC_CONTA_DATA\") dbms_stats cursor_sharing_exact use_weak_name_resl dynamic_s"
+    ],
+    [
+     "5c1q5kyt7j3tv",
+     24,
+     240.2,
+     10.01,
+     4692,
+     196,
+     24,
+     "/* SQL Analyze(0) */ select /*+ full(t) no_parallel(t) no_parallel_index(t) dbms_stats cursor_sharing_exact use_weak_name_resl dynamic_sampling(0) no_monitoring"
+    ],
+    [
+     "a77hcjcurn68y",
+     1,
+     225.5,
+     225.467,
+     31972,
+     31972,
+     1,
+     "DECLARE a NUMBER; b NUMBER; tx NUMBER; v NUMBER; n NUMBER; total_antes NUMBER; erro NUMBER; PROCEDURE ok(p_nome VARCHAR2) IS BEGIN DBMS_OUTPUT.PUT_LINE('OK|' ||"
+    ],
+    [
+     "cat6g8ngvj18v",
+     1,
+     209.4,
+     209.391,
+     7597,
+     7597,
+     1,
+     "/* SQL Analyze(0) */ select /*+ full(t) no_parallel(t) no_parallel_index(t) dbms_stats cursor_sharing_exact use_weak_name_resl dynamic_sampling(0) no_monitoring"
+    ]
+   ]
+  },
+  "esperas": {
+   "titulo": "Principais eventos de espera (fora os ociosos)",
+   "colunas": [
+    "evento",
+    "classe",
+    "esperas",
+    "tempo_ms"
+   ],
+   "linhas": [
+    [
+     "enq: TX - row lock contention",
+     "Application",
+     128,
+     123597
+    ],
+    [
+     "log file switch (checkpoint incomplete)",
+     "Configuration",
+     23,
+     1921
+    ],
+    [
+     "log file switch completion",
+     "Configuration",
+     26,
+     376
+    ],
+    [
+     "log file sync",
+     "Commit",
+     704,
+     276
+    ],
+    [
+     "direct path write",
+     "User I/O",
+     433,
+     103
+    ],
+    [
+     "direct path read",
+     "User I/O",
+     1438,
+     81
+    ],
+    [
+     "direct path sync",
+     "User I/O",
+     7,
+     75
+    ],
+    [
+     "enq: KO - fast object checkpoint",
+     "Application",
+     372,
+     61
+    ],
+    [
+     "enq: CR - block range reuse ckpt",
+     "Other",
+     121,
+     56
+    ],
+    [
+     "kksfbc child completion",
+     "Other",
+     1,
+     50
+    ]
+   ]
+  },
+  "indices": {
+   "titulo": "Índices do schema BANCO (altura, folhas e clustering factor)",
+   "colunas": [
+    "indice",
+    "tabela",
+    "unicidade",
+    "particionado",
+    "altura",
+    "folhas",
+    "clustering_factor",
+    "blocos_tabela",
+    "linhas_tabela",
+    "status"
+   ],
+   "linhas": [
+    [
+     "PK_AUDITORIA",
+     "AUDITORIA",
+     "UNIQUE",
+     "NO",
+     0,
+     1,
+     1,
+     5,
+     123,
+     "VALID"
+    ],
+    [
+     "PK_CLIENTES",
+     "CLIENTES",
+     "UNIQUE",
+     "NO",
+     1,
+     6,
+     20,
+     20,
+     3000,
+     "VALID"
+    ],
+    [
+     "UQ_CLIENTES_CPF",
+     "CLIENTES",
+     "UNIQUE",
+     "NO",
+     1,
+     9,
+     20,
+     20,
+     3000,
+     "VALID"
+    ],
+    [
+     "IX_CONTAS_CLIENTE",
+     "CONTAS",
+     "NONUNIQUE",
+     "NO",
+     1,
+     10,
+     2014,
+     28,
+     4000,
+     "VALID"
+    ],
+    [
+     "PK_CONTAS",
+     "CONTAS",
+     "UNIQUE",
+     "NO",
+     1,
+     7,
+     27,
+     28,
+     4000,
+     "VALID"
+    ],
+    [
+     "UQ_CONTAS_NUMERO",
+     "CONTAS",
+     "UNIQUE",
+     "NO",
+     1,
+     24,
+     324,
+     28,
+     4000,
+     "VALID"
+    ],
+    [
+     "IX_LANC_CONTA_DATA",
+     "LANCAMENTOS",
+     "NONUNIQUE",
+     "YES",
+     1,
+     1530,
+     401010,
+     24144,
+     404000,
+     "N/A"
+    ],
+    [
+     "PK_LANCAMENTOS",
+     "LANCAMENTOS",
+     "UNIQUE",
+     "NO",
+     2,
+     959,
+     382757,
+     24144,
+     404000,
+     "VALID"
+    ]
+   ]
+  },
+  "fk_sem_indice": {
+   "titulo": "Chaves estrangeiras sem índice (risco de lock de tabela)",
+   "colunas": [
+    "tabela",
+    "fk",
+    "coluna"
+   ],
+   "linhas": []
+  },
+  "estatisticas": {
+   "titulo": "Estatísticas das tabelas (desatualizadas?)",
+   "colunas": [
+    "tabela",
+    "linhas",
+    "blocos",
+    "analisada_em",
+    "desatualizada"
+   ],
+   "linhas": [
+    [
+     "AUDITORIA",
+     123,
+     5,
+     "2026-12-06 14:05",
+     "NO"
+    ],
+    [
+     "CLIENTES",
+     3000,
+     20,
+     "2026-12-06 14:05",
+     "NO"
+    ],
+    [
+     "CONTAS",
+     4000,
+     28,
+     "2026-12-06 14:05",
+     "YES"
+    ],
+    [
+     "LANCAMENTOS",
+     404000,
+     24144,
+     "2026-12-06 14:05",
+     "NO"
+    ]
+   ]
+  },
+  "invalidos": {
+   "titulo": "Objetos inválidos",
+   "colunas": [
+    "dono",
+    "tipo",
+    "objeto"
+   ],
+   "linhas": []
+  },
+  "objetos": {
+   "titulo": "Objetos do schema por tipo",
+   "colunas": [
+    "tipo",
+    "quantidade"
+   ],
+   "linhas": [
+    [
+     "INDEX PARTITION",
+     25
+    ],
+    [
+     "TABLE PARTITION",
+     25
+    ],
+    [
+     "INDEX",
+     8
+    ],
+    [
+     "SEQUENCE",
+     5
+    ],
+    [
+     "TABLE",
+     4
+    ],
+    [
+     "TYPE",
+     2
+    ],
+    [
+     "PACKAGE BODY",
+     2
+    ],
+    [
+     "PACKAGE",
+     2
+    ],
+    [
+     "TRIGGER",
+     1
+    ]
+   ]
+  },
+  "auditoria": {
+   "titulo": "Eventos de auditoria gravados",
+   "colunas": [
+    "evento",
+    "quantidade"
+   ],
+   "linhas": [
+    [
+     "LIMITE",
+     123
+    ],
+    [
+     "SALDO_INSUFICIENTE",
+     4
+    ],
+    [
+     "STATUS",
+     1
+    ]
+   ]
+  }
+ }
+}

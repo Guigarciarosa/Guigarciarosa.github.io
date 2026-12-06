@@ -1,0 +1,40 @@
+# Sobe um Oracle Database Free de verdade, monta o schema, roda os testes PL/SQL,
+# mede os planos e a concorrência e publica o relatório JSON como artefato.
+name: Oracle DBA
+
+on:
+  push:
+    paths: ["engenharia/oracle-dba/**", ".github/workflows/oracle-dba.yml"]
+  pull_request:
+    paths: ["engenharia/oracle-dba/**", ".github/workflows/oracle-dba.yml"]
+  workflow_dispatch:
+
+jobs:
+  oracle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      oracle:
+        image: gvenzl/oracle-free:23-slim-faststart
+        env:
+          ORACLE_PASSWORD: Oracle_123
+        ports: ["1521:1521"]
+        options: >-
+          --health-cmd healthcheck.sh --health-interval 10s --health-timeout 5s --health-retries 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r engenharia/oracle-dba/requirements.txt
+      - name: Montar banco, testar e gerar relatório
+        working-directory: engenharia/oracle-dba
+        env:
+          ORACLE_DSN: localhost:1521/FREEPDB1
+          ORACLE_PWD: Oracle_123
+          SAIDA: ${{ runner.temp }}/oracle_dba.json
+        run: python executar.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: oracle_dba
+          path: ${{ runner.temp }}/oracle_dba.json
