@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conta corrente no Oracle Database</title>
+<meta name="description" content="Projeto Oracle Database: schema particionado, regras em PL/SQL, testes automatizados, planos de execução, teste de deadlock e check-up de DBA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+<script src="../../assets/app.js"></script>
+<script src="../../assets/logos.js"></script>
+<script src="../../assets/vendor/echarts.min.js"></script>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="../../"><span class="mono">GD</span>Guilherme Dias</a>
+  <nav class="nav-links">
+    <a href="#testes" class="hide-sm">Testes</a>
+    <a href="#planos">Planos</a>
+    <a href="#concorrencia" class="hide-sm">Deadlock</a>
+    <a href="#checkup">Check-up</a>
+    <a href="#codigo">Código</a>
+    <a href="../../docs.html?doc=oracle-dba" class="hide-sm">Docs</a>
+  </nav>
+  <button class="theme-btn" onclick="alternarTema()" aria-label="Alternar tema">◐</button>
+</div></header>
+
+<main>
+<section class="hero" style="padding-bottom:28px"><div class="wrap hero-grid">
+  <div>
+    <div class="eyebrow">Projeto 03 · Oracle Database</div>
+    <h1>Conta corrente<br>no Oracle</h1>
+    <p class="lead">Um núcleo bancário pequeno, mas feito como em produção: tabela de lançamentos particionada por mês, regras de saldo e transferência em PL/SQL, auditoria que sobrevive ao rollback, testes automatizados e o check-up que um DBA roda antes de dizer que está tudo bem.</p>
+    <div class="tags" style="margin-top:16px">
+      <span class="tag">Oracle Database</span><span class="tag">PL/SQL</span><span class="tag">Particionamento</span><span class="tag">DBMS_XPLAN</span><span class="tag">Docker</span><span class="tag">Python</span><span class="tag">GitHub Actions</span>
+    </div>
+    <p style="margin-top:16px"><span class="badge"><span class="led"></span><span id="gerado">carregando…</span></span></p>
+  </div>
+  <div class="card" style="display:flex;flex-direction:column;align-items:center;gap:14px;padding:34px 22px">
+    <svg id="logo-oracle" viewBox="0 0 24 24" width="96" height="96" aria-label="Oracle" role="img"></svg>
+    <div class="small muted" style="text-align:center" id="versao">–</div>
+  </div>
+</div></section>
+
+<section style="padding-top:28px"><div class="wrap">
+  <div class="grid grid-4" id="kpis"></div>
+</div></section>
+
+<section id="arquitetura"><div class="wrap">
+  <h2>O que tem dentro</h2>
+  <p class="muted">Todo o código está no repositório e roda com um comando. O relatório desta página é o JSON que o script gera.</p>
+  <div class="flow" style="margin-top:20px">
+    <div class="card step"><div class="n">01 · schema</div><h3>Tabelas e regras no banco</h3>
+      <p class="small muted" style="margin:0"><code>CLIENTES</code>, <code>CONTAS</code>, <code>LANCAMENTOS</code> e <code>AUDITORIA</code>. Saldo nunca abaixo do limite garantido por <code>CHECK</code>; lançamentos com <code>PARTITION BY RANGE ... INTERVAL</code> mensal.</p></div>
+    <div class="card step"><div class="n">02 · PL/SQL</div><h3>Pacote <code>pkg_conta</code></h3>
+      <p class="small muted" style="margin:0">Depósito, saque e transferência com <code>SELECT ... FOR UPDATE WAIT</code>, exceções nomeadas, extrato <code>PIPELINED</code> com saldo corrido e conciliação.</p></div>
+    <div class="card step"><div class="n">03 · auditoria</div><h3>Transação autônoma</h3>
+      <p class="small muted" style="margin:0">Trigger audita mudança de status e limite; tentativas recusadas são gravadas com <code>PRAGMA AUTONOMOUS_TRANSACTION</code> e ficam mesmo após o <code>ROLLBACK</code>.</p></div>
+    <div class="card step"><div class="n">04 · operação</div><h3>Testes, planos e check-up</h3>
+      <p class="small muted" style="margin:0">Testes em PL/SQL, planos reais com <code>DBMS_XPLAN.DISPLAY_CURSOR</code>, teste de deadlock com sessões paralelas e consultas às views <code>DBA_*</code> e <code>V$</code>.</p></div>
+  </div>
+</div></section>
+
+<section id="testes"><div class="wrap">
+  <div class="grid grid-2">
+    <div>
+      <h2>Testes do pacote</h2>
+      <p class="muted">Um bloco PL/SQL com asserções: cada regra de negócio é exercitada contra o banco de verdade e o resultado volta pelo <code>DBMS_OUTPUT</code>. Tudo roda numa transação desfeita no final.</p>
+      <div class="card" style="margin-top:14px" id="lista-testes"></div>
+    </div>
+    <div>
+      <h2>Etapas da execução</h2>
+      <p class="muted">Quanto tempo cada fase levou na última execução do <code>executar.py</code>.</p>
+      <div class="card" style="margin-top:14px"><div id="ch-etapas" class="chart" style="height:300px"></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="planos"><div class="wrap">
+  <h2>Planos de execução: antes e depois</h2>
+  <p class="muted">Planos reais da última execução (<code>GATHER_PLAN_STATISTICS</code> + <code>DBMS_XPLAN.DISPLAY_CURSOR('ALLSTATS LAST')</code>). <b>Buffers</b> são os blocos lidos da memória: a medida de trabalho que um DBA olha primeiro, porque não depende da máquina.</p>
+  <div id="lista-planos"></div>
+</div></section>
+
+<section id="concorrencia"><div class="wrap">
+  <h2>Duas sessões, transferências cruzadas</h2>
+  <p class="muted">Sessão 1 transfere da conta A para a B enquanto a sessão 2 transfere da B para a A, 20 vezes cada. A única diferença entre as rodadas é a ordem em que as contas são travadas. Na ordem "natural" (origem primeiro), cada sessão segura uma conta e espera a outra: o Oracle detecta o ciclo e mata uma das duas com <code>ORA-00060</code>.</p>
+  <div class="grid grid-3" id="conc" style="margin-top:20px"></div>
+  <div class="licao">A regra está no <code>pkg_conta.transferir</code>: travar sempre a conta de menor id primeiro. Os deadlocks somem, a vazão sobe e a soma dos saldos continua a mesma nas duas rodadas.</div>
+</div></section>
+
+<section id="checkup"><div class="wrap">
+  <h2>Check-up de DBA</h2>
+  <p class="muted">Consultas do <code>dba/checkup.sql</code>, executadas como <code>SYSTEM</code> logo depois da carga e dos testes. Os números são desta execução.</p>
+  <div class="card" style="margin-top:18px">
+    <p class="chart-title">Lançamentos por partição mensal</p>
+    <p class="chart-sub">Cada mês é um segmento separado: consultas por período leem só a partição certa, e um mês antigo pode ser arquivado ou removido sem <code>DELETE</code>.</p>
+    <div id="ch-particoes" class="chart" style="height:280px"></div>
+  </div>
+  <div class="abas" id="abas-checkup" style="margin-top:22px"></div>
+  <p class="small muted" id="desc-checkup"></p>
+  <div class="table-wrap" id="tabela-checkup" style="max-height:460px"></div>
+</div></section>
+
+<section id="codigo"><div class="wrap">
+  <h2>Código</h2>
+  <p class="muted">Os arquivos abaixo são lidos direto do repositório (<a href="https://github.com/Guigarciarosa/guigarciarosa.github.io/tree/main/engenharia/oracle-dba" target="_blank" rel="noopener">engenharia/oracle-dba</a>).</p>
+  <div class="abas" id="abas-codigo" style="margin-top:16px"></div>
+  <pre class="sql codigo" id="codigo-fonte">Carregando…</pre>
+</div></section>
+
+<section id="rodar"><div class="wrap">
+  <h2>Como rodar</h2>
+  <p class="muted">Precisa de Docker e Python 3.10+. A imagem <code>gvenzl/oracle-free</code> traz o Oracle Database Free (gratuito para desenvolvimento) já criado.</p>
+<pre class="sql">cd engenharia/oracle-dba
+docker compose up -d                # Oracle Database Free na porta 1521 (só localhost)
+pip install -r requirements.txt     # driver python-oracledb (modo thin, sem Instant Client)
+python executar.py                  # schema + carga + testes + planos + deadlock + check-up
+                                    # → grava data/oracle_dba.json, que esta página lê</pre>
+  <p class="small muted">O mesmo script roda no GitHub Actions a cada mudança no projeto (<code>.github/workflows/oracle-dba.yml</code>), com o Oracle como <em>service container</em>.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">© <span id="ano-atual"></span> Guilherme Dias · <a href="../../">voltar ao portfólio</a> · Oracle e Java são marcas registradas da Oracle e/ou suas afiliadas.</div></footer>
+<script>document.getElementById("ano-atual").textContent = new Date().getFullYear();</script>
+<script src="oracle.js"></script>
+</body>
+</html>

@@ -1,23 +1,85 @@
 {
   "nome": "Guilherme Dias",
   "titulo": "Engenheiro e analista de dados",
-  "resumo": "Construo pipelines de dados de ponta a ponta: extraio de APIs e arquivos públicos, modelo em camadas (bronze, silver, gold) no Databricks e no Snowflake, testo a qualidade e entrego dashboards que qualquer pessoa entende.",
+  "resumo": "Construo pipelines de dados de ponta a ponta e cuido dos bancos que os sustentam: extraio de APIs e arquivos públicos, modelo em camadas (bronze, silver, gold) no Databricks e no Snowflake, administro e ajusto bancos Oracle, PostgreSQL e SQLite, testo a qualidade e entrego dashboards que qualquer pessoa entende.",
   "local": "Brasil",
   "links": {
     "github": "https://github.com/Guigarciarosa",
     "linkedin": ""
   },
   "areas": [
-    {"titulo": "Engenharia de dados", "texto": "Pipelines em Python e SQL, arquitetura medalhão, Delta Lake, cargas incrementais e testes de qualidade."},
-    {"titulo": "Analytics e BI", "texto": "Modelagem para consumo, métricas bem definidas e dashboards interativos, do BI tradicional ao web."},
-    {"titulo": "Cloud e plataformas", "texto": "Databricks, Snowflake, AWS e Google Cloud; containers com Docker e automação."}
+    {
+      "titulo": "Engenharia de dados",
+      "texto": "Pipelines em Python e SQL, arquitetura medalhão, Delta Lake, cargas incrementais e testes de qualidade."
+    },
+    {
+      "titulo": "Administração de bancos (DBA)",
+      "texto": "Oracle Database e PL/SQL, modelagem, índices e planos de execução, particionamento, auditoria e check-up de saúde do banco."
+    },
+    {
+      "titulo": "Analytics e BI",
+      "texto": "Modelagem para consumo, métricas bem definidas e dashboards interativos, do BI tradicional ao web."
+    },
+    {
+      "titulo": "Cloud e plataformas",
+      "texto": "Databricks, Snowflake, AWS e Google Cloud; containers com Docker e automação."
+    }
   ],
   "stack": [
-    {"grupo": "Linguagens", "itens": ["python", "sql", "pyspark"]},
-    {"grupo": "Plataformas de dados", "itens": ["databricks", "snowflake", "apachespark", "dbt", "duckdb", "postgresql"]},
-    {"grupo": "Cloud", "itens": ["amazonwebservices", "googlecloud", "googlebigquery"]},
-    {"grupo": "Orquestração e engenharia", "itens": ["apacheairflow", "docker", "git", "linux"]},
-    {"grupo": "Análise e visualização", "itens": ["pandas", "jupyter", "powerbi", "plotly", "streamlit"]}
+    {
+      "grupo": "Linguagens",
+      "itens": [
+        "python",
+        "sql",
+        "plsql",
+        "pyspark"
+      ]
+    },
+    {
+      "grupo": "Bancos de dados",
+      "itens": [
+        "oracle",
+        "postgresql",
+        "sqlite",
+        "duckdb"
+      ]
+    },
+    {
+      "grupo": "Plataformas de dados",
+      "itens": [
+        "databricks",
+        "snowflake",
+        "apachespark",
+        "dbt"
+      ]
+    },
+    {
+      "grupo": "Cloud",
+      "itens": [
+        "amazonwebservices",
+        "googlecloud",
+        "googlebigquery"
+      ]
+    },
+    {
+      "grupo": "Orquestração e engenharia",
+      "itens": [
+        "apacheairflow",
+        "docker",
+        "git",
+        "linux"
+      ]
+    },
+    {
+      "grupo": "Análise e visualização",
+      "itens": [
+        "pandas",
+        "jupyter",
+        "powerbi",
+        "plotly",
+        "streamlit"
+      ]
+    }
   ],
   "experiencia": [],
   "formacao": []

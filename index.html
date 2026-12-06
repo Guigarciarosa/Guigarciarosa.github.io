@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guilherme Dias · Dados</title>
-<meta name="description" content="Portfólio de Guilherme Dias: engenharia e análise de dados, Databricks, Snowflake, Python, SQL e dashboards interativos.">
+<meta name="description" content="Portfólio de Guilherme Dias: engenharia e análise de dados, administração de bancos Oracle, Databricks, Snowflake, Python, SQL e dashboards interativos.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
@@ -57,7 +57,7 @@
 <section id="projetos"><div class="wrap">
   <h2>Projetos</h2>
   <p class="muted">Cada projeto mostra o resultado, o código e os bastidores da ferramenta usada.</p>
-  <div class="grid grid-2" style="margin-top:22px">
+  <div class="grid grid-3" style="margin-top:22px">
     <a class="card project-card" href="projetos/poder-de-compra/">
       <div class="thumb" id="thumb-1"></div>
       <div class="eyebrow">Projeto 01 · Economia</div>
@@ -65,12 +65,20 @@
       <p class="muted small" style="margin:0">Quantos Big Macs, litros de gasolina e metros quadrados de aluguel em São Paulo um salário mínimo comprou em cada ano, de 1995 até hoje. Pipeline medalhão no Databricks com dados do BCB, ANP, FipeZAP, IPEA e The Economist.</p>
       <div class="tags"><span class="tag">Databricks</span><span class="tag">Delta Lake</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">ECharts</span></div>
     </a>
-    <div class="card project-card soon">
-      <div class="thumb placeholder">Em breve</div>
-      <div class="eyebrow">Projeto 02</div>
-      <h3>Próximo projeto</h3>
-      <p class="muted small" style="margin:0">Em construção.</p>
-    </div>
+    <a class="card project-card" href="projetos/laboratorio-sql/">
+      <div class="thumb" id="thumb-2"></div>
+      <div class="eyebrow">Projeto 02 · Administração de banco de dados</div>
+      <h3>Laboratório de tuning SQL</h3>
+      <p class="muted small" style="margin:0">Um banco de dados rodando no navegador, com 600 mil pedidos gerados na hora. Sete problemas clássicos de performance (índice em FK, ordem de colunas, função na coluna, índice de cobertura, paginação…) com plano de execução e tempo medidos antes e depois, console SQL e Top SQL da sessão.</p>
+      <div class="tags"><span class="tag">SQL</span><span class="tag">SQLite</span><span class="tag">WebAssembly</span><span class="tag">Índices</span><span class="tag">Planos de execução</span></div>
+    </a>
+    <a class="card project-card" href="projetos/oracle-dba/">
+      <div class="thumb" id="thumb-3"></div>
+      <div class="eyebrow">Projeto 03 · Oracle Database</div>
+      <h3>Conta corrente no Oracle</h3>
+      <p class="muted small" style="margin:0">Núcleo bancário em Oracle Database: lançamentos particionados por mês, regras em PL/SQL, auditoria com transação autônoma, testes automatizados, planos com DBMS_XPLAN, teste de deadlock e check-up de DBA. Roda em Docker e no GitHub Actions.</p>
+      <div class="tags"><span class="tag">Oracle Database</span><span class="tag">PL/SQL</span><span class="tag">Particionamento</span><span class="tag">Docker</span><span class="tag">GitHub Actions</span></div>
+    </a>
   </div>
 </div></section>
 </main>
@@ -91,6 +99,22 @@ fetch("data/poder_compra.json").then(r => r.json()).then(d => {
        <path d="${path}" fill="none" stroke="var(--series-1)" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
      </svg>`;
 });
+</script>
+<script>
+// miniaturas dos projetos de banco: barras antes x depois e partições mensais
+(function () {
+  const barras = (vals, cor, h = 170) => {
+    const w = 600, bw = w / vals.length, max = Math.max(...vals.map((v) => v[0]));
+    return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" width="100%" height="100%">` + vals.map((v, i) =>
+      v.map((x, j) => { const pad = bw * .15, larg = (bw - 2 * pad) / v.length;
+        return `<rect x="${i * bw + pad + j * larg}" y="${h - 12 - (h - 30) * x / max}" width="${larg * .92}" height="${(h - 30) * x / max}" rx="3" fill="${cor[j]}"/>`; }).join("")).join("") + "</svg>";
+  };
+  document.getElementById("thumb-2").innerHTML = barras([[26, .11], [266, 8.8], [169, 8.8], [9.7, 2.6], [17.5, 2.7], [6.6, .09], [4.5, .08]].map((v) => v.map((x) => Math.log10(x / .01))), ["var(--series-2)", "var(--series-3)"]);
+  fetch("data/oracle_dba.json").then((r) => r.json()).then((d) => {
+    const p = d.checkup.particoes.linhas.filter((l) => l[1] > 1).map((l) => [l[2]]);
+    document.getElementById("thumb-3").innerHTML = barras(p, ["#C74634"]);
+  });
+})();
 </script>
 </body>
 </html>

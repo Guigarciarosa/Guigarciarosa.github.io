@@ -1,6 +1,7 @@
 // Página inicial: monta "sobre", stack (logos) e experiência a partir de data/perfil.json
 const EXTRA = { sql: { t: "SQL", hex: "#336791", txt: "SQL" }, pyspark: { t: "PySpark", hex: "#E25A1C", ref: "apachespark" },
-  powerbi: { t: "Power BI", hex: "#F2C811", txt: "BI" } };
+  powerbi: { t: "Power BI", hex: "#F2C811", txt: "BI" },
+  plsql: { t: "PL/SQL", hex: "#C74634", txt: "PL/SQL" } };
 const lum = (hex) => { const n = parseInt(hex.slice(1), 16), c = [n >> 16, (n >> 8) & 255, n & 255].map(v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }); return .2126 * c[0] + .7152 * c[1] + .0722 * c[2]; };
 
 function tile(slug) {
@@ -23,6 +24,6 @@ fetch("data/perfil.json").then(r => r.json()).then(p => {
   const xp = document.getElementById("xp");
   if (p.experiencia.length) xp.innerHTML = p.experiencia.map(e => `<div class="xp"><div class="when">${e.periodo}</div><div><b>${e.cargo}</b> · ${e.empresa}<p class="small muted" style="margin:4px 0 0">${e.texto || ""}</p></div></div>`).join("");
   else document.getElementById("sec-xp").remove();
-  document.getElementById("hero-logos").innerHTML = ["python", "databricks", "snowflake", "amazonwebservices", "googlecloud", "apachespark"].map(tile).join("");
+  document.getElementById("hero-logos").innerHTML = ["python", "oracle", "databricks", "snowflake", "amazonwebservices", "apachespark"].map(tile).join("");
 });
 document.getElementById("ano-atual").textContent = new Date().getFullYear();

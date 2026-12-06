@@ -1,0 +1,21 @@
+# Oracle AI Database Free (23ai/26ai) em container, imagem mantida por Gerald Venzl (gvenzl/oracle-free).
+# A variante "faststart" já vem com o banco criado: sobe em segundos.
+services:
+  oracle:
+    image: gvenzl/oracle-free:23-slim-faststart
+    container_name: oracle-dba
+    environment:
+      ORACLE_PASSWORD: ${ORACLE_PWD:-Oracle_123}   # senha de SYS e SYSTEM
+    ports:
+      - "127.0.0.1:1521:1521"                        # só na máquina local
+    volumes:
+      - oracle-dados:/opt/oracle/oradata
+    healthcheck:
+      test: ["CMD", "healthcheck.sh"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 20s
+
+volumes:
+  oracle-dados:
