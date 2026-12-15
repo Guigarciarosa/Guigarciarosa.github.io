@@ -21,7 +21,8 @@ Promise.all([
   fetch("../../data/tecnicos_estrangeiros.json").then(r => r.json()),
   fetch("../../data/tecnicos_fotos.json").then(r => r.ok ? r.json() : {}).catch(() => ({})),
   fetch("textos.md").then(r => r.text()),
-]).then(([d, f, md]) => { D = d; FOTOS = f; TX = lerTextos(md); montar(); });
+  fetch("../../data/perfil.json").then(r => r.json()).catch(() => ({ links: {} })),
+]).then(([d, f, md, p]) => { D = d; FOTOS = f; TX = lerTextos(md); montar(); contato(p.links); });
 
 // ---------------------------------------------------------------- textos (textos.md)
 // Cada bloco "## chave" vira TX[chave]. Comentários <!-- --> são ignorados; {nome} recebe um valor calculado.
@@ -42,6 +43,20 @@ function t(chave, v = {}) {
   return /^- /.test(s) ? html.split(/\n(?=- )/).map(l => `<li>${l.replace(/^- /, "")}</li>`).join("") : html.replace(/\s*\n\s*/g, " ");
 }
 function aplicarTextos() { document.querySelectorAll("[data-t]").forEach(el => el.innerHTML = t(el.dataset.t)); }
+
+// ---------------------------------------------------------------- contato (data/perfil.json)
+// Cada botão só aparece se o campo estiver preenchido; sem nenhum, a seção some.
+function contato(l) {
+  const msg = encodeURIComponent(t("contato.mensagem"));
+  const zap = (l.whatsapp || "").replace(/\D/g, "");
+  const b = [];
+  if (zap) b.push(`<a class="btn primary" href="https://wa.me/${zap}?text=${msg}" target="_blank" rel="noopener">${t("contato.whatsapp")}</a>`);
+  if (l.email) b.push(`<a class="btn" href="mailto:${l.email}?subject=${encodeURIComponent(document.title)}&body=${msg}">${t("contato.email")}</a>`);
+  if (l.linkedin) b.push(`<a class="btn" href="${l.linkedin}" target="_blank" rel="noopener">LinkedIn</a>`);
+  if (!b.length) return;
+  $("contato-botoes").innerHTML = b.join("");
+  $("contato").hidden = false;
+}
 
 // ---------------------------------------------------------------- fotos
 const esc = (s) => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));

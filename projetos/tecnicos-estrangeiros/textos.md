@@ -344,6 +344,22 @@ Créditos das fotos
 <!-- {n} = técnicos com foto -->
 As {n} fotos dos técnicos vêm da Wikimedia Commons, com licença livre, e foram recortadas em círculo. Quem não tem foto livre aparece com as iniciais. Autor e licença de cada uma:
 
+## contato.titulo
+Quer discutir esses números?
+
+## contato.texto
+Fiz este estudo sozinho, com dados públicos. Se você trabalha com futebol, imprensa ou dados e quer conversar sobre ele, fale comigo.
+
+## contato.whatsapp
+Falar no WhatsApp
+
+## contato.email
+Mandar e-mail
+
+## contato.mensagem
+<!-- texto que já vem escrito quando a pessoa abre o WhatsApp ou o e-mail -->
+Olá, Guilherme! Vi o estudo sobre técnicos estrangeiros no Brasileirão e queria conversar.
+
 ## rodape
 <!-- {ano} = ano atual -->
 © {ano} Guilherme Dias · Fontes: football-data.co.uk (resultados e odds), Wikipedia (trocas de técnico e títulos, CC BY-SA), Brasileirao_Dataset (súmulas), Transfermarkt (valor de mercado dos jogadores) e Wikimedia Commons (fotos). Série A de 2019 a 2026.

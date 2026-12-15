@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Técnicos estrangeiros no Brasileirão</title>
 <meta name="description" content="Técnico estrangeiro ganha mais ou só pega o melhor elenco? Todos os técnicos da Série A de 2019 a 2026, com força do elenco medida pelas odds de fechamento.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://guigarciarosa.github.io/projetos/tecnicos-estrangeiros/">
+<meta property="og:title" content="Técnico gringo ganha mais ou só pega o melhor time?">
+<meta property="og:description" content="Todos os técnicos da Série A de 2019 a 2026, jogo a jogo: 3.040 jogos, 35 taças, odds de fechamento e valor de elenco do Transfermarkt.">
+<meta property="og:image" content="https://guigarciarosa.github.io/projetos/tecnicos-estrangeiros/capa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/style.css">
@@ -54,6 +63,9 @@
   .av.g { width: 52px; height: 52px; font-size: 16px; margin: 0 0 8px; box-shadow: 0 0 0 2px var(--surface-1), 0 0 0 5px var(--av-cor, var(--border)); }
   .cmp-head span:not(:first-child) { display: flex; flex-direction: column; align-items: flex-end; }
   .filterbar .wrap > * { flex: none; white-space: nowrap; }   /* no celular a barra rola de lado em vez de espremer os botões */
+  .contato { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: space-between; }
+  .contato h2 { margin: 0; }
+  .contato .cta { display: flex; flex-wrap: wrap; gap: 10px; }
   details.creditos summary { cursor: pointer; font-weight: 600; }
   details.creditos ul { columns: 2 280px; padding-left: 18px; margin: 12px 0 0; }
   details.creditos li { break-inside: avoid; margin-bottom: 4px; }
@@ -255,6 +267,16 @@
   </details>
 </div></section>
 </main>
+
+<section id="contato" hidden><div class="wrap">
+  <div class="card contato">
+    <div>
+      <h2 data-t="contato.titulo"></h2>
+      <p class="muted" style="margin:6px 0 0" data-t="contato.texto"></p>
+    </div>
+    <div class="cta" id="contato-botoes"></div>
+  </div>
+</div></section>
 
 <footer><div class="wrap" id="rodape"></div></footer>
 
