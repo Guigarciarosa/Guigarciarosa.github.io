@@ -1,0 +1,1688 @@
+{{Infobox football league season
+|season = [[2016 in Brazilian football|2016]]
+|image = 2016 Campeonato Brasileiro Série A logo.png
+|pixels = 270px
+|caption = 
+|competition = [[Campeonato Brasileiro Série A]]
+|num_teams = 20
+|winners = [[Sociedade Esportiva Palmeiras|Palmeiras]] (9th title)
+|relegated = [[América Futebol Clube (MG)|América Mineiro]] <br> [[Santa Cruz Futebol Clube|Santa Cruz]] <br> [[Figueirense FC|Figueirense]] <br> [[Sport Club Internacional|Internacional]]
+|continentalcup1 = [[2017 Copa Libertadores|Libertadores]]
+|continentalcup1 qualifiers = 
+|continentalcup2 = [[2017 Copa Sudamericana|Sudamericana]]
+|continentalcup2 qualifiers = 
+|matches = 379
+|total goals = 912
+|league topscorer = [[Fred (footballer, born 1983)|Fred]]<br />[[Diego Souza (footballer, born 1985)|Diego Souza]]<br />[[William Pottker]]<br/>(14 goals)
+|best goalkeeper = [[Marcelo Grohe]]<br />(15 clean sheets)
+|biggest home win = [[São Paulo Futebol Clube|São Paulo]] 5–0 [[Santa Cruz Futebol Clube|Santa Cruz]]<br><small>(R38, 11 December)</small>
+|biggest away win = [[Associação Atlética Ponte Preta|Ponte Preta]] 0–4 [[Cruzeiro Esporte Clube|Cruzeiro]]<br><small>(R10, 22 June)</small>
+|highest scoring = [[Sport Club do Recife|Sport]] 4–4 [[Clube Atlético Mineiro|Atlético Mineiro]]<br><small>(R6, 5 June)</small><br/>[[Clube Atlético Mineiro|Atlético Mineiro]] 5–3 [[Botafogo de Futebol e Regatas|Botafogo]]<br><small>(R12, 30 June)</small><br />[[Sport Club do Recife|Sport]] 5–3 [[Santa Cruz Futebol Clube|Santa Cruz]]<br><small>(R24, 11 September)</small>
+|longest wins = 5 matches<br />[[Clube Atlético Mineiro|Atlético Mineiro]]<br />[[Botafogo de Futebol e Regatas|Botafogo]]
+|longest unbeaten = 15 matches<br />[[Sociedade Esportiva Palmeiras|Palmeiras]]
+|longest winless = 14 matches<br />[[Sport Club Internacional|Internacional]]
+|longest losses = 7 matches<br />[[América Futebol Clube (MG)|América Mineiro]]<br />[[Santa Cruz Futebol Clube|Santa Cruz]]
+|highest attendance = 54,996<br>[[São Paulo FC|São Paulo]] 2–2 [[Associação Chapecoense de Futebol|Chapecoense]]<br><small>(R17, 31 July)</small>
+|lowest attendance = 796<br>[[América Futebol Clube (MG)|América Mineiro]] 2–1 [[Coritiba Foot Ball Club|Coritiba]]<br><small>(R9, 18 June)</small>
+|attendance = 5,963,946
+|average attendance = 15,736
+|prevseason = [[2015 Campeonato Brasileiro Série A|2015]]
+|nextseason = [[2017 Campeonato Brasileiro Série A|2017]]
+|updated = 04:38, 29 December 2016 (UTC)
+}}
+The '''2016 {{Lang|pt|Campeonato Brasileiro Série A|italic=no}}''' was the 60th season of the [[Campeonato Brasileiro Série A|Série A]], the [[Brazilian football league system|top level of professional football in Brazil]], and the 14th edition in a double round-robin since its establishment in 2003. The season began on 15 May 2016 and ended on 11 December 2016. Fixtures for the 2016 season were announced on 25 April 2016.<ref>Veja - [http://veja.abril.com.br/esporte/brasileirao-2016-tera-mais-jogos-matinais-e-um-novo-horario-aos-sabados/ Brasileirão 2016 terá mais jogos matinais e um novo horário aos sábados]</ref> [[Sociedade Esportiva Palmeiras|Palmeiras]] won the title, their ninth overall.
+
+==Format and results==
+For the fourteenth consecutive season, the tournament was played in a [[Round-robin tournament|double round-robin]] system. The team with most points at the end of the season was declared champion. The bottom four teams were relegated and will play in the [[Campeonato Brasileiro Série B]] in the 2017 season.
+
+Atlético Mineiro and Chapecoense did not play their last match due to the [[LaMia Flight 2933|accident]] involving 71 deaths (including 19 Chapecoense players) on 28 November 2016. Due to a lack of squad depth, both teams decided to forfeit the game resulting in Chapecoense finishing 11th and Atlético Mineiro finishing 4th.<ref name=ESPN-1>{{cite web|url=http://www.espnfc.com/futebol-brasileiro/story/3009180/atletico-mineiro-say-they-wont-play-final-round-match-vs-chapecoense|title=Atletico Mineiro say they won't play final-round match vs. Chapecoense|author=ASSOCIATED PRESS|date=1 December 2016|publisher=ESPN|access-date=10 December 2016}}</ref> Match officials declared a double [[Walkover|W.O.]], as CBF refused to cancel the match.<ref name=CBF-UOL-1>{{cite web|url=https://esporte.uol.com.br/futebol/ultimas-noticias/2016/12/05/presidente-da-chape-diz-que-cbf-ja-cancelou-jogo-contra-o-atletico-mg.htm|title=Sem jogo: CBF confirma WO duplo em Chapecoense x Atlético-MG}}</ref>
+
+===International qualification===
+The Série A served as a qualifier to [[CONMEBOL]]'s [[2017 Copa Libertadores]]. The top-three teams in the standings qualified to the Second Stage of the competition, while from the fourth to sixth place in the standings qualified to the First Stage.
+
+And this change also impacts on the [[Copa Sudamericana]], whose vacancies are again to be distributed in the stockmarket enot more by [[Copa do Brasil]].
+
+===Tiebreakers===
+In case of a tie on points between two or more clubs, tiebreakers are applied in the following order:<ref name="regulam">{{cite web|url=http://cdn.cbf.com.br/content/201604/20160406101909_0.pdf|title=Regulamento específico da competição – Campeonato Brasileiro da Série A 2016|date=15 March 2016|publisher=CBF|access-date=7 October 2016|format=PDF|archive-date=2 August 2017|archive-url=https://web.archive.org/web/20170802123705/http://cdn.cbf.com.br/content/201604/20160406101909_0.pdf|url-status=dead}}</ref>
+
+#Number of wins;
+#Goal difference;
+#Goals for;
+#Head to Head;
+#Fewer red cards;
+#Fewest yellow cards;
+#Draw.
+
+With respect to the fourth criterion (direct confrontation), it is considered the result of the combined game, or the result of 180 minutes. Staying tie, the tie will be made by the greatest number of goals scored in the opponent's field. The fourth criterion is not considered in the case of a tie between more than two clubs.<ref name="regulam" />
+
+==Teams==
+{{Location map+ |Brazil |width=500|float=right |caption=Location of teams in '''2016 Série A''' |places=
+{{Location map~ |Brazil |lat=-25.448333 |long=-49.276944 |label=<small>'''[[Clube Atlético Paranaense|Atlético Paranaense]]'''</small> |position=left|mark=Arrows 12x12 e.svg}}
+{{Location map~ |Brazil |lat=-27.103889 |long=-52.606667 |label=<small>'''[[Associação Chapecoense de Futebol|Chapecoense]]'''</small> |position=bottom|mark=Arrows 12x12 n.svg}}
+{{Location map~ |Brazil |lat=-25.421111 |long=-49.2595 |label=<small>'''[[Coritiba Foot Ball Club|Coritiba]]'''</small> |position=right|mark=Arrows 12x12 w.svg}}
+{{Location map~ |Brazil |lat=-27.585556 |long=-48.586667 |label=<small>'''[[Figueirense FC|Figueirense]]'''</small> |position=right|mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-29.973444 |long=-51.194403 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Grêmio Foot-Ball Porto Alegrense|Grêmio]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-30.065614 |long=-51.236086 |label=<div style="font-size:80%;position:relative;left:1px;top:1px">'''[[Sport Club Internacional|Internacional]]'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-8.026711 |long=-34.891175 |label=<small>'''[[Santa Cruz Futebol Clube|Santa Cruz]]'''</small> |position=left|mark=Arrows 12x12 e.svg}}
+{{Location map~ |Brazil |lat=-8.062953 |long=-34.902981 |label=<small>'''[[Sport Club do Recife|Sport]]'''</small> |position=right|mark=Arrows 12x12 w.svg}}
+{{Location map~ |Brazil |lat=-12.919 |long=-38.427 |label=<small>'''[[Esporte Clube Vitória|Vitória]]'''</small> |position=left|mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-23.55 |long=-46.633333 |label=<div style="font-size:80%;position:relative;left:1px;top:1px">'''São&nbsp;Paulo Metro Area'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-22.908333 |long=-43.196389 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''Rio&nbsp;de&nbsp;Janeiro'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-19.916667 |long=-43.933333 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''Belo&nbsp;Horizonte'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=4.0 |long=-74.25 |label='''Belo&nbsp;Horizonte&nbsp;teams:'''<br>[[América Futebol Clube (MG)|América Mineiro]]<br>[[Clube Atlético Mineiro|Atlético&nbsp;Mineiro]]<br>[[Cruzeiro Esporte Clube|Cruzeiro]]<br>'''Rio&nbsp;de&nbsp;Janeiro&nbsp;teams:'''<br>[[Botafogo de Futebol e Regatas|Botafogo]]<br>[[Clube de Regatas Flamengo|Flamengo]]<br>[[Fluminense Football Club|Fluminense]]<br>'''São&nbsp;Paulo&nbsp;Metro Area teams:'''<br>[[Sport Club Corinthians Paulista|Corinthians]]<br>[[Sociedade Esportiva Palmeiras|Palmeiras]]<br>[[Associação Atlética Ponte Preta|Ponte Preta]]<br>[[Santos FC|Santos]]<br>[[São Paulo FC|São&nbsp;Paulo]] |position=right |mark=TransparentPlaceholder.png | background = #F9F9F9 }}
+}}
+Twenty teams competed in the league – the top sixteen teams from the previous season, as well as four teams promoted from the [[2015 Campeonato Brasileiro Série B|Série B]].
+
+Botafogo became the first club to be promoted after a 1–0 win against [[Luverdense]] on 10 November 2015 meant they were guaranteed an automatic place.<ref>{{cite web|url=https://esportes.terra.com.br/futebol/brasileiro-serie-b/apos-celebrar-acesso-botafogo-garante-foco-no-titulo-da-serie-b,2179c26b9b21a98ffbb72308e8881961lro26jcn.html|title=Após celebrar acesso, Botafogo garante foco no título da Série B|language=pt|author=Gazeta Press|publisher=Terra|date=November 11, 2015}}</ref><ref>Goal.com - [http://www.goal.com/br/match/luverdense-vs-botafogo/2016840/report Luverdense 0 x 1 Botafogo: Fogão vence fora e garante retorno antecipado à Série A]</ref> They returned to the League after only a season's absence.<ref>UOL - [http://esporte.uol.com.br/futebol/campeonatos/brasileiro/serie-b/ultimas-noticias/2015/11/10/luverdense-x-botafogo.htm Botafogo bate Luverdense, garante retorno à Série A e encaminha título]</ref> Vitória became the second club to be promoted, after a 3-0 win with Luverdense. They returned to the League after only a season's absence. [[Santa Cruz Futebol Clube|Santa Cruz]] became the third club to be promoted, after 3-0 win with [[Mogi Mirim]]. They played the ''Brasileirão'' for the first time since the [[2006 Campeonato Brasileiro Série A|2006 season]]. [[América Mineiro]] became the fourth and final club to be promoted, following a 1–1 draw over Ceará meant they finished above them on points difference and secured the automatic spot.<ref>{{cite web|url=http://esporte.uol.com.br/futebol/campeonatos/brasileiro/serie-b/ultimas-noticias/2015/11/21/vitoria-bate-luverdense-e-garante-acesso-santa-e-america-mg-tambem-sobem.htm|title=Vitória bate Luverdense e garante acesso; Santa e América-MG também sobem - Futebol - UOL Esporte}}</ref>
+
+The four promoted clubs replaced [[Avaí]], [[Vasco da Gama]], [[Goiás]] and [[Joinville]]. At the end of the season, for the third consecutive year, [[Rio de Janeiro]] did not have its four representatives in the first division, largely due to the inconsistent performance of Vasco da Gama and Botafogo, who alternated in relegation in recent seasons.
+
+{| class="wikitable"
+! align="center"|Pos.
+! width=300|Relegated from [[2015 Campeonato Brasileiro Série A|2015 Série A]]
+|- style="background: #FF8888;"
+|17th
+|'''[[Avaí Futebol Clube|Avaí]]'''
+|- style="background: #FF8888;"
+|18th
+|'''[[Clube de Regatas Vasco da Gama|Vasco da Gama]]'''
+|- style="background: #FF8888;"
+|19th
+|'''[[Goiás Esporte Clube|Goiás]]'''
+|- style="background: #FF8888;"
+|20th
+|'''[[Joinville Esporte Clube|Joinville]]'''
+|}
+
+{| class="wikitable"
+! align="center"|Pos.
+! width=300|Promoted from [[2015 Campeonato Brasileiro Série B|2015 Série B]]
+|- style="background: #ACE1AF;"
+|1st
+|'''[[Botafogo de Futebol e Regatas|Botafogo]]'''
+|- style="background: #ACE1AF;"
+|2nd
+|'''[[Santa Cruz Futebol Clube|Santa Cruz]]'''
+|- style="background: #ACE1AF;"
+|3rd
+|'''[[Esporte Clube Vitória|Vitória]]'''
+|- style="background: #ACE1AF;"
+|4th
+|'''[[América Mineiro]]'''
+|}
+
+===Stadia and locations===
+The three clubs based in Rio de Janeiro, Botafogo, Flamengo and Fluminense weren't able to play their home matches in [[Maracanã Stadium|Maracanã]] or [[Estádio Olímpico João Havelange|Engenhão]] Stadiums due to the preparation of these venues for the [[2016 Summer Olympics|Olympic Games]] that were held in the city in August.<ref>http://globoesporte.globo.com/rj/futebol/brasileirao-serie-a/noticia/2016/05/aluga-se-para-temporada-conheca-os-novos-estadios-do-rio-para-o-brasileiro.html (Portuguese)</ref> The clubs used other stadiums for their home matches. Other stadiums used include [[Arena das Dunas]], [[Itaipava Arena Fonte Nova|Arena Fonte Nova]], [[Itaipava Arena Pernambuco|Arena Pernambuco]], [[Estádio Kléber Andrade|Kléber Andrade]], [[Estádio Nacional Mané Garrincha|Mané Garrincha]], [[Estádio Municipal Radialista Mário Helênio|Mário Helênio]], [[Estádio do Pacaembu|Pacaembu]], and [[Estádio Raulino de Oliveira|Raulino de Oliveira]].
+
+{| class="wikitable sortable" style="text-align: left;"
+! Team
+! Location
+! State
+! Stadium
+! Capacity
+|-
+| [[América Futebol Clube (MG)|América Mineiro]]
+| [[Belo Horizonte]]
+| {{flag|Minas Gerais}}
+| [[Arena Independência|Independência]] <br /> [[Mineirão]] ''(one match)'' <br /> [[Estádio do Café]] ''(one match)''
+| align="center" | 23,018 <br /> 61,846 <br /> 30,000
+|-
+| [[Clube Atlético Mineiro|Atlético Mineiro]]
+| [[Belo Horizonte]]
+| {{flag|Minas Gerais}}
+| [[Arena Independência|Independência]] <br /> [[Mineirão]] ''(4 matches)''
+| align="center" | 23,018 <br /> 61,846
+|-
+| [[Clube Atlético Paranaense|Atlético Paranaense]]
+| [[Curitiba]]
+| {{flag|Paraná|Paraná (state)}}
+| [[Arena da Baixada]] <br /> [[Estádio Vila Capanema|Vila Capanema]] ''(one match)''
+| align="center" | 42,372 <br /> 17,140
+|-
+| [[Botafogo de Futebol e Regatas|Botafogo]]
+| [[Rio de Janeiro]]
+| {{flag|Rio de Janeiro|Rio de Janeiro (state)}}
+| [[Estádio Luso Brasileiro|Luso-Brasileiro]] <br /> [[Estádio Municipal Radialista Mário Helênio|Mário Helênio]] ''(4 matches)'' <br /> [[Estádio Raulino de Oliveira|Raulino de Oliveira]] ''(3 matches)'' <br /> [[Estádio Nacional Mané Garrincha|Mané Garrincha]] ''(one match)''
+| align="center" | 17,250 <br /> 31,863 <br /> 18,230 <br /> 72,788
+|-
+| [[Associação Chapecoense de Futebol|Chapecoense]]
+| [[Chapecó]]
+| {{flag|Santa Catarina|Santa Catarina (state)}}
+| [[Arena Condá]]
+| align="center" | 20,089
+|-
+| [[Sport Club Corinthians Paulista|Corinthians]]
+| [[São Paulo]]
+|{{flag|São Paulo|São Paulo (state)}}
+| [[Arena Corinthians]] <br /> [[Pacaembu Stadium|Pacaembu]] ''(one match)''
+| align="center" | 47,605 <br /> 37,730
+|-
+| [[Coritiba Foot Ball Club|Coritiba]]
+| [[Curitiba]]
+| {{flag|Paraná|Paraná (state)}}
+| [[Estádio Couto Pereira|Couto Pereira]] <br /> [[Estádio Vila Capanema|Vila Capanema]] ''(one match)''
+| align="center" | 40,502 <br /> 17,140
+|-
+| [[Cruzeiro Esporte Clube|Cruzeiro]]
+| [[Belo Horizonte]]
+| {{flag|Minas Gerais}}
+| [[Mineirão]] <br /> [[Arena Independência|Independência]] ''(one match)''
+| align="center" | 61,846 <br /> 23,018
+|-
+| [[Figueirense FC|Figueirense]]
+| [[Florianópolis]]
+| {{flag|Santa Catarina|Santa Catarina (state)}}
+| [[Estádio Orlando Scarpelli|Orlando Scarpelli]]
+| align="center" | 19,584
+|-
+| [[Clube de Regatas do Flamengo|Flamengo]]
+| [[Rio de Janeiro]]
+| {{flag|Rio de Janeiro|Rio de Janeiro (state)}}
+| [[Estádio Kléber Andrade|Kléber Andrade]] ''(5 matches)'' <br /> [[Maracanã Stadium|Maracanã]] ''(4 matches)'' <br /> [[Estádio Nacional Mané Garrincha|Mané Garrincha]] ''(4 matches)'' <br /> [[Estádio Raulino de Oliveira|Raulino de Oliveira]] ''(3 matches)'' <br /> [[Pacaembu Stadium|Pacaembu]] ''(2 matches)'' <br /> [[Arena das Dunas]] ''(one match)''
+| align="center" | 21,252 <br /> 78,838 <br /> 72,788 <br /> 18,230 <br /> 37,730 <br /> 31,375
+|-
+| [[Fluminense FC|Fluminense]]
+| [[Rio de Janeiro]]
+| {{flag|Rio de Janeiro|Rio de Janeiro (state)}}
+| [[Estádio Giulite Coutinho|Giulite Coutinho]] ''(8 matches)'' <br /> [[Estádio Raulino de Oliveira|Raulino de Oliveira]] ''(5 matches)'' <br /> [[Maracanã Stadium|Maracanã]] ''(2 matches)'' <br /> [[Estádio Nacional Mané Garrincha|Mané Garrincha]] ''(2 matches)'' <br /> [[Estádio Kléber Andrade|Kléber Andrade]] ''(2 matches)''
+| align="center" | 13,544 <br /> 18,230 <br /> 78,838 <br /> 72,788 <br /> 21,252
+|-
+| [[Grêmio Foot-Ball Porto Alegrense|Grêmio]]
+| [[Porto Alegre]]
+| {{flag|Rio Grande do Sul}}
+| [[Arena do Grêmio]]
+| align="center" | 55,662
+|-
+| [[Sport Club Internacional|Internacional]]
+| [[Porto Alegre]]
+| {{flag|Rio Grande do Sul}}
+| [[Estádio Beira-Rio|Beira-Rio]]
+| align="center" | 50,128
+|-
+| [[Sociedade Esportiva Palmeiras|Palmeiras]]
+| [[São Paulo]]
+| {{flag|São Paulo|São Paulo (state)}}
+| [[Allianz Parque]] <br /> [[Pacaembu Stadium|Pacaembu]] ''(one match)'' <br /> [[Estádio Fonte Luminosa|Fonte Luminosa]] ''(one match)''
+| align="center" | 43,713 <br /> 37,730 <br /> 21,441
+|-
+| [[Associação Atlética Ponte Preta|Ponte Preta]]
+| [[Campinas]]
+| {{flag|São Paulo|São Paulo (state)}}
+| [[Estádio Moisés Lucarelli|Moisés Lucarelli]]
+| align="center" | 19,728
+|-
+| [[Santa Cruz Futebol Clube|Santa Cruz]]
+| [[Recife]]
+| {{flag|Pernambuco}}
+| [[Estádio do Arruda|Arruda]] <br /> [[Itaipava Arena Pernambuco|Arena Pernambuco]] ''(one match)'' <br /> [[Arena Pantanal]] ''(one match)''
+| align="center" | 60,044 <br /> 44,300 <br /> 44,097 
+|-
+| [[Santos FC|Santos]]
+| [[Santos, São Paulo|Santos]]
+| {{flag|São Paulo|São Paulo (state)}}
+| [[Estádio Urbano Caldeira|Vila Belmiro]] <br /> [[Pacaembu Stadium|Pacaembu]] ''(3 matches)'' <br /> [[Arena Pantanal]]
+| align="center" | 16,068 <br /> 37,730 <br /> 44,097
+|-
+| [[São Paulo FC|São Paulo]]
+| [[São Paulo]]
+| {{flag|São Paulo|São Paulo (state)}}
+| [[Estádio do Morumbi|Morumbi]] <br /> [[Pacaembu Stadium|Pacaembu]] ''(2 matches)''
+| align="center" | 67,052 <br /> 37,730
+|-
+| [[Sport Club do Recife|Sport Recife]]
+| [[Recife]]
+| {{flag|Pernambuco}}
+| [[Estádio Ilha do Retiro|Ilha do Retiro]] <br /> [[Itaipava Arena Pernambuco|Arena Pernambuco]] ''(2 matches)''
+| align="center" | 32,983 <br /> 44,300
+|-
+| [[Esporte Clube Vitória|Vitória]]
+| [[Salvador, Bahia|Salvador]]
+| {{flag|Bahia}}
+| [[Barradão]] <br /> [[Itaipava Arena Fonte Nova|Arena Fonte Nova]] ''(3 matches)'' <br /> [[Estádio Joia da Princesa|Joia da Princesa]] ''(one match)''
+| align="center" | 34,535 <br /> 47,907 <br /> 16,274
+|}
+
+===Number of teams by state===
+{| class="wikitable" style="text-align:center"
+|-
+! Number of teams
+! [[States of Brazil|State]]
+! Team(s)
+|-
+|rowspan="1"|5
+|align="left"|{{flag|São Paulo|São Paulo (state)}} || [[Sport Club Corinthians Paulista|Corinthians]], [[Sociedade Esportiva Palmeiras|Palmeiras]], [[Associação Atlética Ponte Preta|Ponte Preta]], [[Santos FC|Santos]], [[São Paulo FC|São Paulo]]
+|-
+|rowspan="2"|3
+|align="left"|{{flag|Minas Gerais}} || [[América Futebol Clube (MG)|América Mineiro]], [[Clube Atlético Mineiro|Atlético Mineiro]], [[Cruzeiro Esporte Clube|Cruzeiro]]
+|-
+|align="left"|{{flag|Rio de Janeiro|Rio de Janeiro (state)}} || [[Botafogo de Futebol e Regatas|Botafogo]], [[Clube de Regatas do Flamengo|Flamengo]], [[Fluminense FC|Fluminense]]
+|-
+|rowspan="4"|2
+|align="left"|{{flag|Paraná|Paraná (state)}} || [[Clube Atlético Paranaense|Atlético Paranaense]], [[Coritiba Foot Ball Club|Coritiba]]
+|-
+|align="left"|{{flag|Pernambuco}} || [[Santa Cruz Futebol Clube|Santa Cruz]], [[Sport Club do Recife|Sport Recife]]
+|-
+|align="left"|{{flag|Rio Grande do Sul}} || [[Grêmio Foot-Ball Porto Alegrense|Grêmio]], [[Sport Club Internacional|Internacional]]
+|-
+|align="left"|{{flag|Santa Catarina|Santa Catarina (state)}} || [[Associação Chapecoense de Futebol|Chapecoense]], [[Figueirense FC|Figueirense]]
+|-
+|rowspan="1"|1
+|align="left"|{{flag|Bahia}} || [[Esporte Clube Vitória|Vitória]]
+|-
+|}
+
+===Personnel and kits===
+{{commons|2016 Campeonato Brasileiro Série A kits}}
+{| class="wikitable sortable"
+|-
+!Team
+!Manager
+!Captain
+!Kit manufacturer
+!Shirt main sponsor
+|-
+|América Mineiro
+|{{flagicon|BRA}} [[Enderson Moreira]]
+|{{flagicon|BRA}} [[Leandro Guerreiro]]
+|Lupo
+|Banco Intermedium
+|-
+|Atlético Mineiro
+| {{flagicon|Brazil}} [[Diogo Giacomini]] (interim)
+| {{flagicon|Brazil}} [[Leonardo Silva (footballer, born 1979)|Leonardo Silva]]
+|[[Dryworld]]
+|[[Caixa Econômica Federal|Caixa]]
+|-
+|Atlético Paranaense
+| {{flagicon|Brazil}} [[Paulo Autuori]]
+| {{flagicon|Brazil}} [[Wéverton Pereira da Silva|Wéverton]]
+|[[Umbro]]
+|[[Caixa Econômica Federal|Caixa]]
+|-
+|Botafogo
+| {{flagicon|Brazil}} [[Jair Ventura]]
+| {{flagicon|Brazil}} [[Jefferson de Oliveira Galvão|Jefferson]]
+| [[Topper (sports)|Topper]]
+|[[Caixa Econômica Federal|Caixa]]
+|-
+|Chapecoense
+| {{flagicon|Brazil}} ''[[Caio Júnior]]''
+| {{flagicon|Brazil}} ''[[Cléber Santana]]''
+|[[Umbro]]
+|[[Caixa Econômica Federal|Caixa]]
+|-
+|Corinthians
+| {{flagicon|Brazil}} [[Oswaldo de Oliveira]]
+| {{flagicon|Brazil}} [[Fagner (footballer, born 1989)|Fagner]]
+|[[Nike, Inc.|Nike]]
+|[[Caixa Econômica Federal|Caixa]]
+|-
+|Coritiba
+| {{flagicon|Brazil}} [[Paulo César Carpegiani]]
+| {{flagicon|Brazil}} [[Kléber Giacomance de Souza Freitas|Kléber]]
+|[[Adidas]]
+|[[Caixa Econômica Federal|Caixa]]
+|-
+|Cruzeiro
+| {{flagicon|Brazil}} [[Mano Menezes]]
+| {{flagicon|Brazil}} [[Fábio Deivson Lopes Maciel|Fábio]]
+|[[Umbro]]
+|[[Caixa Econômica Federal|Caixa]]
+|-
+|Figueirense
+|{{flagicon|BRA}} [[Marquinhos Santos]]
+|{{flagicon|BRA}} [[Rafael Moura]]
+|Lupo
+|[[Caixa Econômica Federal|Caixa]]
+|-
+|Flamengo
+| {{flagicon|Brazil}} [[Zé Ricardo]]
+| {{flagicon|Brazil}} [[Réver]]
+|[[Adidas]]
+|[[Caixa Econômica Federal|Caixa]]
+|-
+|Fluminense
+| {{flagicon|Brazil}} [[Marco Aurélio de Oliveira|Marcão]]
+| {{flagicon|Brazil}} [[Gum (footballer)|Gum]]
+|[[Dryworld]]
+|''None''
+|-
+|Grêmio
+| {{flagicon|Brazil}} [[Renato Gaúcho]]
+| {{flagicon|Brazil}} [[Maicon (footballer, born 1985)|Maicon]]
+|[[Umbro]]
+|[[Banrisul]]
+|-
+|Internacional
+| {{flagicon|BRA}} [[Lisca (football manager)|Lisca]]
+| {{flagicon|Brazil}} [[Paulão]]
+|[[Nike, Inc.|Nike]]
+|[[Banrisul]]
+|-
+|Palmeiras
+| {{flagicon|Brazil}} [[Cuca (footballer, born 1963)|Cuca]]
+| {{flagicon|Brazil}} [[Fernando Prass]]
+|[[Adidas]]
+|Crefisa
+|-
+|Ponte Preta
+| {{flagicon|Brazil}} [[Eduardo Baptista]]
+| {{flagicon|Brazil}} [[Wellington Paulista]]
+|[[Adidas]]
+|Viva Schin
+|-
+|Santa Cruz
+| {{flagicon|Brazil}} [[Adriano Teixeira]] (interim)
+| {{flagicon|Brazil}} [[Tiago Cardoso]]
+|[[Penalty (sports manufacturer)|Penalty]]
+|[[MRV Engenharia|MRV]]
+|-
+|Santos
+| {{flagicon|Brazil}} [[Dorival Júnior]]
+| {{flagicon|Brazil}} [[Ricardo Oliveira]]
+|[[Kappa (company)|Kappa]]
+|[[Caixa Econômica Federal|Caixa]]
+|-
+|São Paulo
+| {{flagicon|Brazil}} [[Ricardo Gomes]]
+| {{flagicon|Brazil}} [[Maicon Pereira Roque|Maicon]]
+|[[Under Armour]]
+|Prevent Senior
+|-
+|Sport
+| {{flagicon|Brazil}} [[Daniel Paulista]]
+| {{flagicon|Brazil}} [[Durval]]
+|[[Adidas]]
+|[[Caixa Econômica Federal|Caixa]]
+|-
+|Vitória
+| {{flagicon|BRA}} [[Argel Fucks]]
+| {{flagicon|Brazil}} [[Fernando Miguel (footballer, born 1985)|Fernando Miguel]]
+| [[Puma SE|Puma]]
+| [[Caixa Econômica Federal|Caixa]]
+|-
+|}
+
+===Managerial changes===
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing manager
+!Manner of departure
+!Date of vacancy
+!Position in table
+!Incoming manager
+!Date of appointment
+|-
+|Atlético Mineiro
+|{{flagicon|URU}} [[Diego Aguirre]]
+|Resigned
+|19 May<ref>{{cite web|url=http://globoesporte.globo.com/futebol/times/atletico-mg/noticia/2016/05/chega-ao-fim-era-aguirre-no-galo-tecnico-pede-para-deixar-o-clube.html|title=Diego Aguirre pede para sair do Galo: desejo surgiu antes da final do Mineiro|publisher=Globo Esporte|language=pt|date=19 May 2016}}</ref>
+|3rd
+|{{flagicon|BRA}} [[Marcelo Oliveira]]
+|20 May<ref>{{cite web|url=http://globoesporte.globo.com/futebol/times/atletico-mg/noticia/2016/05/marcelo-oliveira-e-o-novo-tecnico-do-atletico-mg.html|title=Volta às origens: Marcelo Oliveira é o novo técnico do Atlético-MG|publisher=Globo Esporte|language=pt|date=20 May 2016}}</ref>
+|-
+|Flamengo
+|{{flagicon|BRA}} [[Muricy Ramalho]]
+|Resigned
+|26 May<ref>{{cite web|url=http://www.futebolinterior.com.br/futebol/Flamengo-RJ/noticias/2016-05/Flamengo-oficializa-saida-de-Muricy-e-Ze-Ricardo-assume-como-interino|title=Flamengo oficializa saída de Muricy e Zé Ricardo assume como interino|language=pt|publisher=Futebol Interior|date=26 May 2016}}</ref>
+|11th
+|{{flagicon|BRA}} [[Zé Ricardo]]
+|26 May (''interim'') 14 July<ref>{{cite web|url=http://www.lance.com.br/flamengo/ricardo-efetivado-comando.html|title=Agora é para valer: Zé Ricardo é efetivado no comando do Flamengo|language=pt|publisher=Lance!|date=14 July 2016|access-date=16 July 2016}}</ref>
+|-
+|Coritiba
+|{{flagicon|BRA}} [[Gilson Kleina]]
+|Sacked
+|2 June<ref>{{cite web|url=http://globoesporte.globo.com/pr/futebol/times/coritiba/noticia/2016/06/coritiba-oficializa-demissao-de-gilson-kleina-apos-nova-derrota-no-brasileirao.html|title=Coritiba oficializa demissão de Gilson Kleina após nova derrota no Brasileirão|language=pt|publisher=Globo Esporte|date=2 June 2016}}</ref>
+|16th
+|{{flagicon|BRA}} [[Pachequinho]]
+|2 June
+|-
+|América Mineiro
+|{{flagicon|BRA}} [[Givanildo Oliveira]]
+|Sacked
+|3 June<ref>{{Cite web|url=http://globoesporte.globo.com/futebol/times/america-mg/noticia/2016/06/derrota-para-ponte-em-casa-custa-emprego-do-tecnico-givanildo-oliveira.html|title=Derrota para a Ponte em casa custa emprego do técnico Givanildo Oliveira|website=globoesporte.com|language=pt-BR|access-date=2016-06-03}}</ref>
+|20th
+|{{flagicon|PRT}} [[Sérgio Vieira (football manager)|Sérgio Vieira]]
+|4 June<ref>{{Cite web|url=http://globoesporte.globo.com/futebol/times/america-mg/noticia/2016/06/america-mg-confirma-sergio-vieira-como-substituto-de-givanildo-oliveira.html|title=América-MG confirma Sérgio Vieira como substituto de Givanildo Oliveira|website=globoesporte.com|language=pt-BR|access-date=2016-06-04}}</ref>
+|-
+|Corinthians
+|{{flagicon|BRA}} [[Tite (football manager)|Tite]]
+|Signed by [[Brazil national football team|Brazil]]
+|15 June<ref>{{Cite web|url=http://globoesporte.globo.com/futebol/selecao-brasileira/noticia/2016/06/tite-aceita-proposta-e-e-o-substituto-de-dunga-no-comando-da-selecao.html|title=Tite aceita proposta e é o substituto de Dunga no comando da Seleção|website=globoesporte.com|language=pt-BR|access-date=2016-06-15}}</ref>
+|4th
+|{{flagicon|Brazil}} [[Cristóvão Borges]]
+|19 June<ref>{{Cite web|url=http://globoesporte.globo.com/futebol/times/corinthians/noticia/2016/06/cristovao-borges-assina-e-e-o-novo-tecnico-do-corinthians.html|title=Cristóvão Borges assina e é o novo técnico do Corinthians|website=globoesporte.com|language=pt-BR|access-date=2016-06-19}}</ref>
+|-
+|Chapecoense
+|{{flagicon|BRA}} [[Guto Ferreira]]
+|Signed by [[Esporte Clube Bahia|Bahia]]
+|24 June<ref>{{Cite web|url=http://globoesporte.globo.com/sc/futebol/noticia/2016/06/guto-ferreira-chega-acordo-com-bahia-e-deixa-o-comando-da-chape.html|title=Guto Ferreira chega a acordo com Bahia e deixa o comando da Chape|website=globoesporte.com|language=pt-BR|access-date=2016-06-24}}</ref>
+|8th
+|{{flagicon|BRA}} [[Caio Júnior]]
+|25 June<ref>{{cite web|url=http://globoesporte.globo.com/sc/futebol/times/chapecoense/noticia/2016/06/chapecoense-ja-tem-novo-treinador-caio-junior-e-anunciado-pelo-clube.html|title=Chapecoense já tem novo treinador: Caio Junior é anunciado pelo clube|publisher=Terra|access-date=2016-06-25}}</ref>
+|-
+|Internacional
+|{{flagicon|BRA}} [[Argel Fucks]]
+|Sacked
+|10 July<ref>{{Cite web|url=http://globoesporte.globo.com/rs/futebol/times/internacional/noticia/2016/07/argel-e-demitido-do-inter.html|title=Após sexto jogo sem vitória no Brasileirão, Argel é demitido do Inter|website=globoesporte.com|language=pt-BR|access-date=2016-07-10}}</ref>
+|8th
+|{{flagicon|BRA}} [[Paulo Roberto Falcão|Falcão]]
+|12 July<ref>{{cite web|url=http://globoesporte.globo.com/rs/futebol/times/internacional/noticia/2016/07/paulo-roberto-falcao-aceita-proposta-e-e-o-novo-tecnico-do-inter.html|title=Em jantar, Paulo Roberto Falcão aceita proposta e é o novo técnico do Inter|website=globoesporte.com|access-date=2016-07-12}}</ref>
+|-
+|Figueirense
+|{{flagicon|Brazil}} [[Vinícius Eutrópio]]
+|Sacked
+|11 July<ref>{{Cite web|url=http://globoesporte.globo.com/sc/futebol/times/figueirense/noticia/2016/07/caiu-com-time-no-z-4-vinicius-eutropio-deixa-o-comando-do-figueira.html|title=Caiu! Com time no Z-4, Vinícius Eutrópio deixa o comando do Figueira|website=globoesporte.com|language=pt-BR|access-date=2016-07-11}}</ref>
+|17th
+|{{flagicon|BRA}} [[Argel Fucks]]
+|11 July<ref>{{Cite web|url=http://globoesporte.globo.com/sc/futebol/times/figueirense/noticia/2016/07/o-bom-filho-argel-acerta-retorno-ao-figueira-um-dia-apos-queda-no-inter.html|title=O bom filho... Argel acerta retorno ao Figueira um dia após queda no Inter|website=globoesporte.com|language=pt-BR|access-date=2016-07-11}}</ref>
+|-
+|América Mineiro
+|{{flagicon|PRT}} [[Sérgio Vieira (football manager)|Sérgio Vieira]]
+|Sacked
+|17 July<ref>{{cite web|url=http://espn.uol.com.br/noticia/614139_com-apenas-43-dias-no-cargo-sergio-vieira-e-demitido-do-comando-do-america-mg|title=Com apenas 43 dias no cargo, Sérgio Vieira é demitido do comando do América-MG|publisher=ESPN|access-date=17 July 2016}}</ref>
+|20th
+|{{flagicon|BRA}} [[Enderson Moreira]]
+|20 July<ref>{{cite web|url=http://globoesporte.globo.com/futebol/times/america-mg/noticia/2016/07/enderson-acerta-com-o-america-mg-e-ja-comanda-o-time-contra-o-flamengo.html#tecnico-enderson-moreira|title=Enderson acerta com o América-MG e já comanda o time contra o Flamengo|website=globoesporte.com|language=pt-BR|access-date=20 July 2016}}</ref>
+|-
+|Cruzeiro
+|{{flagicon|PRT}} [[Paulo Bento]]
+|Sacked
+|25 July<ref>{{cite web|url=http://globoesporte.globo.com/futebol/times/cruzeiro/noticia/2016/07/paulo-bento-nao-e-mais-o-tecnico-do-cruzeiro.html|title=Paulo Bento não é mais técnico do Cruzeiro; diretoria foca em Mano|publisher=Globo Esporte|language=pt|date=25 July 2016}}</ref>
+|19th
+|{{flagicon|BRA}} [[Mano Menezes]]
+| 26 July<ref>{{cite web|url=http://www.cruzeiro.com.br/index.php?section=conteudo&id=9834|title=Cruzeiro Esporte Clube acerta o retorno do técnico Mano Menezes|publisher=Cruzeiro's official website|language=pt|date=26 July 2016|access-date=26 July 2016|archive-url=https://web.archive.org/web/20160817083112/http://www.cruzeiro.com.br/index.php?section=conteudo&id=9834|archive-date=17 August 2016|url-status=dead}}</ref>
+|-
+|São Paulo
+|{{flagicon|ARG}} [[Edgardo Bauza]]
+|Signed by [[Argentina national football team|Argentina]]
+|1 August<ref>{{cite web|url=http://globoesporte.globo.com/futebol/times/sao-paulo/noticia/2016/08/bauza-aceita-convite-para-assumir-selecao-argentina-e-deixa-o-sao-paulo.html|title=Bauza aceita convite para assumir a seleção argentina e deixa o São Paulo|publisher=Globo Esporte|language=pt|date=1 August 2016}}</ref>
+|10th
+|{{flagicon|Brazil}} [[Ricardo Gomes]]
+|12 August<ref>{{cite web|url=http://espn.uol.com.br/noticia/621727_ricardo-gomes-deixa-o-botafogo-e-retorna-ao-sao-paulo|title=Ricardo Gomes deixa o Botafogo e retorna ao São Paulo|publisher=ESPN|language=pt|date=12 August 2016|access-date=13 August 2016}}</ref>
+|-
+|Coritiba
+|{{flagicon|BRA}} [[Pachequinho]]
+|Mutual consent
+|5 August<ref name="carpegiani">{{cite web|url=http://globoesporte.globo.com/pr/futebol/times/coritiba/noticia/2016/08/paulo-cesar-carpegiani-chega-um-acordo-e-e-o-novo-tecnico-do-coritiba.html|title=Paulo César Carpegiani chega a um acordo e é o novo técnico do Coritiba|publisher=Globo Esporte|language=pt|date=5 August 2016}}</ref>
+|17th
+|{{flagicon|BRA}} [[Paulo César Carpegiani]]
+|5 August<ref name="carpegiani"/>
+|-
+|Internacional
+|{{flagicon|BRA}} [[Paulo Roberto Falcão|Falcão]]
+|Sacked
+|8 August<ref>{{Cite web|url=http://espn.uol.com.br/noticia/620315_dois-dias-apos-assinar-contrato-falcao-e-demitido-do-inter-sem-completar-1-mes-no-cargo|title=Dois dias após assinar contrato, Falcão é demitido do Inter sem completar 1 mês no cargo|publisher=ESPN Brasil|language=pt-BR|date=8 August 2016}}</ref>
+|13th
+|{{flagicon|BRA}} [[Celso Roth]]
+|8 August<ref>{{Cite web|url=http://globoesporte.globo.com/rs/futebol/times/internacional/noticia/2016/08/horas-apos-demitir-falcao-inter-acerta-retorno-de-celso-roth-como-tecnico|title=Horas após demitir Falcão, Inter acerta retorno de Celso Roth como técnico|publisher=Globo Esporte|language=pt-BR|date=8 August 2016}}</ref>
+|-
+|Santa Cruz
+|{{flagicon|BRA}} [[Milton Mendes]]
+|Resigned
+|9 August<ref>{{Cite web|url=http://globoesporte.globo.com/pe/futebol/times/santa-cruz/noticia/2016/08/apos-trabalho-de-altos-e-baixos-na-serie-milton-mendes-deixa-santa.html|title=Após trabalho de altos e baixos na Série A, Milton Mendes deixa Santa|publisher=Globo Esporte|language=pt-BR|date=9 August 2016}}</ref>
+|19th
+|{{flagicon|BRA}} [[Doriva]]
+|12 August<ref>{{Cite web|url=http://globoesporte.globo.com/pe/futebol/times/santa-cruz/noticia/2016/08/santa-aponta-para-tecnico-doriva-ex-bahia-para-sequencia-da-serie.html|title=Santa confirma Doriva, ex-Bahia, para sequência da Série A do Brasileiro|publisher=Globo Esporte|language=pt-BR|date=12 August 2016}}</ref>
+|-
+|Botafogo
+|{{flagicon|Brazil}} [[Ricardo Gomes]]
+|Signed by [[São Paulo FC|São Paulo]]
+|12 August
+|17th
+|{{flagicon|Brazil}} [[Jair Ventura]]
+|13 August<ref>{{cite web|url=http://globoesporte.globo.com/futebol/times/botafogo/noticia/2016/08/botafogo-confirma-jair-ventura-para-o-lugar-de-ricardo-muita-confianca.html|title=Botafogo confirma Jair Ventura para o lugar de Ricardo: "Muita confiança"|publisher=Globo Esporte|language=pt-BR|date=13 August 2016}}</ref>
+|-
+|Figueirense
+|{{flagicon|BRA}} [[Argel Fucks]]
+|Sacked
+|22 August<ref>{{cite web|url=http://globoesporte.globo.com/sc/futebol/times/figueirense/noticia/2016/08/apos-derrota-para-o-cruzeiro-figueira-anuncia-desligamento-de-argel-fucks.html|title=Após derrota para o Cruzeiro, Figueira anuncia desligamento de Argel Fucks|publisher=Globo Esporte|language=pt-BR|date=21 August 2016|access-date=22 August 2016}}</ref>
+|18th
+|{{flagicon|BRA}} [[Tuca Guimarães]]
+|5 September<ref>{{cite web|url=http://www.foxsports.com.br/news/272085-figueirense-efetiva-tuca-guimaraes-e-anuncia-branco-como-assessor-da-presidencia|title=Figueirense efetiva Tuca Guimarães e anuncia Branco como assessor da presidência|publisher=Fox Sports|language=pt-BR|date=4 September 2016|access-date=5 September 2016|archive-date=25 July 2020|archive-url=https://web.archive.org/web/20200725130318/https://www.foxsports.com.br/news/272085-figueirense-efetiva-tuca-guimaraes-e-anuncia-branco-como-assessor-da-presidencia|url-status=dead}}</ref>
+|-
+|Vitória
+|{{flagicon|BRA}} [[Vágner Mancini]]
+|Sacked
+|10 September<ref>{{cite web|url=http://globoesporte.globo.com/ba/futebol/times/vitoria/noticia/2016/09/apos-derrota-para-o-flamengo-vagner-mancini-nao-e-mais-o-tecnico-do-vitoria.html|title=Após derrota para o Flamengo, Vagner Mancini não é mais o técnico do Vitória|publisher=Rafael Santana, Tamires Fukutani e Thiago Pereira–Globo Esporte|language=pt-BR|date=10 September 2016|access-date=11 September 2016}}</ref>
+|18th
+|{{flagicon|BRA}} [[Argel Fucks]]
+|12 September<ref>{{cite web|url=https://esportes.terra.com.br/lance/vitoria-anuncia-argel-fucks-como-tecnico-estreia-sera-contra-o-inter,d0192028f39e0611526d87fadb965d68v9ky0642.html|title=Vitória anuncia Argel Fucks como técnico; Estreia será contra o Inter|publisher=Terra|date=12 September 2016|access-date=13 September 2016}}</ref>
+|-
+|Grêmio
+|{{flagicon|BRA}} [[Roger Machado Marques|Roger Machado]]
+|Resigned
+|14 September<ref>{{cite web|url=http://esporte.uol.com.br/futebol/campeonatos/brasileiro/serie-a/ultimas-noticias/2016/09/14/roger-pede-demissao-e-nao-e-mais-tecnico-do-gremio.htm|title=Roger Machado pede demissão e não é mais técnico do Grêmio|publisher=UOL|date=14 September 2016|access-date=15 September 2016}}</ref><ref>{{cite web|url=http://globoesporte.globo.com/rs/futebol/times/gremio/noticia/2016/09/gremio-fecha-contratacao-de-renato-e-espinosa.html|title=Grêmio fecha contratação de Renato e Espinosa, campeões do mundo em 83|publisher=Globoesporte.com|access-date=18 September 2016}}</ref><ref>{{cite web|url=https://esportes.terra.com.br/gremio/renato-gaucho-acerta-com-gremio-e-trabalhara-com-valdir-espinosa,e1adead88778cd34ba2ba3f0fb03abe3v96j1r8t.html|archive-url=https://web.archive.org/web/20190330002544/https://esportes.terra.com.br/gremio/renato-gaucho-acerta-com-gremio-e-trabalhara-com-valdir-espinosa,e1adead88778cd34ba2ba3f0fb03abe3v96j1r8t.html|url-status=dead|archive-date=March 30, 2019|title=Renato Gaúcho acerta com Grêmio e trabalhará com Valdir Espinosa|publisher=Terra|access-date=18 September 2016}}</ref>
+|8th
+|{{flagicon|BRA}} [[Renato Gaúcho]]
+|18 September
+|-
+|Corinthians
+|{{flagicon|Brazil}} [[Cristóvão Borges]]
+|Sacked
+|17 September<ref name="cristovao">{{cite web|url=http://globoesporte.globo.com/futebol/times/corinthians/noticia/2016/09/derrota-para-o-palmeiras-e-pressao-da-torcida-provocam-queda-de-cristovao.html|title=Derrota para o Palmeiras e pressão da torcida provocam queda de Cristóvão|publisher=Globo Esporte|language=pt-BR|access-date=17 September 2016}}</ref>
+|6th
+|''{{flagicon|Brazil}} [[Fábio Carille]]''
+|17 September<ref name="cristovao"/>
+|-
+|Figueirense
+|{{flagicon|BRA}} [[Tuca Guimarães]]
+|Mutual consent
+|19 September<ref name="figueira">{{cite web|url=http://globoesporte.globo.com/ce/futebol/noticia/2016/09/antes-de-mata-mata-marquinhos-santos-deixa-leao-e-assume-figueira.html|title=Antes de mata-mata, Marquinhos Santos deixa Leão e assume Figueira|access-date=19 September 2016|publisher=GloboEsporte.com}}</ref>
+|17th
+|{{flagicon|BRA}} [[Marquinhos Santos]]
+|19 September<ref name="figueira"/>
+|-
+|Corinthians
+|''{{flagicon|Brazil}} [[Fábio Carille]]''
+|Mutual consent
+|12 October
+|8th
+|{{flagicon|BRA}} [[Oswaldo de Oliveira]]
+|12 October<ref name="uol">{{cite web|url=http://esporte.uol.com.br/futebol/ultimas-noticias/2016/10/11/oswaldo-fecha-com-corinthians-e-sera-novo-treinador-apos-deixar-sport.htm|title=Oswaldo pede demissão do Sport e será novo treinador do Corinthians|publisher=UOL|date=2016-10-11|access-date=2016-10-13}}</ref>
+|-
+|Sport
+|{{flagicon|BRA}} [[Oswaldo de Oliveira]]
+|Signed by [[SC Corinthians Paulista|Corinthians]]
+|12 October<ref name="uol"/>
+|16th
+|{{flagicon|Brazil}} [[Daniel Paulista]]
+|13 October<ref>{{cite web|url=https://esportes.terra.com.br/sport/sport-efetiva-daniel-paulista-como-treinador-ate-o-final-da-temporada,fd8d6cf1e71d1705240a09502557a50ac6bg1bgi.html|archive-url=https://web.archive.org/web/20161014060821/https://esportes.terra.com.br/sport/sport-efetiva-daniel-paulista-como-treinador-ate-o-final-da-temporada,fd8d6cf1e71d1705240a09502557a50ac6bg1bgi.html|url-status=dead|archive-date=2016-10-14|title=Sport efetiva Daniel Paulista como treinador até o final da temporada|publisher=Terra|access-date=2016-10-13}}</ref>
+|-
+|Santa Cruz
+|{{flagicon|BRA}} [[Doriva]]
+|Resigned
+|20 October<ref name="santa">{{cite web|url=http://globoesporte.globo.com/pe/futebol/times/santa-cruz/noticia/2016/10/com-aproveitamento-ruim-e-paciencia-esgotada-doriva-deixa-o-santa-cruz.html|title=Com aproveitamento ruim e paciência esgotada, Doriva deixa o Santa Cruz|publisher=Globo Esporte|language=pt-BR|date=2016-10-20|access-date=2016-10-21}}</ref>
+|19th
+|''{{flagicon|Brazil}} [[Adriano Teixeira]]''
+|20 October<ref name="santa"/>
+|-
+|Fluminense
+|{{flagicon|Brazil}} [[Levir Culpi]]
+|Sacked
+|6 November<ref>{{cite web|url=http://globoesporte.globo.com/futebol/times/fluminense/noticia/2016/11/levir-culpi-nao-resiste-pressao-e-e-demitido-do-fluminense-apos-goleada.html#equipe-fluminense|title=Levir Culpi não resiste à pressão e é demitido do Fluminense após goleada|publisher=Globoesporte.com|access-date=2016-11-06}}</ref>
+|9th
+|''{{flagicon|Brazil}} [[Marco Aurélio de Oliveira|Marcão]]''
+|6 November
+|-
+|Internacional
+|{{flagicon|BRA}} [[Celso Roth]]
+|Sacked
+|17 November<ref>{{cite web|url=https://esportes.terra.com.br/internacional/empate-contra-ponte-encerra-ciclo-de-roth-no-internacional,429a79fc78be76698d848fe3a9f29de2qgawo8bv.html|title=Inter demite Celso Roth e promete novo técnico em 24 horas|publisher=Terra|date=17 November 2016|access-date=18 November 2016}}</ref>
+|17th
+|{{flagicon|BRA}} [[Lisca (football manager)|Lisca]]
+|18 November<ref>{{cite web|url=http://globoesporte.globo.com/rs/futebol/times/internacional/noticia/2016/11/sangue-colorado-e-fama-de-doido-conheca-lisca-o-novo-tecnico-do-inter.html|title=Sangue colorado e fama de "doido"; conheça Lisca, o novo técnico do Inter|publisher=Eduardo Deconto–Globoesporte.com|access-date=18 November 2016}}</ref>
+|-
+|São Paulo
+|{{flagicon|BRA}} [[Ricardo Gomes]]
+|Sacked
+|23 November<ref name="GomesOut">{{cite web|url=http://espn.uol.com.br/noticia/649490_ricardo-gomes-e-demitido-do-sao-paulo-pintado-assume|title=Ricardo Gomes é demitido do São Paulo; Pintado assume|publisher=ESPN|date=23 November 2016|access-date=24 November 2016}}</ref>
+|13th
+|''{{flagicon|BRA}} [[Pintado (footballer)|Pintado]]''
+|23 November<ref name="GomesOut" />
+|-
+|Atlético Mineiro
+|{{flagicon|BRA}} [[Marcelo Oliveira]]
+|Sacked
+|24 November<ref name="MOOut">{{cite web|url=http://www.espn.com.br/noticia/649950_tecnico-que-tentara-virada-com-atletico-mg-e-ex-cruzeiro-e-palmeiras-e-revelou-bernard|title=Técnico que tentará virada com Atlético-MG é ex-Cruzeiro e Palmeiras e 'revelou' Bernard|trans-title=Manager who will try a comeback with Atlético is formerly of Cruzeiro and Palmeiras and 'discovered' Bernard|publisher=[[ESPN Brasil]]|language=pt-BR|date=25 November 2016|access-date=18 July 2020}}</ref>
+|4th
+|''{{flagicon|BRA}} [[Diogo Giacomini]]''
+|24 November<ref name="MOOut" />
+|-
+|Chapecoense
+|{{flagicon|BRA}} [[Caio Júnior]]
+|[[LaMia Airlines Flight 2933|Fatal airplane accident]]
+|29 November<ref>{{cite web|url=https://esportes.terra.com.br/lance/relembre-a-carreira-de-caio-junior-o-tecnico-que-comandou-o-sonho-da-chapecoense,c525f06ef8c4396cb43e146439341645fgmegige.html|title=Relembre a carreira de Caio Júnior, o técnico que comandou o sonho da Chapecoense|publisher=Terra|date=29 November 2016|access-date=29 November 2016}}</ref>
+|9th
+|''{{flagicon|BRA}} [[Vagner Mancini]]''
+|9 December<ref>{{cite web|url=http://globoesporte.globo.com/sc/futebol/times/chapecoense/noticia/2016/12/vagner-mancini-sera-o-treinador-da-chapecoense-em-2017.html|language=pt|title=Vagner Mancini será o treinador da Chapecoense em 2017 | publisher = Globo Esporte|date=9 December 2016}}</ref>
+|}
+
+===Foreign players===
+The clubs can have a maximum of five foreign players in their Campeonato Brasileiro squads.
+
+{| class="wikitable sortable"
+|-
+! Club
+! Player 1
+! Player 2
+! Player 3
+! Player 4
+! Player 5
+! Double Nationality Players
+|-
+| América Mineiro
+| {{flagicon|COL}} [[Eisner Loboa]]
+| 
+|
+| 
+| 
+|
+|-
+| Atlético Mineiro
+| {{flagicon|ARG}} [[Jesús Dátolo]]
+| {{flagicon|ARG}} [[Lucas Pratto]]
+| {{flagicon|ECU}} [[Frickson Erazo]]
+| {{flagicon|ECU}} [[Juan Cazares]]
+| {{flagicon|VEN}} [[Rómulo Otero]]
+|
+|-
+| {{nowrap|Atlético Paranaense}}
+| {{flagicon|POR}} [[Bruno Pereirinha]]
+| {{flagicon|COL}} [[Oscar Cabezas]]
+| {{flagicon|CHI}} [[Luciano Cabral]]
+| {{flagicon|ARG}} [[Lucho González]]
+|
+|
+|-
+| Botafogo
+| {{flagicon|ARG}} [[Joel Carli]]
+| {{flagicon|BOL}} [[Damián Lizio]]
+| {{flagicon|ARG}} [[Gervasio Núñez]]
+| {{nowrap|{{flagicon|URU}} [[Juan Manuel Salgueiro]]}}
+| {{nowrap|{{flagicon|CHI}} [[Gustavo Canales]]}}
+|
+|-
+| Chapecoense
+| {{flagicon|ARG}} [[Alejandro Martinuccio]]
+| 
+| 
+| 
+|
+|
+|-
+| Corinthians
+| {{flagicon|PAR}} [[Ángel Romero (footballer)|Ángel Romero]]
+| {{flagicon|PAR}} [[Fabián Balbuena]]
+|
+|
+|
+|
+|-
+| Coritiba
+| {{Flagicon|PAR}} [[César Benítez]]
+| {{Flagicon|PAR}} [[Jorge Ortega]]
+| {{Flagicon|VEN}} [[César Eduardo González|César González]]
+| {{Flagicon|TUR}} [[Colin Kazim-Richards]]
+| {{Flagicon|PAR}} [[Nery Bareiro]]
+| {{flagicon|POR}} [[Fábio Braga]]<sup>1</sup>
+|-
+| Cruzeiro
+| {{flagicon|URU}} [[Giorgian De Arrascaeta]]
+| {{flagicon|ARG}} [[Ariel Cabral]]
+| {{flagicon|ARG}} [[Lucas Romero]]
+| {{flagicon|ARG}} [[Ramón Ábila]]
+| 
+| {{nowrap|{{flagicon|URU}} [[Federico Gino]]<sup>1</sup>}}
+|-
+| Figueirense
+| {{nowrap|{{flagicon|PRY}} [[Roberto Junior Fernández]]}}
+| {{flagicon|COL}} [[Michael Ortega]]
+|
+|
+|
+|
+|-
+| Flamengo
+| {{flagicon|PER}} [[Paolo Guerrero]]
+| {{nowrap|{{flagicon|ARG}} [[Federico Mancuello]]}}
+| {{flagicon|COL}} [[Gustavo Cuéllar]]
+| {{flagicon|ARG}} [[Alejandro Donatti]]
+| {{flagicon|ARG}} [[Lucas Mugni]]
+| {{flagicon|QAT}} [[Emerson Sheik|Emerson]]<sup>1</sup>
+|-
+| Fluminense
+| {{flagicon|PAR}} [[Alexis Rojas (footballer)|Alexis Rojas]]
+| {{flagicon|ARG}} [[Claudio Aquino]]
+|
+|
+|
+|
+|-
+| Grêmio
+| {{flagicon|ECU}} [[Miller Bolaños]]
+| {{flagicon|ARG}} [[Walter Kannemann]]
+| 
+|
+| 
+|
+|-
+| Internacional
+| {{flagicon|URU}} [[Nicolás López (footballer, born 1993)|Nico López]]
+| {{flagicon|VEN}} [[Luis Seijas]]
+| {{flagicon|ARG}} [[Ariel Nahuelpán]]
+| {{flagicon|URU}} [[Yonatthan Rak]]
+| 
+| 
+|-
+| Palmeiras
+| {{flagicon|PAR}} [[Lucas Barrios]]
+| {{flagicon|ARG}} [[Agustín Allione]]
+| {{flagicon|COL}} [[Yerry Mina]]
+| 
+|
+|
+|-
+| Ponte Preta
+| 
+|
+| 
+|
+|
+| 
+|-
+| Santa Cruz
+| {{flagicon|ARG}} [[Matías Pisano]]
+| 
+|
+|
+| 
+|
+|-
+| Santos
+| {{flagicon|COL}} [[Edwin Valencia]]
+| {{flagicon|CMR}} [[Diederrick Joel]]
+| {{nowrap|{{flagicon|COL}} [[Jonathan Copete]]}}
+| {{flagicon|ARG}} [[Emiliano Vecchio]]
+| {{flagicon|ARG}} [[Fabián Noguera]]
+|
+|-
+| São Paulo
+| {{flagicon|URU}} [[Diego Lugano]]
+| {{flagicon|CHI}} [[Eugenio Mena]]
+| {{flagicon|PER}} [[Christian Cueva]]
+| {{flagicon|ARG}} [[Andrés Chávez]]
+| {{flagicon|ARG}} [[Julio Buffarini]]
+| 
+|-
+| Sport
+| {{flagicon|COL}} [[Oswaldo Henríquez]]
+| {{flagicon|COL}} [[Reinaldo Lenis]]
+| {{flagicon|CRC}} [[Rodney Wallace (footballer)|Rodney Wallace]]
+| {{flagicon|COL}} [[Luis Carlos Ruiz]]
+| 
+| 
+|-
+| Vitória
+| {{flagicon|BOL}} [[Rodrigo Ramallo]]
+| {{flagicon|COL}} [[Sherman Cárdenas]]
+|
+|
+|
+|
+|}
+
+*<sup>1</sup> Players holding Brazilian dual nationality.
+
+==Standings==
+
+===League table===
+<onlyinclude>{{#invoke:Sports table|main|style=WDL
+|update=complete
+|source=[http://www.cbf.com.br/competicoes/brasileiro-serie-a/classificacao/2016 CBF]
+|show_limit=5
+
+<!--Update team positions here-->
+|team1=PAL |team2=SAN |team3=FLA |team4=CAM |team6=CAP |team5=BOT |team7=COR |team8=PON |team9=GRE |team10=SPA |team11=CHA |team12=CRU |team13=FLU |team14=SPT |team15=CTB |team16=VIT |team17=INT |team18=FIG |team19=SCR |team20=AME
+
+<!--Team definitions (wikilinks in table)-->
+|name_AME=[[América Futebol Clube (MG)|América Mineiro]] 
+|name_CAM=[[Clube Atlético Mineiro|Atlético Mineiro]]
+|name_CAP=[[Clube Atlético Paranaense|Atlético Paranaense]]
+|name_BOT=[[Botafogo de Futebol e Regatas|Botafogo]]
+|name_CHA=[[Associação Chapecoense de Futebol|Chapecoense]]
+|name_COR=[[Sport Club Corinthians Paulista|Corinthians]] 
+|name_CTB=[[Coritiba Foot Ball Club|Coritiba]] 
+|name_CRU=[[Cruzeiro Esporte Clube|Cruzeiro]]
+|name_FIG=[[Figueirense FC|Figueirense]]
+|name_FLA=[[Clube de Regatas do Flamengo|Flamengo]] 
+|name_FLU=[[Fluminense FC|Fluminense]] 
+|name_GRE=[[Grêmio Foot-Ball Porto Alegrense|Grêmio]] 
+|name_INT=[[Sport Club Internacional|Internacional]]
+|name_PAL=[[Sociedade Esportiva Palmeiras|Palmeiras]] 
+|name_PON=[[Associação Atlética Ponte Preta|Ponte Preta]]
+|name_SCR=[[Santa Cruz Futebol Clube|Santa Cruz]] 
+|name_SAN=[[Santos FC|Santos]] 
+|name_SPA=[[São Paulo FC|São Paulo]]
+|name_SPT=[[Sport Club do Recife|Sport]] 
+|name_VIT=[[Esporte Clube Vitória|Vitória]]
+
+<!--Update team qualifications here (defined below)-->
+|result1=LIBG |result2=LIBG |result3=LIBG |result4=LIBG |result5=LIB1 |result6=LIB1
+|result7=CSA  |result8=CSA  |result9=LIBG |result11=LIBG |result10=CSA |result12=CSA |result14=CSA
+|result13=CSA |result17=REL |result18=REL |result19=REL |result20=REL
+
+<!--Notes here-->
+
+<!--Update team results here and then (if needed positions above). Don't forget to update the date above (update parameter)-->
+|win_AME=7 |draw_AME=7 |loss_AME=24 |gf_AME=23 |ga_AME=58
+|win_CAM=17 |draw_CAM=11 |loss_CAM=10 |gf_CAM=61 |ga_CAM=53
+|win_CAP=17 |draw_CAP=6 |loss_CAP=15 |gf_CAP=38 |ga_CAP=32
+|win_BOT=17 |draw_BOT=8 |loss_BOT=13 |gf_BOT=43 |ga_BOT=39
+|win_CHA=13 |draw_CHA=13 |loss_CHA=12 |gf_CHA=49 |ga_CHA=56
+|win_COR=15 |draw_COR=10 |loss_COR=13 |gf_COR=48 |ga_COR=42
+|win_CTB=11 |draw_CTB=13 |loss_CTB=14 |gf_CTB=41 |ga_CTB=42
+|win_CRU=14 |draw_CRU=9 |loss_CRU=15 |gf_CRU=48 |ga_CRU=49
+|win_FIG=8 |draw_FIG=13 |loss_FIG=17 |gf_FIG=30 |ga_FIG=50
+|win_FLA=20 |draw_FLA=11 |loss_FLA=7 |gf_FLA=52 |ga_FLA=35
+|win_FLU=13 |draw_FLU=11 |loss_FLU=14 |gf_FLU=45 |ga_FLU=45
+|win_GRE=14 |draw_GRE=11 |loss_GRE=13 |gf_GRE=41 |ga_GRE=44
+|win_INT=11 |draw_INT=10 |loss_INT=17 |gf_INT=35 |ga_INT=41
+|win_PAL=24 |draw_PAL=8 |loss_PAL=6 |gf_PAL=62 |ga_PAL=32
+|win_PON=15 |draw_PON=8 |loss_PON=15 |gf_PON=48 |ga_PON=52
+|win_SCR=8 |draw_SCR=7 |loss_SCR=23 |gf_SCR=45 |ga_SCR=69
+|win_SAN=22 |draw_SAN=5 |loss_SAN=11 |gf_SAN=59 |ga_SAN=35
+|win_SPA=14 |draw_SPA=10 |loss_SPA=14 |gf_SPA=44 |ga_SPA=36
+|win_SPT=13 |draw_SPT=8 |loss_SPT=17 |gf_SPT=49 |ga_SPT=55
+|win_VIT=12 |draw_VIT=9 |loss_VIT=17 |gf_VIT=51 |ga_VIT=53
+
+<!---Competition rules-->
+|winpoints=3
+|drawpoints=1
+|losspoints=0
+|class_rules=1) points; 2) wins; 3) goal difference; 4) goals scored; 5) head-to-head results; 6) least red cards received; 7) least yellow cards received; 8) draw.
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_LIBG=green1 |text_LIBG=Qualification for [[2017 Copa Libertadores|2017 Copa Libertadores group stage]]
+|col_LIB1=green2 |text_LIB1=Qualification for [[2017 Copa Libertadores|2017 Copa Libertadores first stage]]
+|col_REL=red1 |text_REL=Relegation to [[2017 Campeonato Brasileiro Série B]]
+|col_CSA=#97DEFF |text_CSA=Qualification for [[2017 Copa Sudamericana]]
+
+<!--Status-->
+|status_AME=R|status_FIG=R|status_INT=R|status_PAL=C|status_SCR=R
+
+<!--Notes-->
+|hth_CAM=The matchday 38 game between Chapecoense and Atlético Mineiro was cancelled after both teams declined to play following the [[LaMia Flight 2933|Chapecoense team plane crash]].<ref name=ESPN>{{cite news|url=http://www.espnfc.com/futebol-brasileiro/story/3009180/atletico-mineiro-say-they-wont-play-final-round-match-vs-chapecoense|title=Atletico Mineiro say they won't play final-round match vs. Chapecoense|agency=Associated Press|date=1 December 2016|work=ESPN FC|publisher=ESPN|access-date=10 December 2016}}</ref> Both teams received a double [[walkover]] (3–0 loss for each team).<ref>{{cite web|url=http://www.cbf.com.br/noticias/campeonato-brasileiro-serie-a/botafogo-e-atletico-pr-conquistam-vaga-no-g-6#.WE7hS7LhCUk|title=Na Liberta! Fogão e Furacão carimbam passaporte|quote=Na Arena Condá, em Chapecó (SC), a partida entre Chapecoense e Atlético-MG não aconteceu e as equipes receberam um W.O. duplo, que consiste em derrota por 3 a 0 para cada um dos times. A Chape fechou a competição com 52 pontos, no 11º lugar, e o Galo ficou na quarta posição, com 62. (At the Arena Condá, in Chapecó (Santa Catarina), the match between Chapecoense and Atlético Mineiro did not happen and the teams receive a double walkover, which consists in a 3–0 loss for both teams. Chape ended the competition with 52 points, in the 11th place, and the Galo ended in the fourth position, with 62.)|language=pt|publisher=CBF|access-date=11 December 2016}}</ref>
+|hth_CHA=CAM
+}}</onlyinclude>
+
+===Positions by round===
+{{#invoke:sports rbr table|table|sortable = y|legendpos = br
+| team1 = [[América Futebol Clube (MG)|América Mineiro]]
+| pos1  = 14/20/18/18/20/17/19/20/19/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/19/19/20/20/20/20/20
+
+| team2 = [[Clube Atlético Mineiro|Atlético&nbsp;Mineiro]]
+| pos2  = 3/ 4/14/11/12/12/16/18/14/11/ 8/ 7/ 6/10/ 7/ 7/ 6/ 5/ 2/ 4/ 2/ 3/ 3/ 3/ 3/ 3/ 3/ 3/ 3/ 3/ 3/ 3/ 4/ 4/ 4/ 4/ 4/ 4
+
+| team3 = [[Clube Atlético Paranaense|Atlético&nbsp;Paranaense]]
+| pos3  = 20/19/20/16/19/14/11/12/10/ 9/ 7/10/ 7/ 7/ 5/ 5/ 7/ 7/ 7/ 8/ 9/ 9/ 9/ 9/10/ 7/ 6/ 6/ 6/ 9/ 7/ 7/ 6/ 6/ 6/ 5/ 5/ 6
+
+| team4 = [[Botafogo de Futebol e Regatas|Botafogo]]
+| pos4  = 15/17/ 8/13/16/20/20/16/18/19/17/18/16/14/15/18/14/16/13/13/11/11/10/10/11/ 9/10/ 8/ 7/ 5/ 5/ 5/ 5/ 5/ 5/ 6/ 6/ 5
+
+| team5 = [[Associação Chapecoense de Futebol|Chapecoense]]
+| pos5  = 8/ 2/ 5/ 9/ 6/ 5/ 6/11/ 5/ 7/10/ 8/11/13/13/10/11/10/11/10/10/10/11/11/ 9/10/11/11/11/11/11/12/11/10/10/ 9/ 9/11
+
+| team6 = [[Sport Club Corinthians Paulista|Corinthians]]
+| pos6  = 9/15/ 6/ 4/ 3/ 1/ 4/ 5/ 4/ 6/ 4/ 2/ 2/ 2/ 2/ 2/ 1/ 3/ 3/ 5/ 3/ 4/ 4/ 4/ 5/ 5/ 7/ 7/ 9/ 8/ 6/ 6/ 7/ 7/ 7/ 7/ 7/ 7
+
+| team7 = [[Coritiba Foot Ball Club|Coritiba]]
+| pos7  = 4/ 9/ 9/14/17/19/17/15/16/17/19/16/17/15/18/15/17/18/16/16/14/15/12/12/13/13/13/12/12/12/14/14/15/15/14/14/14/15
+
+| team8 = [[Cruzeiro Esporte Clube|Cruzeiro]]
+| pos8  = 16/16/19/19/14/18/15/17/20/16/13/14/14/16/19/19/19/19/18/18/17/16/13/13/16/15/17/16/14/13/13/13/13/13/11/12/13/12
+
+| team9 = [[Figueirense Futebol Clube|Figueirense]]
+| pos9  = 10/14/16/17/11/15/12/13/12/10/12/15/15/17/16/17/15/15/17/17/18/18/17/17/17/17/16/17/18/18/18/18/18/18/18/18/18/18
+
+| team10 = [[Clube de Regatas do Flamengo|Flamengo]]
+| pos10  = 5/12/10/ 5/ 4/ 6/ 7/ 7/ 7/ 4/ 6/ 5/ 8/ 6/ 6/ 6/ 5/ 6/ 4/ 6/ 4/ 2/ 2/ 2/ 2/ 2/ 2/ 2/ 2/ 2/ 2/ 2/ 2/ 3/ 3/ 3/ 2/ 3
+
+| team11 = [[Fluminense FC|Fluminense]]
+| pos11  = 6/ 3/12/ 7/ 8/ 8/ 8/ 8/ 9/12/ 9/12/12/11/10/12/ 8/ 8/ 8/ 7/ 7/ 7/ 7/ 7/ 7/ 6/ 5/ 5/ 5/ 6/ 9/ 9/ 9/ 9/ 9/11/12/13
+
+| team12 = [[Grêmio Foot-Ball Porto Alegrense|Grêmio]]
+| pos12  = 11/ 7/ 2/ 2/ 2/ 2/ 3/ 3/ 3/ 3/ 5/ 3/ 3/ 3/ 3/ 3/ 4/ 4/ 6/ 3/ 6/ 6/ 6/ 6/ 8/11/ 8/ 9/ 8/ 7/ 8/ 8/ 8/ 8/ 8/ 8/ 8/ 9
+
+| team13 = [[Sport Club Internacional|Internacional]]
+| pos13  = 12/ 5/ 3/ 1/ 1/ 3/ 1/ 1/ 2/ 2/ 2/ 4/ 5/ 9/11/11/13/14/14/15/15/17/15/15/18/18/18/18/17/17/16/15/16/17/17/17/17/17
+
+| team14 = [[Sociedade Esportiva Palmeiras|Palmeiras]]
+| pos14  = 1/ 8/ 4/ 4/ 5/ 4/ 2/ 2/ 1/ 1/ 1/ 1/ 1/ 1/ 1/ 1/ 3/ 2/ 1/ 1/ 1/ 1/ 1/ 1/ 1/ 1/ 1/ 1/ 1/ 1/ 1/ 1/ 1/ 1/ 1/ 1/ 1/ 1
+
+| team15 = [[Associação Atlética Ponte Preta|Ponte Preta]]
+| pos15  = 13/ 6/15/15/10/13/10/ 9/11/13/14/11/ 9/ 7/ 8/ 8/ 9/ 9/ 9/ 9/ 8/ 8/ 8/ 8/ 6/ 8/ 9/10/10/10/10/10/10/12/12/10/10/ 8
+
+| team16 = [[Santa Cruz Futebol Clube|Santa Cruz]]
+| pos16  = 2/ 1/ 1/ 3/ 7/ 9/14/10/13/15/18/19/19/18/14/16/18/17/19/19/19/19/19/19/19/19/19/19/19/19/19/20/20/19/19/19/19/19
+
+| team17 = [[Santos FC|Santos]]
+| pos17  = 17/10/ 7/12/15/11/ 5/ 4/ 8/ 5/ 3/ 6/ 4/ 4/ 4/ 4/ 2/ 1/ 5/ 2/ 5/ 5/ 5/ 5/ 4/ 4/ 4/ 4/ 4/ 4/ 4/ 4/ 3/ 2/ 2/ 2/ 3/ 2
+
+| team18 = [[São Paulo FC|São Paulo]]
+| pos18  = 7/11/11/ 6/ 9/ 7/ 9/ 6/ 6/ 8/11/ 9/10/ 8/ 9/ 9/10/11/10/12/12/12/14/14/12/12/12/14/13/14/12/11/12/11/13/13/11/10
+
+| team19 = [[Sport Club do Recife|Sport]]
+| pos19  = 18/18/17/20/18/16/18/19/17/18/16/17/18/19/17/14/12/12/12/11/13/13/16/16/14/14/14/15/16/16/15/16/14/14/15/15/16/14
+
+| team20 = [[Esporte Clube Vitória|Vitória]]
+| pos20  = 19/13/13/10/13/10/13/14/15/14/15/13/13/12/12/13/16/13/15/14/16/14/18/18/15/16/15/13/15/15/17/17/17/16/16/16/15/16
+
+| color_1   = #FFD700|text_1 = 
+| color_2   = #D0F0C0|text_2 = 
+| color_3-4 = #E8FFD8|text_3-4 = 
+| color_17- = #FFCCCC|text_17- =
+
+| source = [http://globoesporte.globo.com/futebol/brasileirao-serie-a/ globoesporte.com]
+| date   = December 2016
+}}
+
+===Result table===
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|team1=AME|team2=CAM|team3=CAP|team4=BOT|team5=CHA
+|team6=COR|team7=CTB|team8=CRU|team9=FIG|team10=FLA
+|team11=FLU|team12=GRE|team13=INT|team14=PAL|team15=PON
+|team16=SCR|team17=SAN|team18=SPA|team19=SPT|team20=VIT
+
+|name_AME=[[América Futebol Clube (MG)|América Mineiro]]
+|match_AME_CAM=0–1
+|match_AME_CAP=1–0
+|match_AME_BOT=1–0
+|match_AME_CHA=1–2
+|match_AME_COR=0–2
+|match_AME_CTB=2–1
+|match_AME_CRU=0–2
+|match_AME_FIG=1–0
+|match_AME_FLA=0–1
+|match_AME_FLU=0–1
+|match_AME_GRE=0–0
+|match_AME_INT=1–0
+|match_AME_PAL=0–2
+|match_AME_PON=1–2
+|match_AME_SCR=0–3
+|match_AME_SAN=1–0
+|match_AME_SPA=1–0
+|match_AME_SPT=2–2
+|match_AME_VIT=1–1
+
+|name_CAM=[[Clube Atlético Mineiro|Atlético Mineiro]]
+|match_CAM_AME=3–0
+|match_CAM_CAP=1–0
+|match_CAM_BOT=5–3
+|match_CAM_CHA=3–1
+|match_CAM_COR=2–1
+|match_CAM_CTB=2–1
+|match_CAM_CRU=[[Clássico Mineiro|2–3]]
+|match_CAM_FIG=3–0
+|match_CAM_FLA=2–2
+|match_CAM_FLU=1–1
+|match_CAM_GRE=0–3
+|match_CAM_INT=3–1
+|match_CAM_PAL=1–1
+|match_CAM_PON=3–0
+|match_CAM_SCR=3–0
+|match_CAM_SAN=1–0
+|match_CAM_SPA=1–2
+|match_CAM_SPT=1–0
+|match_CAM_VIT=2–1
+
+|name_CAP=[[Clube Atlético Paranaense|Atlético Paranaense]]
+|match_CAP_AME=1–0
+|match_CAP_CAM=1–1
+|match_CAP_BOT=1–0
+|match_CAP_CHA=3–1
+|match_CAP_COR=2–0
+|match_CAP_CTB=[[Atletiba|2–0]]
+|match_CAP_CRU=1–0
+|match_CAP_FIG=2–1
+|match_CAP_FLA=0–0
+|match_CAP_FLU=1–0
+|match_CAP_GRE=2–0
+|match_CAP_INT=2–1
+|match_CAP_PAL=0–1
+|match_CAP_PON=3–0
+|match_CAP_SCR=1–0
+|match_CAP_SAN=1–0
+|match_CAP_SPA=1–0
+|match_CAP_SPT=2–0
+|match_CAP_VIT=1–1
+
+|name_BOT=[[Botafogo de Futebol e Regatas|Botafogo]]
+|match_BOT_AME=3–1
+|match_BOT_CAM=3–2
+|match_BOT_CAP=2–1
+|match_BOT_CHA=0–2
+|match_BOT_COR=2–0
+|match_BOT_CTB=0–0
+|match_BOT_CRU=0–1
+|match_BOT_FIG=0–0
+|match_BOT_FLA=3–3
+|match_BOT_FLU=1–0
+|match_BOT_GRE=2–1
+|match_BOT_INT=1–0
+|match_BOT_PAL=3–1
+|match_BOT_PON=1–1
+|match_BOT_SCR=2–1
+|match_BOT_SAN=0–1
+|match_BOT_SPA=0–1
+|match_BOT_SPT=3–0
+|match_BOT_VIT=1–1
+
+|name_CHA=[[Associação Chapecoense de Futebol|Chapecoense]]
+|match_CHA_AME=3–1
+|match_CHA_CAM=C
+|match_CHA_CAM_note=The Chapecoense vs Atletico Mineiro game in Matchday 38 was cancelled by mutual agreement in the wake of the plane crash involving the Chapecoense team
+|match_CHA_CAP=0–0
+|match_CHA_BOT=2–1
+|match_CHA_COR=0–2
+|match_CHA_CTB=1–0
+|match_CHA_CRU=3–2
+|match_CHA_FIG=1–0
+|match_CHA_FLA=1–3
+|match_CHA_FLU=0–0
+|match_CHA_GRE=3–3
+|match_CHA_INT=1–0
+|match_CHA_PAL=1–1
+|match_CHA_PON=2–2
+|match_CHA_SCR=1–1
+|match_CHA_SAN=0–1
+|match_CHA_SPA=2–0
+|match_CHA_SPT=3–0
+|match_CHA_VIT=1–4
+
+|name_COR=[[Sport Club Corinthians Paulista|Corinthians]]
+|match_COR_AME=2–0
+|match_COR_CAM=0–0
+|match_COR_CAP=0–0
+|match_COR_BOT=3–1
+|match_COR_CHA=1–1
+|match_COR_CTB=2–1
+|match_COR_CRU=1–1
+|match_COR_FIG=1–1
+|match_COR_FLA=4–0
+|match_COR_FLU=0–1
+|match_COR_GRE=0–0
+|match_COR_INT=1–0
+|match_COR_PAL=[[Paulista Derby|0–2]]
+|match_COR_PON=3–0
+|match_COR_SCR=2–1
+|match_COR_SAN=[[Clássico Alvinegro|1–0]]
+|match_COR_SPA=[[Clássico Majestoso|1–1]]
+|match_COR_SPT=3–0
+|match_COR_VIT=2–1
+
+|name_CTB=[[Coritiba Foot Ball Club|Coritiba]]
+|match_CTB_AME=3–0
+|match_CTB_CAM=2–0
+|match_CTB_CAP=[[Atletiba|1–0]]
+|match_CTB_BOT=0–0
+|match_CTB_CHA=3–4
+|match_CTB_COR=1–1
+|match_CTB_CRU=1–0
+|match_CTB_FIG=0–0
+|match_CTB_FLA=0–2
+|match_CTB_FLU=1–1
+|match_CTB_GRE=4–0
+|match_CTB_INT=1–1
+|match_CTB_PAL=2–2
+|match_CTB_PON=3–1
+|match_CTB_SCR=1–0
+|match_CTB_SAN=2–1
+|match_CTB_SPA=1–1
+|match_CTB_SPT=3–2
+|match_CTB_VIT=0–1
+
+|name_CRU=[[Cruzeiro Esporte Clube|Cruzeiro]]
+|match_CRU_AME=1–1
+|match_CRU_CAM=[[Clássico Mineiro|1–1]]
+|match_CRU_CAP=0–3
+|match_CRU_BOT=0–2
+|match_CRU_CHA=0–0
+|match_CRU_COR=3–2
+|match_CRU_CTB=2–2
+|match_CRU_FIG=2–2
+|match_CRU_FLA=0–1
+|match_CRU_FLU=4–2
+|match_CRU_GRE=1–0
+|match_CRU_INT=4–2
+|match_CRU_PAL=2–1
+|match_CRU_PON=2–0
+|match_CRU_SCR=2–0
+|match_CRU_SAN=2–2
+|match_CRU_SPA=0–1
+|match_CRU_SPT=1–2
+|match_CRU_VIT=2–2
+
+|name_FIG=[[Figueirense Futebol Clube|Figueirense]]
+|match_FIG_AME=2–2
+|match_FIG_CAM=1–1
+|match_FIG_CAP=1–0
+|match_FIG_BOT=0–1
+|match_FIG_CHA=1–1
+|match_FIG_COR=1–1
+|match_FIG_CTB=0–0
+|match_FIG_CRU=1–2
+|match_FIG_FLA=1–0
+|match_FIG_FLU=1–0
+|match_FIG_GRE=0–0
+|match_FIG_INT=3–2
+|match_FIG_PAL=1–2
+|match_FIG_PON=0–0
+|match_FIG_SCR=3–1
+|match_FIG_SAN=2–2
+|match_FIG_SPA=1–0
+|match_FIG_SPT=1–1
+|match_FIG_VIT=1–0
+
+|name_FLA=[[Clube de Regatas do Flamengo|Flamengo]]
+|match_FLA_AME=2–1
+|match_FLA_CAM=2–0
+|match_FLA_CAP=1–0
+|match_FLA_BOT=0–0
+|match_FLA_CHA=2–2
+|match_FLA_COR=2–2
+|match_FLA_CTB=2–2
+|match_FLA_CRU=2–1
+|match_FLA_FIG=2–0
+|match_FLA_FLU=[[Fla-Flu|1–2]]
+|match_FLA_GRE=2–1
+|match_FLA_INT=1–0
+|match_FLA_PAL=1–2
+|match_FLA_PON=2–1
+|match_FLA_SCR=3–0
+|match_FLA_SAN=2–0
+|match_FLA_SPA=2–2
+|match_FLA_SPT=1–0
+|match_FLA_VIT=1–0
+
+|name_FLU=[[Fluminense FC|Fluminense]]
+|match_FLU_AME=1–0
+|match_FLU_CAM=4–2
+|match_FLU_CAP=1–1
+|match_FLU_BOT=1–0
+|match_FLU_CHA=1–2
+|match_FLU_COR=1–0
+|match_FLU_CTB=0–0
+|match_FLU_CRU=2–0
+|match_FLU_FIG=3–2
+|match_FLU_FLA=[[Fla-Flu|1–2]]
+|match_FLU_GRE=1–1
+|match_FLU_INT=1–1
+|match_FLU_PAL=0–2
+|match_FLU_PON=3–0
+|match_FLU_SCR=2–2
+|match_FLU_SAN=2–4
+|match_FLU_SPA=0–1
+|match_FLU_SPT=3–1
+|match_FLU_VIT=2–2
+
+|name_GRE=[[Grêmio Foot-Ball Porto Alegrense|Grêmio]]
+|match_GRE_AME=3–0
+|match_GRE_CAM=1–1
+|match_GRE_CAP=1–0
+|match_GRE_BOT=0–1
+|match_GRE_CHA=1–0
+|match_GRE_COR=3–0
+|match_GRE_CTB=2–0
+|match_GRE_CRU=2–0
+|match_GRE_FIG=2–1
+|match_GRE_FLA=1–0
+|match_GRE_FLU=0–1
+|match_GRE_INT=[[Grenal|0–0]]
+|match_GRE_PAL=0–0
+|match_GRE_PON=1–0
+|match_GRE_SCR=0–0
+|match_GRE_SAN=3–2
+|match_GRE_SPA=1–0
+|match_GRE_SPT=0–3
+|match_GRE_VIT=1–2
+
+|name_INT=[[Sport Club Internacional|Internacional]]
+|match_INT_AME=3–1
+|match_INT_CAM=2–0
+|match_INT_CAP=1–0
+|match_INT_BOT=2–3
+|match_INT_CHA=0–0
+|match_INT_COR=0–1
+|match_INT_CTB=1–0
+|match_INT_CRU=1–0
+|match_INT_FIG=1–0
+|match_INT_FLA=2–1
+|match_INT_FLU=2–2
+|match_INT_GRE=[[Grenal|0–1]]
+|match_INT_PAL=0–1
+|match_INT_PON=1–1
+|match_INT_SCR=1–1
+|match_INT_SAN=2–1
+|match_INT_SPA=1–1
+|match_INT_SPT=1–0
+|match_INT_VIT=0–1
+
+|name_PAL=[[Sociedade Esportiva Palmeiras|Palmeiras]]
+|match_PAL_AME=2–0
+|match_PAL_CAM=0–1
+|match_PAL_CAP=4–0
+|match_PAL_BOT=1–0
+|match_PAL_CHA=1–0
+|match_PAL_COR=[[Paulista Derby|1–0]]
+|match_PAL_CTB=2–1
+|match_PAL_CRU=0–0
+|match_PAL_FIG=4–0
+|match_PAL_FLA=1–1
+|match_PAL_FLU=2–0
+|match_PAL_GRE=4–3
+|match_PAL_INT=1–0
+|match_PAL_PON=2–2
+|match_PAL_SCR=3–1
+|match_PAL_SAN=[[Clássico da Saudade|1–1]]
+|match_PAL_SPA=[[Choque-Rei|2–1]]
+|match_PAL_SPT=2–1
+|match_PAL_VIT=2–1
+
+|name_PON=[[Associação Atlética Ponte Preta|Ponte Preta]]
+|match_PON_AME=1–1
+|match_PON_CAM=1–2
+|match_PON_CAP=3–2
+|match_PON_BOT=2–0
+|match_PON_CHA=2–1
+|match_PON_COR=2–0
+|match_PON_CTB=2–0
+|match_PON_CRU=0–4
+|match_PON_FIG=2–0
+|match_PON_FLA=1–2
+|match_PON_FLU=1–0
+|match_PON_GRE=3–0
+|match_PON_INT=2–2
+|match_PON_PAL=2–1
+|match_PON_SCR=3–0
+|match_PON_SAN=1–2
+|match_PON_SPA=1–0
+|match_PON_SPT=2–1
+|match_PON_VIT=2–0
+
+|name_SCR=[[Santa Cruz Futebol Clube|Santa Cruz]]
+|match_SCR_AME=1–0
+|match_SCR_CAM=3–3
+|match_SCR_CAP=1–0
+|match_SCR_BOT=0–1
+|match_SCR_CHA=2–2
+|match_SCR_COR=2–4
+|match_SCR_CTB=0–1
+|match_SCR_CRU=4–1
+|match_SCR_FIG=1–0
+|match_SCR_FLA=0–1
+|match_SCR_FLU=0–1
+|match_SCR_GRE=5–1
+|match_SCR_INT=1–0
+|match_SCR_PAL=2–3
+|match_SCR_PON=0–3
+|match_SCR_SAN=0–2
+|match_SCR_SPA=1–2
+|match_SCR_SPT=0–1
+|match_SCR_VIT=4–1
+
+|name_SAN=[[Santos FC|Santos]]
+|match_SAN_AME=1–0
+|match_SAN_CAM=3–0
+|match_SAN_CAP=2–0
+|match_SAN_BOT=3–0
+|match_SAN_CHA=3–0
+|match_SAN_COR=[[Clássico Alvinegro|2–1]]
+|match_SAN_CTB=2–1
+|match_SAN_CRU=2–0
+|match_SAN_FIG=0–1
+|match_SAN_FLA=0–0
+|match_SAN_FLU=2–1
+|match_SAN_GRE=1–1
+|match_SAN_INT=0–1
+|match_SAN_PAL=[[Clássico da Saudade|1–0]]
+|match_SAN_PON=3–1
+|match_SAN_SCR=3–2
+|match_SAN_SPA=[[San-São|3–0]]
+|match_SAN_SPT=2–0
+|match_SAN_VIT=3–2
+
+|name_SPA=[[São Paulo FC|São Paulo]]
+|match_SPA_AME=3–0
+|match_SPA_CAM=1–2
+|match_SPA_CAP=1–2
+|match_SPA_BOT=0–1
+|match_SPA_CHA=2–2
+|match_SPA_COR=[[Clássico Majestoso|4–0]]
+|match_SPA_CTB=0–0
+|match_SPA_CRU=1–0
+|match_SPA_FIG=3–1
+|match_SPA_FLA=0–0
+|match_SPA_FLU=2–1
+|match_SPA_GRE=1–1
+|match_SPA_INT=1–2
+|match_SPA_PAL=[[Choque-Rei|1–0]]
+|match_SPA_PON=2–0
+|match_SPA_SCR=5–0
+|match_SPA_SAN=[[San-São|0–1]]
+|match_SPA_SPT=0–0
+|match_SPA_VIT=2–0
+
+|name_SPT=[[Sport Club do Recife|Sport]]
+|match_SPT_AME=1–1
+|match_SPT_CAM=4–4
+|match_SPT_CAP=2–0
+|match_SPT_BOT=1–1
+|match_SPT_CHA=5–1
+|match_SPT_COR=0–2
+|match_SPT_CTB=0–1
+|match_SPT_CRU=0–1
+|match_SPT_FIG=2–0
+|match_SPT_FLA=1–0
+|match_SPT_FLU=2–1
+|match_SPT_GRE=4–2
+|match_SPT_INT=1–1
+|match_SPT_PAL=1–3
+|match_SPT_PON=1–0
+|match_SPT_SCR=5–3
+|match_SPT_SAN=1–0
+|match_SPT_SPA=1–1
+|match_SPT_VIT=1–0
+
+|name_VIT=[[Esporte Clube Vitória|Vitória]]
+|match_VIT_AME=2–1
+|match_VIT_CAM=1–1
+|match_VIT_CAP=3–2
+|match_VIT_BOT=0–1
+|match_VIT_CHA=1–2
+|match_VIT_COR=3–2
+|match_VIT_CTB=3–1
+|match_VIT_CRU=0–1
+|match_VIT_FIG=4–0
+|match_VIT_FLA=1–2
+|match_VIT_FLU=0–0
+|match_VIT_GRE=0–1
+|match_VIT_INT=1–0
+|match_VIT_PAL=1–2
+|match_VIT_PON=1–1
+|match_VIT_SCR=2–2
+|match_VIT_SAN=2–3
+|match_VIT_SPA=2–0
+|match_VIT_SPT=3–2
+
+|source= [http://globoesporte.globo.com/futebol/brasileirao-serie-a/ Globo Esporte]
+|update=11 December 2016
+}}
+
+==Season statistics==
+{{col-start}}
+{{col-2}}
+
+===Top scorers===
+{{updated|matches played on 11 December 2016}}<ref name="Globo Esporte">{{cite web|url=http://globoesporte.globo.com/futebol/brasileirao-serie-a/|title=tabela - brasileirão série a - GloboEsporte.com|website=globoesporte.globo.com}}</ref>
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Goals
+|-
+|rowspan="3"|1
+| align="left"|{{flagicon|BRA}} [[Diego Souza (footballer, born 1985)|Diego Souza]]
+| align="left"|[[Sport Club do Recife|Sport]]
+|rowspan="3"|'''14'''
+|-
+| align="left" |{{flagicon|BRA}} [[Fred (footballer, born 1983)|Fred]]
+| align="left" |[[Clube Atlético Mineiro|Atlético Mineiro]]
+|-
+| align="left" |{{flagicon|BRA}} [[William Pottker]]
+| align="left" |[[Associação Atlética Ponte Preta|Ponte Preta]]
+|-
+|rowspan="1"|2
+| align="left" |{{flagicon|BRA}} [[Grafite]]
+| align="left" |[[Santa Cruz Futebol Clube|Santa Cruz]]
+|rowspan="1"|13
+|-
+|rowspan="4"|5
+| align="left"|{{flagicon|BRA}} [[Robinho]]
+| align="left"|[[Clube Atlético Mineiro|Atlético Mineiro]]
+|rowspan="4"|12
+|-
+| align="left" |{{flagicon|BRA}} [[Gabriel Jesus]]
+| align="left" |[[Sociedade Esportiva Palmeiras|Palmeiras]]
+|-
+| align="left"|{{flagicon|BRA}} [[Sassá (footballer)|Sassá]]
+| align="left"|[[Botafogo de Futebol e Regatas|Botafogo]]
+|-
+| align="left" |{{flagicon|BRA}} [[Mário Sérgio Santos Costa|Marinho]]
+| align="left" |[[Esporte Clube Vitória|Vitória]]
+|-
+|9
+| align="left" |{{flagicon|BRA}} [[Ricardo Oliveira]]
+| align="left" |[[Santos FC|Santos]]
+|11
+|-
+| rowspan="4"|10
+| align="left" |{{flagicon|BRA}} [[Vitor Bueno]]
+| align="left" |[[Santos FC|Santos]]
+| rowspan="4"|10
+|-
+| align="left" |{{flagicon|BRA}} [[Bruno Rangel]]
+| align="left" |[[Associação Chapecoense de Futebol|Chapecoense]]
+|-
+| align="left" |{{flagicon|COL}} [[Jonathan Copete]]
+| align="left" |[[Santos FC|Santos]]
+|-
+| align="left" |{{flagicon|BRA}} [[Keno (footballer)|Keno]]
+| align="left" |[[Santa Cruz Futebol Clube|Santa Cruz]]
+|}
+{{col-2}}
+
+=== Assists ===
+{| class="wikitable"
+|-
+!Total<ref>{{cite web|url=http://espndeportes.espn.com/futbol/estadisticas/asistencias/_/league/bra.1/futebol-brasileiro|title=Estadísticas de la liga Futebol Brasileiro: Líderes en Asistencias - Brasileirao 2016|language=es|publisher=ESPN Deportes|access-date=5 October 2016|archive-date=22 July 2016|archive-url=https://web.archive.org/web/20160722224037/http://espndeportes.espn.go.com/futbol/estadisticas/asistencias/_/league/bra.1/futebol-brasileiro|url-status=live}}</ref>
+!Player
+!Club
+|-
+|rowspan="2" align=center valign="center"|'''10'''
+|{{flagicon|BRA}} [[Gustavo Scarpa]]
+|Fluminense
+|-
+|{{flagicon|BRA}} [[Eduardo Pereira Rodrigues|Dudu]]
+|Palmeiras
+|-
+|align=center valign="center"|9
+|{{flagicon|URU}} [[Giorgian De Arrascaeta]]
+|Cruzeiro
+|-
+|rowspan="2" align=center valign="center"|8
+|{{flagicon|BRA}} [[Diego Renan]]
+|Vitória
+|-
+|{{flagicon|BRA}} [[Robinho]]
+|Atlético Mineiro
+|-
+|rowspan="2" align=center valign="center"|7
+|{{flagicon|BRA}} [[Éverton Cardoso da Silva|Éverton]]
+|Flamengo
+|-
+|{{flagicon|BRA}} [[Keno (footballer)|Keno]]
+|Santa Cruz
+|-
+|rowspan="8" align=center valign="center"|6
+|{{flagicon|BRA}} [[Cleiton Xavier]]
+|Palmeiras
+|-
+|{{flagicon|BRA}} [[Juan Maldonado Jaimez|Juan]]
+|Coritiba
+|-
+|{{flagicon|BRA}} [[Róbson Michael Signorini|Robinho]]
+|Cruzeiro
+|-
+|{{flagicon|BRA}} [[Fernando Camilo Farias|Camilo]]
+|Botafogo
+|-
+|{{flagicon|PAR}} [[Ángel Romero (footballer)|Ángel Romero]]
+|Corinthians
+|-
+|{{flagicon|BRA}} [[Mário Sérgio Santos Costa|Marinho]]
+|Vítoria
+|-
+|{{flagicon|BRA}} [[Pará (footballer, born 1986)|Pará]]
+|Flamengo
+|-
+|{{flagicon|BRA}} [[Diego Souza (footballer, born 1985)|Diego Souza]]
+|Sport
+|}
+{{col-end}}
+{{col-start}}
+{{col-2}}
+
+=== Hat-tricks ===
+{|class="wikitable"
+|-
+! Player!! For !! Against !! Result !! Date !!{{Tooltip|Ref.|References}}
+|-
+| {{flagicon|BRA}} [[Bruno Rangel]] || Chapecoense || Coritiba || align="center"|4–3 || 1 June || align="center"|<ref>{{cite web|url=http://esporte.uol.com.br/futebol/campeonatos/brasileiro/serie-a/ultimas-noticias/2016/06/01/bruno-rangel-marca-tres-e-chapecoense-vence-o-coritiba-em-jogo-de-sete-gols.htm|title=Bruno Rangel marca três e Chapecoense vence o Coritiba em jogo de sete gols|date=1 June 2016|publisher=UOL Esporte|access-date=1 June 2016}}</ref>
+|-
+| {{flagicon|BRA}} [[Sassá (footballer)|Sassá]] || Botafogo || América-MG || align="center"|3–1 || 15 June || align="center"|<ref>{{cite web|url=http://oglobo.globo.com/esportes/em-noite-de-sassa-botafogo-derrota-america-mg-19517382|title=Em noite de Sassá, Botafogo derrota o América-MG|date=15 June 2016|publisher=O Globo|access-date=15 June 2016}}</ref>
+|-
+| {{flagicon|BRA}} [[Rafael Sóbis]] || Cruzeiro || Internacional || align="center"|4–2 || 4 August || align="center"|<ref>{{cite web|url=http://globoesporte.globo.com/mg/futebol/brasileirao-serie-a/noticia/2016/08/em-noite-empolgante-sobis-faz-tres-e-cruzeiro-bate-internacional-por-4-2.html|title=Em noite empolgante, Sóbis faz três, e Cruzeiro bate Internacional por 4 a 2 |date=4 August 2016|publisher=GloboEsporte.com|access-date=4 August 2016}}</ref>
+|}
+{{col-2}}
+
+===Clean sheets===
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Clean<br />sheets
+|-
+|rowspan="1"|1
+|align="left"|{{flagicon|BRA}} [[Marcelo Grohe]]
+|align="left"|Grêmio
+|rowspan="1"|15
+|-
+|}
+{{col-end}}
+
+==Awards==
+===Annual awards===
+{| class="wikitable"
+|-
+! Award
+! Winner
+! Club
+|-
+| Coach of the Year
+| {{flagicon|BRA}} [[Cuca (footballer, born 1963)|Cuca]]
+| [[Sociedade Esportiva Palmeiras|Palmeiras]]
+|-
+| Bola de Ouro (Golden Ball)
+| {{flagicon|BRA}} [[Gabriel Jesus]]
+| [[Sociedade Esportiva Palmeiras|Palmeiras]]
+|-
+| Serie A Best Newcomer
+| {{flagicon|BRA}} [[Vitor Bueno]]
+| [[Santos FC]]
+|-
+| Craque do Campeonato (Player of the Year)
+| {{flagicon|BRA}} [[Gabriel Jesus]]
+| [[Sociedade Esportiva Palmeiras|Palmeiras]]
+|-
+| Craque da Galera (Fan Player of the Year)
+| {{flagicon|BRA}} [[Marcos Danilo Padilha|Danilo]]
+| [[Associação Chapecoense de Futebol|Chapecoense]]
+|-
+| Gol Mais Bonito (Best Goal)
+| {{flagicon|BRA}} [[Zé Roberto]]
+| [[Sociedade Esportiva Palmeiras|Palmeiras]]
+|}
+{| class="wikitable" style="text-align:center"
+|-
+! colspan="8" | [[Prêmio Craque do Brasileirão|Série A Team of the Year]]<ref>{{cite web |url=http://www.cbf.com.br/noticias/campeonato-brasileiro-serie-a/premio-brasileirao-define-selecao-do-campeonato?ref=bigfeatured#.WFIOoaIrKRt |title=Prêmio Brasileirão define seleção do campeonato |publisher=Confederação Brasileira de Futebol |author=Assessoria CBF |language=pt |date=12 December 2016 |access-date=15 December 2016}}</ref>
+|-
+|'''Goalkeeper'''
+| colspan="7" | {{flagicon|BRA}} [[Jailson Marcelino dos Santos|Jailson]] (Palmeiras)
+|-
+|'''Defence'''
+| {{flagicon|BRA}} [[Jean (footballer, born 1986)|Jean]] (Palmeiras)
+| {{flagicon|BRA}} [[Pedro Geromel]] (Grêmio)
+| {{flagicon|COL}} [[Yerry Mina]] (Palmeiras)
+|  {{flagicon|BRA}} [[Jorge (footballer, born 1996)|Jorge]] (Flamengo)
+|-
+|'''Midfield'''
+| {{flagicon|BRA}} [[Tchê Tchê]] (Palmeiras)
+| {{flagicon|BRA}} [[Moisés Lima Magalhães|Moisés]] (Palmeiras)
+| colspan="2" |{{flagicon|BRA}} [[Diego (footballer, born 1985)|Diego]] (Flamengo)
+|-
+|'''Attack'''
+| {{flagicon|BRA}} [[Dudu (footballer, born 1992)|Dudu]] (Palmeiras)
+| {{flagicon|BRA}} [[Robinho]] (Atlético Mineiro)
+| colspan="2" | {{flagicon|BRA}} [[Gabriel Jesus]] (Palmeiras)
+|}
+
+==Attendance==
+
+===Average home attendances===
+
+{|class="wikitable sortable"
+|-
+!width=25|{{Tooltip|Pos.|Position}}
+!width=160|Team
+!{{Tooltip|GP|Home games played}}
+!width=45|{{Tooltip|Total|Total season attendance}}
+!width=45|{{Tooltip|High|Highest season attendance}}
+!width=45|{{Tooltip|Low|Lowest season attendance}}
+!width=45|{{Tooltip|Average|Average season attendance}}
+|-
+| align=center | 1 || Palmeiras || align=center | 19 || align=center bgcolor="#98FB98"  | 620,998|| align=center  | 40,986 ||  align=center bgcolor="#98FB98" | 18,789 || align=center bgcolor="#98FB98" | 32,684
+|-
+| align=center | 2 || Corinthians || align=center | 19 || align=center | 547,096 || align=center   | 42,099 ||  align=center  |  17,135 ||  align=center | 28,795
+|-
+| align=center | 3 || Internacional || align=center | 19 || align=center  | 500,494 || align=center | 40,686 ||  align=center | 10,314 ||  align=center | 26,342
+|-
+| align=center | 4 || Flamengo || align=center | 19 || align=center| 466,291|| align=center  | 54,665 ||  align=center | 2,252 ||  align=center | 24,542
+|-
+| align=center | 5 || São Paulo || align=center | 19 || align=center| 428,739|| align=center bgcolor="#98FB98" | 54,996 ||  align=center | 7,836 || align=center | 22,565
+|-
+| align=center | 6 || Grêmio || align=center | 19 || align=center| 401,902 || align=center | 50,184 ||  align=center | 10,765 ||  align=center | 21,153
+|-
+| align=center | 7 || Cruzeiro || align=center | 19 || align=center| 398,973 || align=center | 49,208 ||  align=center | 7,735 || align=center | 20,999
+|-
+| align=center | 8 || Atlético Mineiro || align=center | 19 || align=center | 371,480 || align=center | 48,157 ||  align=center | 4,889 ||  align=center | 19,552
+|-
+| align=center | 9 || Sport || align=center | 19 || align=center | 305,321 || align=center | 26,719 ||  align=center | 5,218 ||  align=center | 16,070
+|-
+| align=center | 10 || Atlético Paranaense || align=center | 19 || align=center| 301,888 || align=center | 35,396 ||  align=center | 6,684 ||  align=center| 15,889
+|-
+| align=center | 11 || Vitória || align=center | 19 || align=center | 261,029 || align=center | 34,987 ||  align=center | 4,814 ||  align=center | 13,738
+|-
+| align=center | 12 || Santos || align=center | 19 || align=center| 215,336 || align=center | 24,586 ||  align=center | 4,468 ||  align=center | 11,333
+|-
+| align=center | 13 || Coritiba || align=center | 19 || align=center| 187,984 || align=center | 16,177||  align=center | 2,852 ||  align=center | 9,894
+|-
+| align=center | 14 || Santa Cruz || align=center | 19 || align=center| 183,197 || align=center | 16,951 ||  align=center | 1,665 ||  align=center | 9,642
+|-
+| align=center | 15 || Fluminense || align=center | 19 || align=center  | 176,224|| align=center | 39,877 ||  align=center | 917 ||  align=center | 9,275
+|-
+| align=center | 16 || Chapecoense  || align=center | 18 || align=center | 137,015 || align=center | 13,154 ||  align=center | 2,057 ||  align=center | 7,612
+|-
+| align=center | 17 || Botafogo || align=center | 19 || align=center| 140,260 || align=center  | 15,288 ||  align=center  | 883 ||  align=center | 7,382
+|-
+| align=center | 18 || Figueirense || align=center | 19 || align=center| 134,874|| align=center | 16,467 ||  align=center | 1,910 || align=center | 7,099
+|-
+| align=center | 19 || Ponte Preta || align=center | 19 || align=center| 107,985 || align=center bgcolor="#FFC0CB" | 10,912 ||  align=center | 3,086 ||  align=center | 5,683
+|-
+| align=center | 20 || América Mineiro || align=center | 19 || align=center bgcolor="#FFC0CB"  | 76,860 || align=center   | 27,895 ||  align=center bgcolor="#FFC0CB" | 796 ||  align=center bgcolor="#FFC0CB" | 4,045
+|-
+! align=center |&nbsp;– || Total !! align=center | 379 || 5,963,946 || align=center | 54,996 ||  align=center  | 796 ||  align=center | 15,736
+|}
+
+Updated to games played on 11 December 2016.
+
+{{notelist}}
+
+Source: [https://web.archive.org/web/20160901125908/http://app.globoesporte.globo.com/futebol/publico-no-brasil/campeonato-brasileiro/ GloboEsporte.com]
+
+==References==
+{{Reflist}}
+{{commons category}}
+
+{{Campeonato Brasileiro Série A}}
+{{2016 in Brazilian football}}
+{{2016 in South American football (CONMEBOL)}}
+
+{{DEFAULTSORT:2016 Campeonato Brasileiro Serie A}}
+[[Category:Campeonato Brasileiro Série A seasons]]
+[[Category:2016 in Brazilian football leagues|Campeonato Brasileiro Serie A]]

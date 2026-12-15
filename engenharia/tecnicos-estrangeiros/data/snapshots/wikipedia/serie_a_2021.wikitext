@@ -1,0 +1,1769 @@
+{{short description|Football league}}
+{{Infobox football league season
+| image = 2021 Campeonato Brasileiro Série A logo.png
+| competition = [[Campeonato Brasileiro Série A]]
+| season = [[2021 in Brazilian football|2021]]
+| dates = 29 May – 9 December 2021
+| num_teams = 20
+| winners = [[Clube Atlético Mineiro|Atlético Mineiro]] (3rd title)
+| continentalcup1 = [[2022 Copa Libertadores|Copa Libertadores]]
+| continentalcup1 qualifiers = [[Clube Atlético Mineiro|Atlético Mineiro]]<br/>[[Clube de Regatas do Flamengo|Flamengo]]<br/>{{nowrap|[[Sociedade Esportiva Palmeiras|Palmeiras]] (via [[2021 Copa Libertadores|Copa Libertadores]])}}<br/>[[Fortaleza Esporte Clube|Fortaleza]]<br/>[[Sport Club Corinthians Paulista|Corinthians]]<br/>[[Red Bull Bragantino]]<br/>[[Fluminense FC|Fluminense]]<br/>[[América Futebol Clube (MG)|América Mineiro]]<br/>[[Club Athletico Paranaense|Athletico Paranaense]]<br/>(via [[2021 Copa Sudamericana|Copa Sudamericana]])
+| continentalcup2 = [[2022 Copa Sudamericana|Copa Sudamericana]]
+| continentalcup2 qualifiers = [[Atlético Clube Goianiense|Atlético Goianiense]]<br/>[[Santos FC|Santos]]<br/>[[Ceará Sporting Club|Ceará]]<br/>[[Sport Club Internacional|Internacional]]<br/>[[São Paulo FC|São Paulo]]<br/>[[Cuiabá Esporte Clube|Cuiabá]]
+| relegated = [[Grêmio Foot-Ball Porto Alegrense|Grêmio]]<br/>[[Esporte Clube Bahia|Bahia]]<br/>[[Sport Club do Recife|Sport]]<br/>[[Associação Chapecoense de Futebol|Chapecoense]]
+| matches = 380
+| total goals = 842
+| league topscorer = [[Hulk (footballer)|Hulk]] (19 goals)
+| biggest home win = [[Fortaleza Esporte Clube|Fortaleza]] 5–1 [[Sport Club Internacional|Internacional]]<br/>(6 June)<br/>[[Fortaleza Esporte Clube|Fortaleza]] 4–0 [[América Futebol Clube (MG)|América Mineiro]]<br/>(7 July)<br/>[[Clube de Regatas do Flamengo|Flamengo]] 5–1 [[São Paulo FC|São Paulo]]<br/>(25 July)<br/>[[Sociedade Esportiva Palmeiras|Palmeiras]] 4–0 [[Atlético Clube Goianiense|Atlético-GO]]<br/>(10 November)
+| biggest away win = [[Esporte Clube Bahia|Bahia]] 0–5 [[Clube de Regatas do Flamengo|Flamengo]]<br/>(18 July)
+| highest scoring = [[Esporte Clube Bahia|Bahia]] 3–4 [[América Futebol Clube (MG)|América Mineiro]]<br/>(30 June)<br/>{{nowrap|[[Sport Club Internacional|Internacional]] 5–2 [[Associação Chapecoense de Futebol|Chapecoense]]}}<br/>(10 October)<br/>[[Clube Atlético Mineiro|Atlético-MG]] 4–3 [[Red Bull Bragantino|RB Bragantino]]<br/>(5 December)<br/>[[Grêmio Foot-Ball Porto Alegrense|Grêmio]] 4–3 [[Clube Atlético Mineiro|Atlético-MG]]<br/>(9 December)
+| longest wins = 9 games<br>[[Clube Atlético Mineiro|Atlético Mineiro]]
+| longest unbeaten = 18 games<br>[[Clube Atlético Mineiro|Atlético Mineiro]]
+| longest winless = 19 games<br>[[Associação Chapecoense de Futebol|Chapecoense]]
+| longest losses = 8 games<br>[[Associação Chapecoense de Futebol|Chapecoense]]
+| highest attendance = 
+| lowest attendance = 
+| average attendance = 
+| prevseason = [[2020 Campeonato Brasileiro Série A|2020]]
+| nextseason = [[2022 Campeonato Brasileiro Série A|2022]]
+}}
+
+The '''2021 Campeonato Brasileiro Série A''' (officially the '''Brasileirão Assaí 2021''' for sponsorship reasons) was the 65th season of the [[Campeonato Brasileiro Série A]], the top level of professional football in Brazil, and the 19th edition in a double round-robin since its establishment in 2003. The competition began on 29 May and ended on 9 December 2021. [[Clube de Regatas do Flamengo|Flamengo]] were the defending champions.
+
+The top six teams as well as the [[2021 Copa do Brasil]] champions qualified for the [[2022 Copa Libertadores|Copa Libertadores]]. The next six best-placed teams not qualified for Copa Libertadores qualified for the [[2022 Copa Sudamericana|Copa Sudamericana]] and the last four were relegated to [[Campeonato Brasileiro Série B|Série B]] for 2022.
+
+[[Clube Atlético Mineiro|Atlético Mineiro]] were the champions, winning their third Série A title on 2 December 2021 with two matches to spare after they defeated [[Esporte Clube Bahia|Bahia]] by a 3–2 score.<ref>{{cite web|url=https://ge.globo.com/ba/futebol/brasileirao-serie-a/jogo/02-12-2021/bahia-atletico-mg.ghtml |title=Soltou o grito: Atlético-MG aplica virada no Bahia na Fonte Nova e é campeão brasileiro |date=2 December 2021 |publisher=ge |language=pt-BR}}</ref>
+
+==Teams==
+{{Location map+ |Brazil |width=500|float=right |caption=Location of teams in '''2021 Série A''' |places=
+{{location map~ |Brazil |lat=-19.8658619 |long=-43.9733202 |label=<div style="font-size:80%;position:relative;left:1px;top:1px">{{nowrap|'''[[América Futebol Clube (MG)|América Mineiro]]'''}}</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-25.4482067 |long=-49.2791753 |label=<div style="font-size:80%;position:relative;left:1px;top:1px">'''{{nowrap|[[Club Athletico Paranaense|Athletico Paranaense]]}}'''</div> |position=left|mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-8.050000 |long=-34.900002 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''{{nowrap|[[Sport Club do Recife|Sport]]}}'''</div> |position=right|mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-16.6707464 |long=-49.2646216 |label=<div style="font-size:80%;position:relative;left:0px;top:0px">{{nowrap|'''[[Atlético Clube Goianiense|Atlético Goianiense]]'''}}</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-19.9084792 |long=-43.9207976 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''{{nowrap|[[Clube Atlético Mineiro|Atlético Mineiro]]}}'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-12.9789022 |long=-38.5063587 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Esporte Clube Bahia|Bahia]]'''</div> |position=right|mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-22.9654139 |long=-46.5369361 |label=<div style="font-size:80%;position:relative;left:3px;top:-5px">'''{{nowrap|[[Red Bull Bragantino]]}}'''</div> |position=left |mark=Arrows 12x12 se.svg}}
+{{location map~ |Brazil |lat=-27.1041935 |long=-52.6091058 |label=<div style="font-size:80%;position:relative;right:-2px;top:-5px">'''[[Associação Chapecoense de Futebol|Chapecoense]]'''</div> |position=left|mark=Arrows 12x12 se.svg}}
+{{location map~ |Brazil |lat=-3.807278 |long=-38.5246218 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Ceará Sporting Club|Ceará]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-15.6040194 |long=-56.1216245 |label=<div style="font-size:80%;position:relative;left:1px;top:1px">'''[[Cuiabá Esporte Clube|Cuiabá]]'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-3.807278 |long=-38.5246218 |label=<div style="font-size:80%;position:relative;left:2px;top:1px">'''[[Fortaleza Esporte Clube|Fortaleza]]'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-29.9739843 |long=-51.1970725 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Grêmio Foot-Ball Porto Alegrense|Grêmio]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-30.0654803 |long=-51.2380358 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Sport Club Internacional|Internacional]]'''</div> |position=left|mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-29.162314 |long=-51.176265 |label=<div style="font-size:80%;position:relative;left:0px;top:0px">'''[[Esporte Clube Juventude|Juventude]]'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-23.9510794 |long=-46.3388549 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Santos FC|Santos]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-23.6815314 |long=-46.8755015 |label=<div style="font-size:80%;position:relative;left:1px;top:1px">'''São Paulo'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-22.9132525 |long=-43.7261847 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''{{nowrap|Rio de Janeiro}}'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+
+{{location map~ |Brazil |lat=4.0 |long=-74.25 |label={{nowrap|'''Rio de Janeiro teams:'''}}<br>[[Clube de Regatas do Flamengo|Flamengo]]<br>[[Fluminense FC|Fluminense]]<br>'''São Paulo teams:'''<br>[[Sport Club Corinthians Paulista|Corinthians]]<br>[[Sociedade Esportiva Palmeiras|Palmeiras]]<br>[[São Paulo FC|São Paulo]] |position=right |mark=TransparentPlaceholder.png |background = #F9F9F9 }}
+}}
+<!--
+{{Location map+ |Brazil Rio de Janeiro City |width=350|float=right |caption=Location of teams in '''2021 Série A''' within [[Rio de Janeiro]] |places=
+{{location map~ |Brazil Rio de Janeiro City |lat=-22.8017822 |long=-43.2108485 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Clube de Regatas do Flamengo|Flamengo]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil Rio de Janeiro City |lat=-22.9130062 |long=-43.2318957 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Fluminense FC|Fluminense]]'''</div> |position=left|mark=Arrows 12x12 e.svg}}
+}}
+
+{{Location map+ |São Paulo City |width=350|float=right |caption=Location of teams in '''2021 Série A''' within [[São Paulo]] |places=
+{{location map~ |São Paulo City |lat=-23.5453172 |long=-46.4764563 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Sport Club Corinthians Paulista|Corinthians]]'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |São Paulo City |lat=-22.8017822 |long=-43.2108485 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Sociedade Esportiva Palmeiras|Palmeiras]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |São Paulo City |lat=-22.9130062 |long=-43.2318957 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[São Paulo FC|São Paulo]]'''</div> |position=left|mark=Arrows 12x12 e.svg}}
+}}-->
+Twenty teams compete in the league – the top sixteen teams from the previous season, as well as four teams promoted from the [[2020 Campeonato Brasileiro Série B|Série B]].
+
+[[América Futebol Clube (MG)|América Mineiro]] and [[Associação Chapecoense de Futebol|Chapecoense]] became the first two clubs to be promoted on 12 January 2021 after a 0–0 draw against Náutico and a 2–1 win against Figueirense, respectively.<ref>{{cite web|url=https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/america-mg-e-chapecoense-garantem-vaga-no-brasileirao-assai-em-2021 |title=América-MG e Chapecoense conquistam acesso ao Brasileirão Assaí em 2021 |date=13 January 2021 |publisher=CBF |language=Portuguese}}</ref> Chapecoense had an immediate return to the first division after a season away, while América Mineiro returned after a two-year absence. [[Cuiabá Esporte Clube|Cuiabá]] was promoted for the first time ever on 22 January 2021.<ref>{{cite web|url=https://www.cbf.com.br/futebol-brasileiro/competicoes/campeonato-brasileiro-serie-b/2020/370 |title=Série B: Cuiabá perde para o Sampaio Corrêa, mas comemora acesso à elite |date=22 January 2021 |publisher=CBF |language=Portuguese}}</ref> The final team to achieve promotion were [[Esporte Clube Juventude|Juventude]] on 29 January 2021, sealing a return to the top flight after a thirteen-year absence.<ref>{{cite web|url=https://www.cbf.com.br/futebol-brasileiro/competicoes/campeonato-brasileiro-serie-b/2020/374 |title=Juventude vence o Guarani na última rodada da Série B e confirma acesso |date=29 January 2021 |publisher=CBF |language=Portuguese}}</ref>
+{{col-begin|width=auto}}
+{{col-break}}
+{| class="wikitable"
+|-
+! style="text-align:center;"|Pos.
+! width=300|Relegated from [[2020 Campeonato Brasileiro Série A|2020 Série A]]
+|- style="background: #FFBBBB;"
+|17th
+|'''[[Club de Regatas Vasco da Gama|Vasco da Gama]]'''
+|- style="background: #FFBBBB;" 
+|18th
+|'''[[Goiás Esporte Clube|Goiás]]'''
+|- style="background: #FFBBBB;" 
+|19th
+|'''[[Coritiba Foot Ball Club|Coritiba]]'''
+|- style="background: #FFBBBB;" 
+|20th
+|'''[[Botafogo de Futebol e Regatas|Botafogo]]'''
+|}
+{{col-break}}
+{| class="wikitable"
+|-
+! style="text-align:center;"|Pos.
+! width=300|Promoted from [[2020 Campeonato Brasileiro Série B|2020 Série B]]
+|- style="background: #BBF3BB;" 
+|1st
+|'''[[Associação Chapecoense de Futebol|Chapecoense]]'''
+|- style="background: #BBF3BB;" 
+|2nd
+|'''[[América Futebol Clube (MG)|América Mineiro]]'''
+|- style="background: #BBF3BB;" 
+|3rd
+|'''[[Esporte Clube Juventude|Juventude]]'''
+|- style="background: #BBF3BB;" 
+|4th
+|'''[[Cuiabá Esporte Clube|Cuiabá]]'''
+|}
+{{col-end}}
+===Number of teams by state===
+{| class="wikitable" style="text-align:center"
+|-
+! Number of teams
+! [[States of Brazil|State]]
+! Team(s)
+|-
+|5
+|align=left|{{flag|São Paulo}} || [[Sport Club Corinthians Paulista|Corinthians]], [[Sociedade Esportiva Palmeiras|Palmeiras]], [[Red Bull Bragantino]], [[Santos FC|Santos]] and [[São Paulo FC|São Paulo]]
+|-
+|3
+|align=left|{{nowrap|{{flag|Rio Grande do Sul}}}} || [[Grêmio Foot-Ball Porto Alegrense|Grêmio]], [[Esporte Clube Juventude|Juventude]] and [[Sport Club Internacional|Internacional]]
+|-
+|rowspan=3|2
+|align=left|{{flag|Ceará}} || [[Ceará Sporting Club|Ceará]] and [[Fortaleza Esporte Clube|Fortaleza]]
+|-
+|align=left|{{flag|Minas Gerais}} || [[América Futebol Clube (MG)|América Mineiro]] and [[Clube Atlético Mineiro|Atlético Mineiro]]
+|-
+|align=left|{{flag|Rio de Janeiro}} || [[Clube de Regatas do Flamengo|Flamengo]] and [[Fluminense FC|Fluminense]]
+|-
+|rowspan=6|1
+|align=left|{{flag|Bahia}} || [[Esporte Clube Bahia|Bahia]] 
+|-
+|align=left|{{flag|Goiás}} || [[Atlético Clube Goianiense|Atlético Goianiense]]
+|-
+|align=left|{{flag|Mato Grosso}} || [[Cuiabá Esporte Clube|Cuiabá]]
+|-
+|align=left|{{flag|Paraná}} || [[Club Athletico Paranaense|Athletico Paranaense]]
+|-
+|align=left|{{flag|Pernambuco}} || [[Sport Club do Recife|Sport]]
+|-
+|align=left|{{flag|Santa Catarina}} || [[Associação Chapecoense de Futebol|Chapecoense]]
+|}
+
+===Stadiums and locations===
+{| class="wikitable sortable" style="text-align: left;"
+|-
+! Team
+! Location
+! State
+! Stadium
+! Capacity
+|-
+|[[América Futebol Clube (MG)|América Mineiro]]
+|[[Belo Horizonte]]
+|{{flag|Minas Gerais}}
+|[[Arena Independência|Independência]]
+|align=center | 23,018
+|-
+|[[Club Athletico Paranaense|Athletico Paranaense]]
+|[[Curitiba]]
+|{{flag|Paraná}}
+|[[Arena da Baixada]]
+|align=center | 42,372
+|-
+||[[Atlético Clube Goianiense|Atlético Goianiense]]
+|[[Goiânia]]
+|{{flag|Goiás}}
+|[[Estádio Antônio Accioly|Antônio Accioly]]
+|align=center | 12,500
+|-
+|[[Clube Atlético Mineiro|Atlético Mineiro]]
+|[[Belo Horizonte]]
+|{{flag|Minas Gerais}}
+|[[Mineirão]]
+|align=center | 61,846
+|-
+||[[Esporte Clube Bahia|Bahia]]
+|[[Salvador, Bahia|Salvador]]
+|{{flag|Bahia}}
+|[[Itaipava Arena Fonte Nova|Fonte Nova]]
+|align=center | 47,907
+|-
+|[[Ceará Sporting Club|Ceará]]
+|[[Fortaleza]]
+|{{flag|Ceará}}
+|[[Castelão (Ceará)|Castelão]] 
+|align=center | 63,903 
+|-
+|[[Associação Chapecoense de Futebol|Chapecoense]]
+|[[Chapecó]]
+|{{flag|Santa Catarina}}
+|[[Arena Condá]]
+|align=center | 20,089
+|-
+|[[Sport Club Corinthians Paulista|Corinthians]]
+|[[São Paulo]]
+|{{flag|São Paulo}}
+|[[Arena Corinthians|Neo Química Arena]]
+|align=center | 47,605
+|-
+|[[Cuiabá Esporte Clube|Cuiabá]]
+|[[Cuiabá]]
+|{{flag|Mato Grosso}}
+|[[Arena Pantanal]]
+|align=center | 44,000
+|-
+|[[Clube de Regatas do Flamengo|Flamengo]]
+|[[Rio de Janeiro]]
+|{{flag|Rio de Janeiro}}
+|[[Maracanã Stadium|Maracanã]]
+|align=center | 78,838
+|-
+|[[Fluminense FC|Fluminense]]
+|[[Rio de Janeiro]]
+|{{flag|Rio de Janeiro}}
+|[[Maracanã Stadium|Maracanã]] 
+|align=center | 78,838
+|-
+|[[Fortaleza Esporte Clube|Fortaleza]]
+|[[Fortaleza]]
+|{{flag|Ceará}}
+|[[Castelão (Ceará)|Castelão]]
+|align=center | 63,903
+|-
+|[[Grêmio Foot-Ball Porto Alegrense|Grêmio]]
+|[[Porto Alegre]]
+|{{flag|Rio Grande do Sul}}
+|[[Arena do Grêmio]]
+|align=center | 55,225
+|-
+|[[Sport Club Internacional|Internacional]]
+|[[Porto Alegre]]
+|{{flag|Rio Grande do Sul}}
+|[[Estádio Beira-Rio|Beira-Rio]]
+|align=center | 50,128
+|-
+|[[Esporte Clube Juventude|Juventude]]
+|[[Caxias do Sul]]
+|{{flag|Rio Grande do Sul}}
+|[[Estádio Alfredo Jaconi|Alfredo Jaconi]]
+|align=center | 19,924
+|-
+|[[Sociedade Esportiva Palmeiras|Palmeiras]]
+|[[São Paulo]]
+|{{flag|São Paulo}}
+|[[Allianz Parque]] 
+|align=center | 43,713
+|-
+|[[Red Bull Bragantino]]
+|[[Bragança Paulista]]
+|{{flag|São Paulo}}
+|[[Estádio Nabi Abi Chedid|Nabi Abi Chedid]]
+|align=center | 17,128
+|-
+|[[Santos FC|Santos]]
+|[[Santos, São Paulo|Santos]]
+|{{flag|São Paulo}}
+|[[Estádio Urbano Caldeira|Vila Belmiro]] 
+|align=center | 16,068 
+|-
+|[[São Paulo FC|São Paulo]]
+|[[São Paulo]]
+|{{flag|São Paulo}}
+|[[Estádio do Morumbi|Morumbi]]
+|align=center | 72,039
+|-
+|[[Sport Club do Recife|Sport]] 
+|[[Recife]]
+|{{flag|Pernambuco}}
+|[[Estádio Ilha do Retiro|Ilha do Retiro]]
+|style="text-align:center"|32,983
+|}
+{{clear}}
+
+==Personnel and kits==
+{{commons|2021 Campeonato Brasileiro Série A kits}}
+{| class="wikitable sortable"
+|-
+!Team
+!Manager
+!Captain
+!Kit manufacturer
+!Shirt main sponsor
+|-
+| América Mineiro
+| {{flagicon|BRA}} [[Marquinhos Santos]]
+| {{flagicon|BRA}} [[Juninho (footballer, born November 1987)|Juninho]]
+| Volt Sport<ref>{{cite web | url= https://globoesporte.globo.com/futebol/times/america-mg/noticia/america-mg-planeja-estreia-de-novo-uniforme-para-duelo-com-o-corinthians-no-domingo.ghtml | title= América-MG planeja estreia de novo uniforme para duelo com o Corinthians, no domingo | date= 6 June 2021 | access-date= 2 June 2021 | publisher= Globoesporte.com}}</ref>
+| Pixbet<ref>{{cite web | url= https://www.lance.com.br/america-mineiro/america-fecha-com-pixbet-como-novo-patrocinador-master.html | title= América-MG fecha com a Pixbet como novo patrocinador máster | date= 25 August 2021 | access-date= 30 August 2021 | publisher= Lance!}}</ref>
+|-
+| Athletico Paranaense
+| {{flagicon|BRA}} [[Alberto Valentim]] 
+| {{flagicon|BRA}} [[Thiago Heleno]]
+| [[Umbro]]<ref>{{cite web | url= https://mantosdofutebol.com.br/2019/10/athletico-pr-anunciar-renovacao-umbro/ | title= Athletico-PR deve anunciar renovação com a Umbro | date= 17 October 2019 | access-date= 27 February 2020 | publisher= mantosdofutebol.com.br}}</ref>
+| Neodent<ref>{{cite web | url= https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/athletico-anuncia-a-neodent-como-nova-patrocinadora-master-marca-estreia-contra-o-sao-paulo.ghtml | title= Athletico anuncia a Neodent como nova patrocinadora master; marca estreia contra o São Paulo | date= 6 August 2021 | access-date= 20 August 2021 | publisher= Globoesporte.com}}</ref>
+|-
+| Atlético Goianiense
+| {{flagicon|BRA}} [[Marcelo Cabo]]
+| {{flagicon|BRA}} [[Fernando Miguel (footballer, born 1985)|Fernando Miguel]]
+| Dragão Premium <small>(club manufactured kit)</small><ref>{{cite web | url= https://www.showdecamisas.com.br/2019/02/dragao-premium-e-nova-marca-esportiva.html | title= Dragão Premium é a nova marca esportiva do Atlético Goianiense | access-date= 28 October 2020 | publisher= showdecamisas.com.br}}</ref>
+| Amuletobet<ref>{{cite web | url= https://ge.globo.com/go/futebol/times/atletico-go/noticia/atletico-go-anuncia-patrocinio-master-de-empresa-do-ramo-de-apostas-esportivas.ghtml | title= Atlético-GO anuncia patrocínio máster de empresa do ramo de apostas esportivas | date= 16 July 2021 | access-date= 18 July 2021 | publisher= Globoesporte.com}}</ref>
+|-
+| Atlético Mineiro
+| {{flagicon|BRA}} [[Cuca (footballer, born 1963)|Cuca]]
+| {{flagicon|BRA}} [[Réver]]
+| [[Le Coq Sportif]]<ref>{{cite web | url= https://www.otempo.com.br/superfc/atletico/dirigente-revela-detalhes-do-contrato-entre-galo-e-lecoq-sportif-1.2181994 | title= Dirigente revela detalhes do contrato entre Galo e LeCoq Sportif | date= 15 May 2019 | access-date= 27 February 2020 | publisher= otempo.com.br}}</ref>
+| Betano<ref>{{cite web | url= https://www.atletico.com.br/noticias/betano-e-a-nova-patrocinadora-master-do-atletico | title= BETANO é a nova patrocinadora máster do Atlético | date= 8 January 2021 | access-date= 20 August 2021 | publisher= Atletico.com.br | archive-date= 20 August 2021 | archive-url= https://web.archive.org/web/20210820144253/https://www.atletico.com.br/noticias/betano-e-a-nova-patrocinadora-master-do-atletico | url-status= dead }}</ref>
+|-
+| Bahia
+| {{flagicon|BRA}} [[Guto Ferreira]]
+| {{flagicon|BRA}} [[Lucas Fonseca]]
+| Esquadrão <small>(club manufactured kit)</small><ref>{{cite web | url= https://mantosdofutebol.com.br/2018/09/esquadrao-ec-bahia-oficializa-marca-propria/ | title= Esquadrão: EC Bahia oficializa sua marca própria | date= 18 September 2018 | access-date= 28 October 2020 | publisher= mantosdofutebol.com.br}}</ref>
+| Casa de Apostas<ref>{{cite web | url= https://www.esporteclubebahia.com.br/patrocinio/ | title= Casa de Apostas é o novo patrocinador Master do Bahia | date= 22 July 2020 | access-date= 20 August 2021 | publisher= esporteclubebahia.com.br}}</ref>
+|-
+| Ceará
+| {{flagicon|BRA}} [[Tiago Nunes]]
+| {{flagicon|BRA}} [[Luiz Otávio (footballer, born 1988)|Luiz Otávio]]
+| Vozão <small>(club manufactured kit)</small><ref>{{cite web | url= https://globoesporte.globo.com/ce/futebol/times/ceara/noticia/ceara-mostra-detalhe-do-primeiro-uniforme-da-marca-propria-veja.ghtml | title= Ceará mostra detalhe do primeiro uniforme da marca própria; veja | date= 16 December 2019 | access-date= 17 December 2019 | publisher= Globoesporte.com}}</ref>
+| Zenir<ref name="Zenir">{{cite web | url= https://www.opovo.com.br/esportes/futebol/times/cearenses/2021/05/29/ceara-e-fortaleza-faturam-r--9-milhoes-com-patrocinio-master--diz-jornalista-da-radio-o-povo-cbn.html | title= Ceará e Fortaleza faturam R$ 9 milhões com patrocínio master, diz jornalista da Rádio O POVO CBN | date= 29 May 2021 | access-date= 20 August 2021 | publisher= O Povo}}</ref>
+|-
+| Chapecoense
+| {{flagicon|BRA}} [[Felipe Endres]] (caretaker)
+| {{flagicon|BRA}} [[Moisés Ribeiro]]
+| [[Umbro]]<ref>{{cite web | url= https://www.umbro.com.br/chapecoense | title= Umbro - Chapecoense |date= | access-date= 20 August 2021 | publisher= Umbro.com.br}}</ref>
+| Aurora Coop<ref>{{cite web | url= https://www.auroraalimentos.com.br/comunicacao/noticia/549/aurora-renova-patrocinio-com-a-chapecoense-e-soma-14-anos-de-parceria#:~:text=Aurora%20renova%20patroc%C3%ADnio%20com%20a%20Chapecoense%20e%20soma%2014%20anos%20de%20parceria,-15%2F01%2F2021&text=Desde%202007%20a%20Aurora%20vincula,Chapecoense%20j%C3%A1%20soma%2014%20anos. | title= Aurora renova patrocínio com a Chapecoense e soma 14 anos de parceria | date= 15 January 2021 | access-date= 20 August 2021 | publisher= Aurora}}</ref>
+|-
+| Corinthians
+| {{flagicon|BRA}} [[Sylvinho]]
+| {{flagicon|BRA}} [[Cássio Ramos|Cássio]]
+| [[Nike, Inc.|Nike]]<ref>{{cite web | url= http://www.espn.com.br/blogs/varalespn/750060_corinthians-renova-com-a-nike-ate-2029-e-fatura-bolada-em-luvas | title= Corinthians renova com a Nike até 2029 e fatura 'bolada' em luvas | date= 13 December 2017 | access-date= 27 February 2020 | publisher= ESPN Brasil}}</ref>
+| Vitaminas Neo Química
+|-
+| Cuiabá
+| {{flagicon|BRA}} [[Jorginho (footballer, born 1964)|Jorginho]]
+| {{flagicon|BRA}} [[Anderson Conceição]]
+| [[Umbro]]
+| Drebor
+|-
+| Flamengo
+| {{flagicon|BRA}} [[Maurício Ferreira de Souza|Maurício Souza]] (caretaker)
+| {{flagicon|BRA}} [[Diego (footballer, born 1985)|Diego]]
+| [[Adidas]]<ref>{{cite web | url= http://www.sambafoot.com/en/news/40523_flamengo_approve____150_million_adidas_kit_deal.html | title= Flamengo approve €150 million Adidas kit deal | date= 20 December 2012 | access-date= 27 February 2020 | publisher= sambafoot.com}}</ref>
+| [[Banco de Brasília|Banco BRB]]<ref>{{cite web | url= https://globoesporte.globo.com/futebol/times/flamengo/noticia/flamengo-apresenta-o-banco-brb-como-novo-patrocinador-master.ghtml | title= Flamengo diz que não será S/A e estima receita em R$ 50 milhões por ano com BRB | date= 1 July 2020 | access-date= 16 July 2020 | publisher= Globoesporte.com}}</ref>
+|-
+| Fluminense
+| {{flagicon|BRA}} [[Marcão (footballer, born 1972)|Marcão]]
+| {{flagicon|BRA}} [[Fred (footballer, born 1983)|Fred]]
+| [[Umbro]]<ref>{{cite web | url= https://globoesporte.globo.com/futebol/times/fluminense/noticia/fluminense-anuncia-assinatura-de-contrato-com-a-umbro.ghtml | title= Fluminense anuncia assinatura de contrato com a Umbro por três anos | date= 12 December 2019 | access-date= 12 December 2019 | publisher= Globoesporte.com}}</ref>
+| Betano<ref>{{cite web | url= https://oglobo.globo.com/esportes/2276-fluminense-acerta-com-plataforma-de-apostas-volta-ter-patrocinador-master-apos-quase-tres-anos-25043067 | title= Fluminense acerta com plataforma de apostas e volta a ter patrocinador máster após quase três anos | date= 1 June 2021 | access-date= 1 June 2021 | publisher= O Globo}}</ref>
+|-
+| Fortaleza
+| {{flagicon|ARG}} [[Juan Pablo Vojvoda]]
+| {{flagicon|BRA}} [[Tinga (footballer, born 1993)|Tinga]]
+| Leão1918 <small>(club manufactured kit)</small><ref>{{cite web | url= https://mantosdofutebol.com.br/2018/04/camisas-fortaleza-ec-2018-2019-leao1918/ | title= Camisas do Fortaleza EC 2018-2019 Leão1918 | date= 20 April 2018 | access-date= 28 October 2020 | publisher= mantosdofutebol.com.br}}</ref> 
+| Zenir<ref name="Zenir"></ref>
+|-
+| Grêmio
+| {{flagicon|BRA}} [[Vagner Mancini]]
+| {{flagicon|BRA}} [[Pedro Geromel]]
+| [[Umbro]]<ref>{{cite web | url= https://www.mantosdofutebol.com.br/2020/03/camisas-gremio-2020-2021-umbro/ | title= Camisas do Grêmio 2020-2021 Umbro | date= 30 March 2020 | access-date= 16 July 2020 | publisher= mantos dofutebol.com.br}}</ref>
+| [[Banrisul]]
+|-
+| Internacional
+| {{flagicon|URU}} [[Diego Aguirre]]
+| {{flagicon|BRA}} [[Taison]]
+| [[Adidas]]<ref>{{cite web | url= https://globoesporte.globo.com/rs/futebol/times/internacional/noticia/na-virada-do-ano-inter-apresenta-uniforme-para-a-temporada-2020-com-novo-fornecedor.ghtml | title= Na virada do ano, Inter apresenta uniforme para a temporada 2020 com novo fornecedor | date= 1 January 2020 | access-date= 1 January 2020 | publisher= Globoesporte.com}}</ref>
+| [[Banrisul]]
+|-
+| Juventude
+| {{flagicon|BRA}} [[Jair Ventura]]
+| {{flagicon|BRA}} [[William Matheus]]
+| 19treze <small>(club manufactured kit)</small>
+| [[Banrisul]]
+|-
+| Palmeiras
+| {{flagicon|POR}} [[Abel Ferreira]]
+| {{flagicon|BRA}} [[Felipe Melo]]
+| [[Puma SE|Puma]]<ref>{{cite web | url= https://www.sportspro.com/news/palmeiras-puma-kit-deal/ | title= Palmeiras ink kit supply deal with Puma | date= 23 March 2018 | access-date= 27 February 2020 | publisher= SportsPro}}</ref>
+| Crefisa
+|-
+| Red Bull Bragantino
+| {{flagicon|BRA}} [[Maurício Barbieri]]
+| {{flagicon|BRA}} [[Léo Ortiz]]
+| [[Nike, Inc.|Nike]]<ref>{{cite web | url= https://www.nike.com.br/Produto/Camisa-Nike-Red-Bull-Bragantino-III-202021-Torcedor-Masculina/153-189-195-144909 | title= Camisa Nike Red Bull Bragantino III 2020/21 | access-date= 28 October 2020 | publisher= Nike.com.br}}</ref>
+| [[Red Bull]]
+|-
+| Santos
+| {{flagicon|BRA}} [[Fábio Carille]]
+| {{flagicon|URU}} [[Carlos Sánchez (Uruguayan footballer)|Carlos Sánchez]]
+| [[Umbro]]<ref>{{cite web | url= https://www.santosfc.com.br/santos-fc-e-umbro-brasil-lancam-novas-camisas-com-tema-o-maior-brasileiro-do-mundo/ | title= Santos FC e Umbro Brasil lançam novas camisas com tema "O Maior Brasileiro do Mundo" |date= 17 May 2020 | access-date= 28 October 2020 | publisher= Santosfc.com.br}}</ref>
+| [[SumUp]]
+|-
+| São Paulo
+| {{flagicon|BRA}} [[Rogério Ceni]]
+| {{flagicon|BRA}} [[Miranda (footballer, born 1984)|Miranda]]
+| [[Adidas]]<ref>{{cite web | url= https://www.espn.com.br/futebol/artigo/_/id/4052216/prazo-valores-condicoes-veja-detalhes-do-contrato-entre-sao-paulo-e-adidas | title= Prazo, valores, condições: veja detalhes do contrato entre São Paulo e Adidas |date= 6 March 2018 | access-date= 28 October 2020 | publisher= espn.com.br}}</ref>
+| Sportsbet.io<ref>{{cite web | url= https://ge.globo.com/futebol/times/sao-paulo/noticia/acordo-com-patrocinador-master-rendera-r-24-milhoes-anuais-ao-sao-paulo-a-partir-de-2022.ghtml | title= Acordo com patrocinador máster renderá R$ 24 milhões anuais ao São Paulo a partir de 2022 |date= 18 June 2021 | access-date= 20 August 2021 | publisher= Globoesporte.com}}</ref>
+|-
+| Sport
+| {{flagicon|PAR}} [[Gustavo Florentín]]
+| {{flagicon|BRA}} [[Sander Henrique Bortolotto|Sander]]
+| [[Umbro]]<ref>{{cite web | url= https://www.umbro.com.br/sport | title= Umbro - Sport |date= | access-date= 20 August 2021 | publisher= Umbro.com.br}}</ref>
+| Galera.bet
+|}
+
+===Foreign players===
+The clubs can have a maximum of five foreign players in their Campeonato Brasileiro squads per match, but there is no limit of foreigners in the clubs' squads.
+
+{| class="wikitable sortable" style="font-size:85%;"
+|-
+! style="width:190px;"| Club
+! style="width:220px;"| Player 1
+! style="width:220px;"| Player 2
+! style="width:220px;"| Player 3
+! style="width:220px;"| Player 4
+! style="width:220px;"| Player 5
+! style="width:220px;"| Player 6
+! style="width:220px;"| Player 7
+|-
+| América Mineiro
+| {{flagicon|COL}} [[Orlando Berrío]]
+| {{flagicon|ARG}} [[Mauro Zárate]]
+| 
+|
+|
+|
+|
+|-
+| Athletico Paranaense
+| {{flagicon|URU}} [[David Terans]]
+| {{flagicon|COL}} [[Nicolás Hernández (Colombian footballer)|Nicolás Hernández]]
+|
+|
+|
+|
+|
+|-
+| Atlético Goianiense 
+| {{flagicon|PAR}} [[Brian Montenegro]]
+|
+|
+|
+|
+|
+|
+|-
+| Atlético Mineiro
+| {{flagicon|COL}} [[Dylan Borrero]]
+| {{flagicon|VEN}} [[Jefferson Savarino]]
+| {{flagicon|PAR}} [[Júnior Alonso]]
+| {{flagicon|ECU}} [[Alan Franco (footballer, born 1998)|Alan Franco]]
+| {{flagicon|ARG}} [[Matías Zaracho]]
+| {{flagicon|CHI}} [[Eduardo Vargas]]
+| {{flagicon|ARG}} [[Ignacio Fernández (footballer)|Ignacio Fernández]]
+|-
+| Bahia
+| {{flagicon|COL}} [[Juan Pablo Ramírez]]
+| {{flagicon|ARG}} [[Germán Conti]]
+| {{flagicon|PAR}} [[Óscar Ruiz (footballer)|Óscar Ruiz]]
+| {{flagicon|COL}} [[Hugo Rodallega]]
+| {{flagicon|ARG}} [[Lucas Mugni]]
+| {{flagicon|ARG}} [[Eugenio Isnaldo]]
+|
+|-
+| Ceará
+| {{flagicon|COL}} [[Yony González]]
+| {{flagicon|COL}} [[Stiven Mendoza]]
+|
+|
+|
+|
+|
+|-
+| Chapecoense
+| 
+|
+|
+|
+|
+|
+|
+|-
+| Corinthians
+| {{flagicon|CHI}} [[Ángelo Araos]]
+| {{flagicon|COL}} [[Víctor Cantillo]]
+| 
+|
+|
+|
+|
+|-
+| Cuiabá
+| {{flagicon|URU}} [[Lucas Hernández (footballer, born 1992)|Lucas Hernández]]
+| {{flagicon|PAR}} [[Alan Mendez]]
+| {{flagicon|COL}} [[Yesus Cabrera]]
+|
+|
+|
+|
+|-
+| Flamengo
+| {{flagicon|URU}} [[Giorgian De Arrascaeta]]
+| {{flagicon|CHI}} [[Mauricio Isla]]
+| {{flagicon|PAR}} [[Robert Piris Da Motta]]
+|
+|
+|
+|
+|-
+| Fluminense
+| {{flagicon|ECU}} [[Juan Cazares]]
+| {{flagicon|URU}} [[Abel Hernández]]
+| {{flagicon|PAR}} [[Raúl Bobadilla]]
+| {{flagicon|COL}} [[Jhon Arias (footballer)|Jhon Arias]]
+|
+|
+|
+|-
+| Fortaleza
+| {{flagicon|ARG}} [[Valentín Depietri]]
+| {{flagicon|CHI}} [[Ángelo Henríquez]]
+|
+|
+|
+|
+|
+|-
+| Grêmio
+| {{flagicon|ARG}} [[Walter Kannemann]]
+| {{flagicon|ARG}} [[Diego Churín]]
+| {{flagicon|PAR}} [[Mathías Villasanti]]
+| {{flagicon|COL}} [[Miguel Borja]]
+| {{flagicon|COL}} [[Jaminton Campaz]]
+|
+|
+|-
+| Internacional
+| {{flagicon|ARG}} [[Víctor Cuesta]]
+| {{flagicon|ARG}} [[Renzo Saravia]]
+| {{flagicon|CHI}} [[Carlos Palacios (Chilean footballer)|Carlos Palacios]]
+| {{flagicon|COL}} [[Juan Manuel Cuesta]]
+| {{flagicon|URU}} [[Bruno Méndez (footballer)|Bruno Méndez]]
+| {{flagicon|ARG}} [[Gabriel Mercado]]
+|
+|-
+| Juventude
+| {{flagicon|PER}} [[Fernando Pacheco (footballer, born 1999)|Fernando Pacheco]]
+| {{flagicon|COL}} [[Juan Sebastián Quintero]]
+| {{flagicon|CHI}} [[Nicolás Castillo]]
+|
+|
+|
+|
+|-
+| Palmeiras
+| {{flagicon|PAR}} [[Gustavo Gómez]]
+| {{flagicon|URU}} [[Joaquín Piquerez]]
+| {{flagicon|CHI}} [[Benjamín Kuscevic]]
+|
+|
+|
+|
+|-
+| Red Bull Bragantino 
+| {{flagicon|ECU}} [[Leonardo Realpe]]
+| {{flagicon|VEN}} [[Jan Carlos Hurtado]]  
+| {{flagicon|COL}} [[César Haydar]]
+| {{flagicon|ARG}} [[Tomás Cuello]]
+| {{flagicon|URU}} [[Emiliano Martínez (footballer, born 1999)|Emiliano Martínez]]
+|
+|
+|-
+| Santos
+| {{flagicon|URU}} [[Carlos Sánchez (Uruguayan footballer)|Carlos Sánchez]] 
+| {{flagicon|URU}} [[Emiliano Velázquez]] 
+|
+|
+|
+|
+|
+|-
+| São Paulo
+| {{flagicon|ECU}} [[Robert Arboleda]]
+| {{flagicon|PAR}} [[Antonio Galeano]]
+| {{flagicon|COL}} [[Luis Manuel Orejuela]]
+| {{flagicon|ARG}} [[Martín Benítez]]
+| {{flagicon|ARG}} [[Emiliano Rigoni]]
+| {{flagicon|ARG}} [[Jonathan Calleri]]
+| {{flagicon|URU}} [[Gabriel Neves]]
+|-
+| Sport
+| {{flagicon|URU}} [[Leandro Barcia]]
+| {{flagicon|COL}} [[Santiago Tréllez]]
+| {{flagicon|ARG}} [[Nicolás Aguirre (footballer)|Nicolás Aguirre]]
+|
+|
+|
+|
+|}
+
+====Players holding Brazilian dual nationality====
+They do not take foreign slot.
+
+{{Div col|colwidth=22em}}
+* {{flagicon|ESP}} [[Diego Costa]] (Atlético Mineiro)
+* {{flagicon|USA}} [[Johnny Cardoso]] (Internacional)
+* {{flagicon|KOR}} [[Chico (footballer, born 1993)|Chico]] (Juventude)
+* {{flagicon|ITA}} [[Éder (footballer, born 1986)|Éder]] (São Paulo)
+{{div col end}}
+
+===Managerial changes===
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing manager
+!Manner of departure
+!Date of vacancy
+!Position in table
+!Incoming manager
+!Date of appointment
+!Ref
+|-
+|Cuiabá
+|{{flagicon|BRA}} [[Allan Aal]]
+|Mutual agreement
+|1 February 2021
+|rowspan=16|''Pre-season''
+|{{flagicon|BRA}} [[Alberto Valentim]]
+|1 April 2021
+|<ref>{{cite web|url=https://globoesporte.globo.com/mt/futebol/times/cuiaba/noticia/allan-aal-nao-e-mais-tecnico-do-cuiaba.ghtml|title=Allan Aal não é mais técnico do Cuiabá|trans-title=Allan Aal leaves Cuiabá|publisher=GloboEsporte.com|language=pt-BR|date=1 February 2021|access-date=2 March 2021}}</ref><ref>{{cite web|url=http://cuiabaesporteclube.com.br/alberto-valentim-e-o-novo-tecnico-do-cuiaba/|title=Alberto Valentim é o novo técnico do Cuiabá|trans-title=Alberto Valentim is the new manager of Cuiabá|publisher=Cuiabá EC|language=pt-BR|date=1 April 2021|access-date=1 April 2021}}</ref>
+|-
+|São Paulo
+|{{flagicon|BRA}} [[Marcos Vizolli]]
+|End of caretaker tenure
+|rowspan=6|26 February 2021
+|{{flagicon|ARG}} [[Hernán Crespo]]
+|26 February 2021
+|<ref>{{cite web | url= https://globoesporte.globo.com/futebol/times/sao-paulo/noticia/hernan-crespo-assina-contrato-e-sao-paulo-espera-anunciar-novo-tecnico-nesta-sexta-feira.ghtml | title= Hernán Crespo assina contrato e é o novo técnico do São Paulo | date= 12 February 2021 | access-date= 28 February 2021 | publisher= Globoesporte.com}}</ref>
+|-
+|Athletico Paranaense
+|{{flagicon|BRA}} [[Paulo Autuori]]
+|Appointed as club director
+|{{flagicon|POR}} [[António Oliveira (footballer, born 1982)|António Oliveira]]
+|13 March 2021
+|<ref>{{cite web | url= https://globoesporte.globo.com/pr/futebol/times/athletico-pr/noticia/athletico-anuncia-antonio-oliveira-como-o-tecnico-do-principal-bruno-lazaroni-assume-os-aspirantes.ghtml | title= Athletico anuncia António Oliveira como o técnico do principal; Bruno Lazaroni assume os aspirantes | date= 13 March 2021 | access-date= 13 March 2021 | publisher= Globoesporte.com}}</ref>
+|-
+|Atlético Mineiro
+|{{flagicon|ARG}} [[Jorge Sampaoli]]
+|Signed by [[Olympique de Marseille|Marseille]]
+|{{flagicon|BRA}} [[Cuca (footballer, born 1963)|Cuca]]
+|5 March 2021
+|<ref>{{cite web | url= https://www.firstpost.com/sports/ligue-1-jorge-sampaoli-named-new-coach-of-marseille-signs-contract-until-june-2023-9354161.html | title= Ligue 1: Jorge Sampaoli named new coach of Marseille, signs contract until June 2023 | date= 27 February 2021 | access-date= 28 February 2021 | publisher= First Post}}</ref><ref>{{cite web|url=https://atletico.com.br/noticias/cuca-esta-de-volta-ao-galo|title=Cuca está de volta ao Galo|trans-title=Cuca is back at Galo|publisher=Clube Atlético Mineiro|language=pt-BR|date=5 March 2021|access-date=5 March 2021|archive-date=5 March 2021|archive-url=https://web.archive.org/web/20210305140416/https://www.atletico.com.br/noticias/cuca-esta-de-volta-ao-galo|url-status=dead}}</ref>
+|-
+|Fluminense
+|{{flagicon|BRA}} [[Marcão (footballer, born 1972)|Marcão]]
+|Demoted to assistant coach
+|{{flagicon|BRA}} [[Roger Machado Marques|Roger Machado]]
+|27 February 2021
+|<ref>{{cite web | url= https://globoesporte.globo.com/futebol/times/fluminense/noticia/roger-machado-e-apresentado-pelo-fluminense.ghtml | title= Roger Machado é apresentado pelo Fluminense e não esconde emoção: "Coração falou bem alto" | date= 27 February 2021 | access-date= 28 February 2021 | publisher= Globoesporte.com}}</ref>
+|-
+|Internacional
+|{{flagicon|BRA}} [[Abel Braga]]
+|End of contract
+|{{flagicon|ESP}} [[Miguel Ángel Ramírez]]
+|2 March 2021
+|<ref>{{cite web | url= https://www.espn.com.br/futebol/artigo/_/id/8242536/abel-braga-se-despede-do-internacional-em-coletiva-e-diz-que-deixa-clube-orgulhoso-saio-dando-um-ate-breve-um-ate-logo | title= Abel Braga se despede do Internacional em coletiva e diz que deixa clube 'orgulhoso': 'Saio dando um até breve, um até logo' | date= 26 February 2021 | access-date= 28 February 2021 | publisher= ESPN}}</ref><ref>{{cite web|url=https://www.internacional.com.br/noticias/miguel-angel-ramirez-e-o-novo-tecnico-do-internacional|title=Miguel Ángel Ramírez é o novo técnico do Internacional|trans-title=Miguel Ángel Ramírez is the new manager of Internacional|publisher=SC Internacional|language=pt-BR|date=2 March 2021|access-date=2 March 2021}}</ref>
+|-
+|Santos
+|{{flagicon|BRA}} [[Marcelo Fernandes]]
+|End of caretaker tenure
+|{{flagicon|ARG}} [[Ariel Holan]]
+|26 February 2021
+|<ref>{{cite web | url= https://globoesporte.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/ariel-holan-e-o-17o-estrangeiro-a-treinar-o-santos-e-busca-feito-inedito-veja-a-lista.ghtml | title= Ariel Holan é o 17º estrangeiro a treinar o Santos e busca feito inédito; veja a lista | date= 26 February 2021 | access-date= 23 February 2021 | publisher= Globoesporte.com}}</ref>
+|-
+|Atlético Goianiense
+|{{flagicon|BRA}} [[Marcelo Cabo]]
+|Signed by [[CR Vasco da Gama|Vasco da Gama]]
+|27 February 2021
+|{{flagicon|BRA}} [[Jorginho (footballer, born 1964)|Jorginho]]
+|5 April 2021
+|<ref>{{cite web | url= https://www.lance.com.br/vasco/oficial-marcelo-cabo-deixa-atletico-assina-com-para-proxima-temporada.html#:~:text=O%20treinador%20Marcelo%20Cabo%20deixou,de%20sua%20cidade%3A%20o%20Vasco. | title= Após ser campeão, Marcelo Cabo deixa o Atlético-GO e assina com o Vasco para a próxima temporada | date= 27 February 2021 | access-date= 28 February 2021 | publisher= Lance!}}</ref><ref>{{cite web | url= https://globoesporte.globo.com/go/futebol/times/atletico-go/noticia/atletico-go-anuncia-a-contratacao-do-tecnico-jorginho-que-retorna-ao-futebol.ghtml | title= Fechado! Atlético-GO anuncia a contratação do técnico Jorginho | date= 5 April 2021 | access-date= 5 April 2021 | publisher= Globoesporte.com}}</ref>
+|-
+|Sport
+|{{flagicon|BRA}} [[Jair Ventura]]
+|Sacked
+|5 April 2021
+|{{flagicon|BRA}} [[Umberto Louzer]]
+|15 April 2021
+|<ref>{{cite web | url= https://globoesporte.globo.com/pe/futebol/times/sport/noticia/jair-ventura-e-demitido-do-sport-apos-goleada-e-eliminacao-na-copa-nordeste.ghtml | title= Jair Ventura é demitido do Sport após goleada e eliminação na Copa Nordeste | date= 5 April 2021 | access-date= 5 April 2021 | publisher= Globoesporte.com}}</ref><ref>{{cite web|url=https://sportrecife.com.br/futebol/umberto-louzer-assume-o-comando-tecnico-rubro-negro/|title=Umberto Louzer assume o comando técnico rubro-negro|trans-title=Umberto Louzer is the new coach of the red-and-black|publisher=|language=|date=|accessdate=15 April 2021|archive-date=15 April 2021|archive-url=https://web.archive.org/web/20210415121200/https://sportrecife.com.br/futebol/umberto-louzer-assume-o-comando-tecnico-rubro-negro/|url-status=dead}}</ref>
+|-
+|Chapecoense
+|{{flagicon|BRA}} [[Umberto Louzer]]
+|Resigned
+|14 April 2021
+|{{flagicon|BRA}} [[Mozart (footballer)|Mozart]]
+|18 April 2021
+|<ref>{{cite web|url=https://chapecoense.com/pt/noticia/comunicado-14-04-2021|title=Comunicado {{!}} 14/04/2021|trans-title=Announcement {{!}} 14/04/2021|publisher=Associação Chapecoense de Futebol|language=pt-BR|date=14 April 2021|accessdate=15 April 2021|archive-date=19 April 2021|archive-url=https://web.archive.org/web/20210419092303/https://chapecoense.com/pt/noticia/comunicado-14-04-2021|url-status=dead}}</ref><ref>{{cite web|url=https://chapecoense.com/pt/noticia/mozart-e-o-novo-tecnico-da-chapecoense|title=Mozart é o novo técnico da Chapecoense|trans-title=Mozart is the new manager of Chapecoense|publisher=Associação Chapecoense de Futebol|language=pt-BR|date=18 April 2021|accessdate=19 April 2021}}</ref>
+|-
+|Grêmio
+|{{flagicon|BRA}} [[Renato Gaúcho]]
+|rowspan=2|Sacked
+|15 April 2021
+|{{flagicon|BRA}} [[Tiago Nunes]]
+|21 April 2021
+|<ref>{{cite web|url=https://www.uol.com.br/esporte/futebol/ultimas-noticias/2021/04/15/apos-queda-na-libertadores-renato-gaucho-nao-e-mais-tecnico-do-gremio.htm|title=Renato Gaúcho deixa o Grêmio após eliminação na Libertadores|trans-title=Renato Gaúcho leaves Grêmio after being knocked out of the Libertadores|publisher=UOL Esporte|language=pt-BR|date=15 April 2021|accessdate=16 April 2021}}</ref><ref>{{cite web|url=https://globoesporte.globo.com/rs/futebol/times/gremio/noticia/gremio-fecha-com-tiago-nunes-e-aguarda-chegada-do-tecnico-para-assinar-ate-o-fim-de-2022.ghtml|title=Grêmio anuncia contratação de Tiago Nunes e aguarda técnico para assinar até o fim de 2022|trans-title=Grêmio announce the signing of Tiago Nunes and wait for the manager to sign until the end of 2022|publisher=GloboEsporte.com|language=pt-BR|date=21 April 2021|accessdate=21 April 2021}}</ref>
+|-
+|Fortaleza
+|{{flagicon|BRA}} [[Enderson Moreira]]
+|25 April 2021
+|{{flagicon|ARG}} [[Juan Pablo Vojvoda]]
+|4 May 2021
+|<ref>{{cite web|url=https://fortaleza1918.com.br/enderson-moreira-nao-e-mais-tecnico-do-fortaleza/|title=Enderson Moreira não é mais técnico do Fortaleza|trans-title=Enderson Moreira is no longer manager of Fortaleza|publisher=Fortaleza EC|language=pt-BR|date=25 April 2021|accessdate=25 April 2021}}</ref><ref>{{cite web|url=https://globoesporte.globo.com/ce/futebol/times/fortaleza/noticia/juan-pablo-vojvoda-e-o-novo-treinador-do-fortaleza.ghtml|title=Juan Pablo Vojvoda é o novo treinador do Fortaleza|publisher=Globoesporte.com|language=pt-BR|date=4 May 2021|accessdate=4 May 2021}}</ref>
+|-
+|Santos
+|{{flagicon|ARG}} [[Ariel Holan]]
+|rowspan=2|Resigned
+|26 April 2021
+|{{flagicon|BRA}} [[Fernando Diniz]]
+|7 May 2021
+|<ref>{{cite web|url=https://www.santosfc.com.br/ariel-holan-pede-demissao-e-nao-sera-mais-o-tecnico-do-santos-fc/|title=Ariel Holan pede demissão e não será mais o técnico do Santos FC|trans-title=Ariel Holan resigns and will not be the Santos FC manager anymore|publisher=Santos FC|language=pt-BR|date=26 April 2021|accessdate=26 April 2021|archive-date=26 April 2021|archive-url=https://web.archive.org/web/20210426124552/https://www.santosfc.com.br/ariel-holan-pede-demissao-e-nao-sera-mais-o-tecnico-do-santos-fc/|url-status=dead}}</ref><ref>{{cite web|url=https://globoesporte.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/noticias-santos-fernando-diniz-novo-tecnico.ghtml|title=Santos contrata Fernando Diniz|trans-title=Santos sign Fernando Diniz|publisher=GloboEsporte.com|language=pt-BR|date=6 May 2021|accessdate=7 May 2021}}</ref>
+|-
+|Atlético Goianiense
+|{{flagicon|BRA}} [[Jorginho (footballer, born 1964)|Jorginho]]
+|15 May 2021
+|{{flagicon|BRA}} [[Eduardo Barroca]]
+|27 May 2021
+|<ref>{{cite web|url=https://globoesporte.globo.com/go/futebol/times/atletico-go/noticia/atletico-go-anuncia-saida-do-tecnico-jorginho.ghtml|title=Atlético-GO anuncia saída do técnico Jorginho|trans-title=Atlético-GO announce the departure of manager Jorginho|publisher=GloboEsporte.com|language=pt-BR|date=15 May 2021|accessdate=27 May 2021}}</ref><ref>{{cite web|url=https://globoesporte.globo.com/go/futebol/times/atletico-go/noticia/eduardo-barroca-e-o-novo-tecnico-do-atletico-go.ghtml|title=Eduardo Barroca é o novo técnico do Atlético-GO|trans-title=Eduardo Barroca is the new manager of Atlético-GO|publisher=GloboEsporte.com|language=pt-BR|date=27 May 2021|accessdate=27 May 2021}}</ref>
+|-
+|Corinthians
+|{{flagicon|BRA}} [[Vagner Mancini]]
+|rowspan=4|Sacked
+|16 May 2021
+|{{flagicon|BRA}} [[Sylvinho]]
+|23 May 2021
+|<ref>{{cite web|url=https://www.uol.com.br/esporte/futebol/ultimas-noticias/2021/05/16/corinthians-demite-o-tecnico-vagner-mancini-apos-derrota-para-o-palmeiras.htm|title=Corinthians demite o técnico Vagner Mancini após derrota para o Palmeiras|trans-title=Corinthians sack manager Vagner Mancini after defeat to Palmeiras|publisher=UOL Esporte|language=pt-BR|date=16 May 2021|accessdate=17 May 2021}}</ref><ref>{{cite web|url=https://globoesporte.globo.com/futebol/times/corinthians/noticia/corinthians-anuncia-sylvinho-tecnico.ghtml|title=Corinthians anuncia a contratação de Sylvinho|trans-title=Corinthians announces the signing of Sylvinho|publisher=GloboEsporte.com|language=pt-BR|date=23 May 2021|accessdate=24 May 2021}}</ref>
+|-
+|Chapecoense
+|{{flagicon|BRA}} [[Mozart (footballer)|Mozart]]
+|27 May 2021
+|{{flagicon|BRA}} [[Jair Ventura]]
+|31 May 2021
+|<ref>{{cite web|url=https://chapecoense.com/pt/noticia/comunicado-27-05-2021|title=Comunicado - 27/05/2021|trans-title=Announcement - 27/05/2021|publisher=Associação Chapecoense de Futebol|language=pt-BR|date=27 May 2021|accessdate=27 May 2021|archive-date=27 May 2021|archive-url=https://web.archive.org/web/20210527172653/https://chapecoense.com/pt/noticia/comunicado-27-05-2021|url-status=dead}}</ref><ref>{{cite web|url=https://globoesporte.globo.com/sc/futebol/times/chapecoense/noticia/chapecoense-acerta-com-jair-ventura-para-sequencia-da-temporada.ghtml|title=Chapecoense acerta com Jair Ventura para sequência da temporada|trans-title=Chapecoense sign with Jair Ventura for the remainder of the season|publisher=GloboEsporte.com|language=pt-BR|date=31 May 2021|accessdate=31 May 2021}}</ref>
+|-
+|Cuiabá
+|{{flagicon|BRA}} [[Alberto Valentim]]
+|29 May 2021
+|2nd
+|{{flagicon|BRA}} [[Jorginho (footballer, born 1964)|Jorginho]]{{efn-lr|[[Luiz Fernando Iubel]] was the caretaker manager until the 9th round, in matches against Fluminense, América Mineiro, São Paulo, Sport, Flamengo and Atlético Mineiro, respectively.}}
+|3 July 2021
+|<ref>{{cite web|url=https://globoesporte.globo.com/mt/futebol/times/cuiaba/noticia/apos-empate-na-estreia-alberto-valentim-e-demitido-do-cuiaba.ghtml|title=Após empate na estreia, Alberto Valentim é demitido do Cuiabá|trans-title=After a draw on debut, Alberto Valentim is sacked from Cuiabá|publisher=GloboEsporte.com|language=pt-BR|date=29 May 2021|accessdate=29 May 2021}}</ref><ref>{{cite web|url=https://www.uol.com.br/esporte/futebol/ultimas-noticias/2021/07/03/jorginho-e-anunciado-como-o-novo-tecnico-do-cuiaba.htm|title=Jorginho é anunciado como o novo técnico do Cuiabá|trans-title=Jorginho is announced as the new manager of Cuiabá|publisher=UOL Esporte|language=pt-BR|date=3 July 2021|accessdate=4 July 2021}}</ref>
+|-
+|Internacional
+|{{flagicon|ESP}} [[Miguel Ángel Ramírez]]
+|11 June 2021
+|17th
+|{{flagicon|URU}} [[Diego Aguirre]]{{efn-lr|[[Osmar Loss]] was the caretaker manager on the 4th and 5th rounds, against Atlético Mineiro and Ceará, respectively.}}
+|19 June 2021
+|<ref>{{cite web|url=https://internacional.com.br/noticias/nota-oficial-7|title=Nota oficial|trans-title=Official note|publisher=SC Internacional|language=pt-BR|date=11 June 2021|accessdate=11 June 2021}}</ref><ref>{{cite web|url=https://ge.globo.com/rs/futebol/times/internacional/noticia/oficial-inter-anuncia-a-contratacao-do-tecnico-diego-aguirre.ghtml|title=Oficial: Inter anuncia a contratação do técnico Diego Aguirre até o fim de 2022|trans-title=Official: Inter announces the signing of manager Diego Aguirre until the end of 2022 |publisher=GloboEsporte.com|language=pt-BR|date=19 June 2021|accessdate=21 June 2021}}</ref>
+|-
+|América Mineiro
+|{{flagicon|BRA}} [[Lisca (football manager)|Lisca]]
+|Resigned
+|14 June 2021
+|20th
+|{{flagicon|BRA}} [[Vagner Mancini]]{{efn-lr|[[Cauan de Almeida]] was the caretaker manager on the 4th and 5th rounds, against Cuiabá and Palmeiras, respectively.}}
+|19 June 2021
+|<ref>{{cite web|url=https://ge.globo.com/futebol/times/america-mg/noticia/com-sete-jogos-de-jejum-lisca-pede-demissao-e-nao-e-mais-tecnico-do-america-mg.ghtml|title=Com sete jogos de jejum, Lisca pede demissão e não é mais técnico do América-MG|trans-title=With seven winless matches, Lisca resigns and is no longer manager of América-MG|publisher=GloboEsporte.com|language=pt-BR|date=14 June 2021|accessdate=14 June 2021}}</ref><ref>{{cite web|url=https://www.americamineiro.com.br/2021/06/19/vagner-mancini-e-o-novo-tecnico-do-america/|title=Vagner Mancini é o novo técnico do América|trans-title=Vagner Mancini is the new manager of América|publisher=América Mineiro|language=pt-BR|date=19 June 2021|accessdate=23 June 2021}}</ref>
+|-
+|Grêmio
+|{{flagicon|BRA}} [[Tiago Nunes]]
+| rowspan="3" |Sacked
+|4 July 2021
+|20th
+|{{flagicon|BRA}} [[Luiz Felipe Scolari]]{{efn-lr|[[Thiago Gomes Pacheco|Thiago Gomes]] was the caretaker manager on the 10th round against Palmeiras.}}
+|7 July 2021
+|<ref name=":0">{{Cite web|title=Sem vencer no Brasileirão, Tiago Nunes deixa o comando do Grêmio|url=https://ge.globo.com/rs/futebol/times/gremio/noticia/sem-vencer-no-brasileirao-tiago-nunes-deixa-o-comando-do-gremio.ghtml|access-date=5 July 2021|website=ge|language=pt-br}}</ref><ref>{{Cite web|url=https://ge.globo.com/rs/futebol/times/gremio/noticia/gremio-anuncia-retorno-do-tecnico-felipao-apos-seis-anos.ghtml|title=Grêmio oficializa retorno do técnico Felipão após seis anos|date=7 July 2021|access-date=10 July 2021|website=ge|language=pt-br}}</ref>
+|-
+|Flamengo
+|{{flagicon|BRA}} [[Rogério Ceni]]
+|10 July 2021
+|12th
+|{{flagicon|BRA}} [[Renato Gaúcho]]{{efn-lr|[[Maurício Ferreira de Souza|Maurício Souza]] was the caretaker manager on the 11th round against Chapecoense.}}
+|10 July 2021
+|<ref>{{Cite web|url=https://ge.globo.com/futebol/times/flamengo/noticia/flamengo-anuncia-a-demissao-de-rogerio-ceni.ghtml|title=Flamengo anuncia na madrugada a demissão de Rogério Ceni|date=10 July 2021|website=ge|language=pt-br}}</ref><ref>{{Cite web|title=Renato Gaúcho chega a acordo e é o novo técnico do Flamengo|url=https://ge.globo.com/futebol/times/flamengo/noticia/no-papel-renato-gaucho-chega-a-acordo-sera-o-tecnico-do-flamengo.ghtml|date=10 July 2021|website=ge|language=pt-br}}</ref>
+|-
+|Chapecoense
+|{{flagicon|BRA}} [[Jair Ventura]]
+|2 August 2021
+|20th
+|{{flagicon|BRA}} [[Pintado (footballer)|Pintado]]
+|4 August 2021
+|<ref>{{cite web|url=https://chapecoense.com/pt/noticia/nota-oficial-02-08-2021|title=Nota Oficial – 02/08/2021|trans-title=Official note – 02/08/2021|publisher=Associação Chapecoense de Futebol|language=pt-BR|date=2 August 2021|accessdate=2 August 2021|archive-date=2 August 2021|archive-url=https://web.archive.org/web/20210802181924/https://chapecoense.com/pt/noticia/nota-oficial-02-08-2021|url-status=dead}}</ref><ref>{{cite web|url=https://chapecoense.com/pt/noticia/pintado-e-o-novo-treinador-da-chapecoense|title=Pintado é o novo treinador da Chapecoense|trans-title=Pintado is the new manager of Chapecoense|publisher=Associação Chapecoense de Futebol|language=pt-BR|date=4 August 2021|accessdate=8 August 2021|archive-date=5 August 2021|archive-url=https://web.archive.org/web/20210805233956/https://chapecoense.com/pt/noticia/pintado-e-o-novo-treinador-da-chapecoense|url-status=dead}}</ref>
+|-
+|Bahia
+|{{flagicon|BRA}} [[Dado Cavalcanti]]
+|Mutual agreement
+|17 August 2021
+|13th
+|{{flagicon|ARG}} [[Diego Dabove]]{{efn-lr|[[Bruno Lopes (football manager)|Bruno Lopes]] was the caretaker manager on the 17th round against Grêmio.}}
+|18 August 2021
+|<ref>{{cite web|url=https://www.esporteclubebahia.com.br/comunicado-123/|title=Comunicado|trans-title=Announcement|publisher=EC Bahia|language=pt-BR|date=17 August 2021|accessdate=18 August 2021|archive-date=19 August 2021|archive-url=https://web.archive.org/web/20210819013134/https://www.esporteclubebahia.com.br/comunicado-123/|url-status=dead}}</ref><ref>{{cite web|url=https://www.esporteclubebahia.com.br/bienvenido-5/|title=Bienvenido|trans-title=Welcome|publisher=EC Bahia|language=pt-BR|date=18 August 2021|accessdate=18 August 2021}}</ref>
+|-
+|Fluminense
+|{{flagicon|BRA}} [[Roger Machado Marques|Roger Machado]]
+|Sacked
+|21 August 2021
+|15th
+|{{flagicon|BRA}} [[Marcão (footballer, born 1972)|Marcão]]
+|21 August 2021
+|<ref>{{cite web|url=https://www.fluminense.com.br/noticia/nota-oficial-roger-machado|title=NOTA OFICIAL – ROGER MACHADO|trans-title=OFFICIAL NOTE – ROGER MACHADO|publisher=Fluminense FC|language=pt-BR|date=21 August 2021|accessdate=21 August 2021}}</ref><ref>{{cite web|url=https://www.fluminense.com.br/noticia/marcao-e-o-novo-comandante-do-time-do-fluminense-ate-o-fim-da-temporada|title=Marcão é o novo comandante do time do Fluminense até o fim da temporada|trans-title=Marcão is the new manager of Fluminense until the end of the season|publisher=Fluminense FC|language=pt-BR|date=21 August 2021|accessdate=21 August 2021}}</ref>
+|-
+|Sport
+|{{flagicon|BRA}} [[Umberto Louzer]]
+|Mutual agreement
+|23 August 2021
+|18th
+|{{flagicon|PAR}} [[Gustavo Florentín]]{{efn-lr|[[Ricardo Severo]] was the caretaker manager on the 18th round against Chapecoense.}}
+|26 August 2021
+|<ref>{{cite web|url=https://sportrecife.com.br/futebol/nota-oficial-umberto-louzer-nao-e-mais-treinador-do-sport/|title=Nota oficial: Umberto Louzer não é mais treinador do Sport|trans-title=Official note: Umberto Louzer is no longer manager of Sport|publisher=Sport Club do Recife|language=pt-BR|date=23 August 2021|accessdate=23 August 2021|archive-date=23 August 2021|archive-url=https://web.archive.org/web/20210823210636/https://sportrecife.com.br/futebol/nota-oficial-umberto-louzer-nao-e-mais-treinador-do-sport/|url-status=dead}}</ref><ref>{{cite web|url=https://ge.globo.com/pe/futebol/times/sport/noticia/sport-oficializa-contratacao-do-tecnico-paraguaio-gustavo-florentin.ghtml|title=Sport oficializa contratação do técnico paraguaio Gustavo Florentín|trans-title=Sport makes official the hiring of Paraguayan manager Gustavo Florentín|publisher=ge|language=pt-BR|date=26 August 2021|access-date=26 August 2021}}</ref>
+|-
+|Ceará
+|{{flagicon|BRA}} [[Guto Ferreira]]
+|rowspan="2"|Sacked
+|29 August 2021
+|8th
+|{{flagicon|BRA}} [[Tiago Nunes]]
+|30 August 2021
+|<ref>{{cite web|url=https://www.cearasc.com//noticia/guto-ferreira-deixa-comando-tecnico-do-ceara|title=Guto Ferreira deixa comando técnico do Ceará|trans-title=Guto Ferreira leaves Ceará|publisher=Ceará SC|language=pt-BR|date=29 August 2021|accessdate=30 August 2021}}</ref><ref>{{cite web|url=https://ge.globo.com/ce/futebol/times/ceara/noticia/tiago-nunes-e-o-novo-tecnico-do-ceara.ghtml|title=Tiago Nunes é o novo técnico do Ceará|trans-title=Tiago Nunes is the new manager of Ceará|publisher=ge|language=pt-BR|date=30 August 2021|accessdate=30 August 2021}}</ref>
+|-
+|Santos
+|{{flagicon|BRA}} [[Fernando Diniz]]
+|5 September 2021
+|13th
+|{{flagicon|BRA}} [[Fábio Carille]]
+|8 September 2021
+|<ref>{{cite web|url=https://www.santosfc.com.br/fernando-diniz-nao-e-mais-tecnico-do-santos-fc/|title=Fernando Diniz não é mais técnico do Santos FC|trans-title=Fernando Diniz is no longer manager of Santos FC|publisher=Santos FC|language=pt-BR|date=5 September 2021|accessdate=5 September 2021|archive-date=5 September 2021|archive-url=https://web.archive.org/web/20210905172710/https://www.santosfc.com.br/fernando-diniz-nao-e-mais-tecnico-do-santos-fc/|url-status=dead}}</ref><ref>{{cite web|url=https://www.santosfc.com.br/fabio-carille-e-o-novo-tecnico-do-santos-fc/|title=Fábio Carille é o novo técnico do Santos FC|trans-title=Fábio Carille is the new manager of Santos FC|publisher=Santos FC|language=pt-BR|date=8 September 2021|accessdate=8 September 2021|archive-date=8 September 2021|archive-url=https://web.archive.org/web/20210908181951/https://www.santosfc.com.br/fabio-carille-e-o-novo-tecnico-do-santos-fc/|url-status=dead}}</ref>
+|-
+|Athletico Paranaense
+|{{flagicon|POR}} [[António Oliveira (footballer, born 1982)|António Oliveira]]
+|Resigned
+|9 September 2021
+|9th
+|{{flagicon|BRA}} [[Alberto Valentim]]{{efn-lr|[[Paulo Autuori]] was the caretaker manager between the 20th and 23rd rounds, in matches against América Mineiro, Juventude, Grêmio and Flamengo, respectively.}}
+|1 October 2021
+|<ref>{{cite web|url=https://www.athletico.com.br/noticia/a-temporada-2021-do-athletico-paranaense-e-a-saida-de-antonio-oliveira/|title=A temporada 2021 do Athletico Paranaense e a saída de António Oliveira|trans-title=The 2021 season of Athletico Paranaense and the departure of António Oliveira|publisher=Club Athletico Paranaense|language=pt-BR|date=9 September 2021|accessdate=9 September 2021}}</ref><ref>{{cite web|url=https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/athletico-anuncia-o-tecnico-alberto-valentim-para-a-vaga-de-antonio-oliveira.ghtml|title=Athletico anuncia Alberto Valentim como o novo técnico para a vaga de António Oliveira|trans-title=Athletico announce Alberto Valentim as the new manager for António Oliveira's vacancy|publisher=ge|language=pt-BR|date=1 October 2021|access-date=2 October 2021}}</ref>
+|-
+|Atlético Goianiense
+|{{flagicon|BRA}} [[Eduardo Barroca]]
+|Mutual agreement
+|27 September 2021
+|12th
+|{{flagicon|BRA}} [[Marcelo Cabo]]{{efn-lr|[[Eduardo do Nascimento Souza|Eduardo Souza]] was the caretaker manager between the 23rd and 31st rounds, in matches against Fortaleza, Athletico Paranaense, Fluminense, Atlético Mineiro, Grêmio, Sport and Palmeiras, respectively, plus a delayed match against Flamengo from the 19th round. [[João Paulo Sanches]] was the caretaker manager in the 26th round against Bragantino, as Souza was suspended.}}
+|11 November 2021
+|<ref>{{cite web|url=https://ge.globo.com/go/futebol/times/atletico-go/noticia/atletico-go-anuncia-saida-do-tecnico-eduardo-barroca.ghtml|title=Atlético-GO anuncia saída do técnico Eduardo Barroca|trans-title=Atlético-GO announce the departure of manager Eduardo Barroca|publisher=ge|language=pt-BR|date=27 September 2021|accessdate=29 September 2021}}</ref><ref>{{cite web|url=https://ge.globo.com/go/futebol/times/atletico-go/noticia/atletico-go-acerta-retorno-do-tecnico-marcelo-cabo.ghtml|title=Atlético-GO acerta retorno do técnico Marcelo Cabo|trans-title=Atlético-GO agree return of manager Marcelo Cabo|publisher=ge|language=pt-BR|date=11 November 2021|accessdate=11 November 2021}}</ref>
+|-
+|Bahia
+|{{flagicon|ARG}} [[Diego Dabove]]
+|Sacked
+|6 October 2021
+|17th
+|{{flagicon|BRA}} [[Guto Ferreira]]
+|6 October 2021
+|<ref>{{cite web|url=https://ge.globo.com/ba/futebol/times/bahia/noticia/apos-seis-jogos-bahia-demite-tecnico-diego-dabove.ghtml|title=Após seis jogos, Bahia demite técnico Diego Dabove; Guto Ferreira assume time|publisher=ge|language=pt-BR|date=6 October 2021|access-date=6 October 2021}}</ref><ref>{{cite web|url=https://www.esporteclubebahia.com.br/de-volta-33/|title=De volta|trans-title=Back again|publisher=EC Bahia|language=pt-BR|date=6 October 2021|accessdate=7 October 2021}}</ref>
+|-
+|Grêmio
+|{{flagicon|BRA}} [[Luiz Felipe Scolari]]
+|rowspan="2"|Mutual agreement
+|11 October 2021
+|19th
+|{{flagicon|BRA}} [[Vagner Mancini]]{{efn-lr|[[Thiago Gomes Pacheco|Thiago Gomes]] was the caretaker manager in the 26th round against Fortaleza.}}
+|15 October 2021
+|<ref>{{cite web|url=https://ge.globo.com/rs/futebol/times/gremio/noticia/gremio-anuncia-a-saida-do-tecnico-felipao-apos-derrota-para-o-santos.ghtml|title=Grêmio anuncia a saída do técnico Felipão após derrota para o Santos|trans-title=Grêmio announce departure of manager Felipão after defeat to Santos|publisher=ge|language=pt-BR|date=11 October 2021|accessdate=11 October 2021}}</ref><ref>{{cite web|url=https://ge.globo.com/rs/futebol/noticia/gremio-fecha-contratacao-de-vagner-mancini-ate-o-fim-de-2022.ghtml|title=Grêmio fecha contratação do técnico Vagner Mancini|publisher=ge|language=pt-BR|date=14 October 2021|access-date=14 October 2021}}</ref>
+|-
+|São Paulo
+|{{flagicon|ARG}} [[Hernán Crespo]]
+|13 October 2021
+|13th
+|{{flagicon|BRA}} [[Rogério Ceni]]
+|13 October 2021
+|<ref>{{cite web|url=http://www.saopaulofc.net/noticias/noticias/futebol/2021/10/13/nota-oficial-em-comum-acordo,-hernan-crespo-deixa-o-comando-do-sao-paulo|title=Nota Oficial: Em comum acordo, Hernán Crespo deixa o comando do São Paulo|trans-title=Official note: In a mutual agreement, Hernán Crespo leaves São Paulo|publisher=São Paulo FC|language=pt-BR|date=13 October 2021|accessdate=13 October 2021|archive-date=19 October 2021|archive-url=https://web.archive.org/web/20211019175809/http://www.saopaulofc.net/noticias/noticias/futebol/2021/10/13/nota-oficial-em-comum-acordo,-hernan-crespo-deixa-o-comando-do-sao-paulo|url-status=dead}}</ref><ref>{{cite web|url=https://ge.globo.com/futebol/times/sao-paulo/noticia/rogerio-ceni-recebe-proposta-e-e-o-favorito-para-assumir-o-sao-paulo.ghtml|title=Rogério Ceni aceita proposta e será o novo técnico do São Paulo|publisher=ge|language=pt-BR|date=13 October 2021|access-date=13 October 2021}}</ref>
+|-
+|América Mineiro
+|{{flagicon|BRA}} [[Vagner Mancini]]
+|Resigned, signed by Grêmio
+|14 October 2021
+|10th
+|{{flagicon|BRA}} [[Marquinhos Santos]]{{efn-lr|[[Diogo Giacomini]] was the caretaker manager in the 27th round against Bahia.}}
+|18 October 2021
+|<ref>{{cite web|url=https://www.americamineiro.com.br/2021/10/14/vagner-mancini-deixa-o-comando-do-america/|title=Vagner Mancini deixa o comando do América|trans-title=Vagner Mancini leaves América|publisher=América Futebol Clube|language=pt-BR|date=14 October 2021|access-date=14 October 2021}}</ref><ref>{{cite web|url=https://ge.globo.com/futebol/times/america-mg/noticia/america-mg-encaminha-acerto-com-marquinhos-santos-para-ser-o-novo-treinador-do-time.ghtml|title=América-MG oficializa contratação de Marquinhos Santos como novo treinador do time|publisher=ge|language=pt-BR|date=18 October 2021|access-date=18 October 2021}}</ref>
+|-
+|Juventude
+|{{flagicon|BRA}} [[Marquinhos Santos]]
+|Sacked
+|18 October 2021
+|17th
+|{{flagicon|BRA}} [[Jair Ventura]]
+|19 October 2021
+|<ref>{{cite web|url=https://ge.globo.com/rs/futebol/times/juventude/noticia/apos-ingressar-no-z-4-juventude-anuncia-a-saida-do-tecnico-marquinhos-santos.ghtml|title=Após ingressar no Z-4, Juventude anuncia a saída do técnico Marquinhos Santos|publisher=ge|language=pt-BR|date=18 October 2021|access-date=18 October 2021}}</ref><ref>{{cite web|url=https://juventude.com.br/noticias/departamento-de-futebol-anuncia-jair-ventura-como-novo-treinador-do-juventude|title=Departamento de Futebol anuncia Jair Ventura como novo treinador do Juventude|trans-title=Football Department announce Jair Ventura as new manager of Juventude|publisher=EC Juventude|language=pt-BR|date=19 October 2021|accessdate=19 October 2021}}</ref>
+|-
+|Chapecoense
+|{{flagicon|BRA}} [[Pintado (footballer)|Pintado]]
+|rowspan=2|Mutual agreement
+|26 October 2021
+|20th
+|{{flagicon|BRA}} [[Felipe Endres]] (caretaker){{efn-lr|name=CAR|Caretaker manager until the end of the tournament.}}
+|26 October 2021
+|<ref>{{cite web|url=https://chapecoense.com/pt/noticia/chapecoense-oficializa-mudancas-no-departamento-de-futebol|title=Chapecoense oficializa mudanças no Departamento de Futebol|trans-title=Chapecoense turn official changes in the Football Department|publisher=Associação Chapecoense de Futebol|language=pt-BR|date=26 October 2021|accessdate=27 October 2021|archive-date=28 October 2021|archive-url=https://web.archive.org/web/20211028221601/https://chapecoense.com/pt/noticia/chapecoense-oficializa-mudancas-no-departamento-de-futebol|url-status=dead}}</ref>
+|-
+|Flamengo
+|{{flagicon|BRA}} [[Renato Gaúcho]]
+|29 November 2021
+|2nd
+|{{flagicon|BRA}} [[Maurício Ferreira de Souza|Maurício Souza]] (caretaker){{efn-lr|name=CAR}}
+|29 November 2021
+|<ref>{{cite web|url=https://ge.globo.com/futebol/times/flamengo/noticia/flamengo-anuncia-saida-de-renato-gaucho.ghtml|title=Flamengo anuncia saída de Renato Gaúcho|trans-title=Flamengo announce the departure of Renato Gaúcho|publisher=ge|language=pt-BR|date=29 November 2021|accessdate=29 November 2021}}</ref>
+|}
+<div style="display: none">{{efn-lr|[[João Miguel Barreto Martins|João Martins]] was in charge of Palmeiras in the 36th round against Cuiabá, and [[Paulo Victor Rodrigues Gomes|Paulo Victor Gomes]] was in charge of the club in the 37th and 38th rounds against Athletico Paranaense and Ceará, as the first team was out on vacation}}</div>
+;Notes
+{{notelist-lr}}
+
+==Standings==
+===League table===
+<onlyinclude>{{#invoke:Sports table|main|style=WDL
+|update=complete
+|source=[https://www.cbf.com.br/futebol-brasileiro/competicoes/campeonato-brasileiro-serie-a CBF]
+|show_limit=5
+
+<!--Update team positions here-->
+|team1=CAM |team2=FLA |team3=PAL |team4=FOR |team5=COR |team6=RBB |team7=FLU |team8=AMG |team9=ACG |team10=SAN |team11=CEA |team12=INT |team13=SPA |team14=CAP |team15=CUI |team16=JUV |team17=GRE |team18=BAH |team19=SPO |team20=CHA
+
+<!--Team definitions (wikilinks in table)-->
+|name_AMG=[[América Futebol Clube (MG)|América Mineiro]]
+|name_CAP=[[Club Athletico Paranaense|Athletico Paranaense]]
+|name_ACG=[[Atlético Clube Goianiense|Atlético Goianiense]]
+|name_CAM=[[Clube Atlético Mineiro|Atlético Mineiro]]
+|name_BAH=[[Esporte Clube Bahia|Bahia]]
+|name_CEA=[[Ceará Sporting Club|Ceará]]
+|name_CHA=[[Associação Chapecoense de Futebol|Chapecoense]]
+|name_COR=[[Sport Club Corinthians Paulista|Corinthians]]
+|name_CUI=[[Cuiabá Esporte Clube|Cuiabá]]
+|name_FLA=[[Clube de Regatas do Flamengo|Flamengo]] 
+|name_FLU=[[Fluminense FC|Fluminense]]
+|name_FOR=[[Fortaleza Esporte Clube|Fortaleza]]
+|name_GRE=[[Grêmio Foot-Ball Porto Alegrense|Grêmio]]
+|name_INT=[[Sport Club Internacional|Internacional]]
+|name_JUV=[[Esporte Clube Juventude|Juventude]]
+|name_PAL=[[Sociedade Esportiva Palmeiras|Palmeiras]]
+|name_RBB=[[Red Bull Bragantino]]
+|name_SAN=[[Santos FC|Santos]]
+|name_SPA=[[São Paulo FC|São Paulo]]
+|name_SPO=[[Sport Club do Recife|Sport]]
+
+<!--Update team qualifications here (defined below)-->
+|result1=LIBG |result2=LIBG |result3=LIBG |result4=LIBG |result5=LIBG |result6=LIBG |result7=LIB2 |result8=LIB2 |result14=LIB-CS
+|result9=CSA |result10=CSA |result11=CSA |result12=CSA |result13=CSA |result15=CSA
+|result17=REL |result18=REL |result19=REL |result20=REL
+
+<!--Notes here-->
+
+<!--Update team results here and then (if needed positions above). Don't forget to update the date above (update parameter)-->
+|win_AMG=13|draw_AMG=14|loss_AMG=11|gf_AMG=41|ga_AMG=37
+|win_CAP=13|draw_CAP=8 |loss_CAP=17|gf_CAP=41|ga_CAP=45
+|win_ACG=13|draw_ACG=14|loss_ACG=11|gf_ACG=33|ga_ACG=36
+|win_CAM=26|draw_CAM=6 |loss_CAM=6 |gf_CAM=67|ga_CAM=34|status_CAM=C
+|win_BAH=11|draw_BAH=10|loss_BAH=17|gf_BAH=42|ga_BAH=51|status_BAH=R
+|win_CEA=11|draw_CEA=17|loss_CEA=10|gf_CEA=39|ga_CEA=38
+|win_CHA=1 |draw_CHA=12|loss_CHA=25|gf_CHA=27|ga_CHA=67|status_CHA=R
+|win_COR=15|draw_COR=12|loss_COR=11|gf_COR=40|ga_COR=36
+|win_CUI=10|draw_CUI=17|loss_CUI=11|gf_CUI=34|ga_CUI=37
+|win_FLA=21|draw_FLA=8 |loss_FLA=9 |gf_FLA=69|ga_FLA=36
+|win_FLU=15|draw_FLU=9 |loss_FLU=14|gf_FLU=38|ga_FLU=38
+|win_FOR=17|draw_FOR=7 |loss_FOR=14|gf_FOR=44|ga_FOR=45
+|win_GRE=12|draw_GRE=7 |loss_GRE=19|gf_GRE=44|ga_GRE=51|status_GRE=R
+|win_INT=12|draw_INT=12|loss_INT=14|gf_INT=44|ga_INT=42
+|win_JUV=11|draw_JUV=13|loss_JUV=14|gf_JUV=36|ga_JUV=44
+|win_PAL=20|draw_PAL=6 |loss_PAL=12|gf_PAL=58|ga_PAL=43
+|win_RBB=14|draw_RBB=14|loss_RBB=10|gf_RBB=55|ga_RBB=46
+|win_SAN=12|draw_SAN=14|loss_SAN=12|gf_SAN=35|ga_SAN=40
+|win_SPA=11|draw_SPA=15|loss_SPA=12|gf_SPA=31|ga_SPA=39
+|win_SPO=9 |draw_SPO=11|loss_SPO=18|gf_SPO=24|ga_SPO=37|status_SPO=R
+
+<!---Competition rules-->
+|class_rules=1) points; 2) wins; 3) goal difference; 4) goals scored; 5) head-to-head results (only between two teams); 6) fewest red cards; 7) fewest yellow cards; 8) drawing of lots.<ref>{{cite web|url=https://conteudo.cbf.com.br/cdn/202104/20210414232127_16.pdf |title=Regulamento Específico da Competição Brasileirão Assaí – 2021 |date=14 April 2021 |publisher=CBF |language=Portuguese}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_LIBG=green1 |text_LIBG=Qualification for [[2022 Copa Libertadores#Group stage|Copa Libertadores group stage]]
+|col_LIB-CS=green1 |text_LIB-CS=Qualification for [[2022 Copa Libertadores#Group stage|Copa Libertadores group stage]]
+|col_LIB2=green2 |text_LIB2={{nowrap|Qualification for [[2022 Copa Libertadores#Second stage|Copa Libertadores second stage]]}}
+|col_CSA=blue1 |text_CSA=Qualification for [[2022 Copa Sudamericana#Group stage|Copa Sudamericana group stage]]
+|col_REL=red1 |text_REL=Relegation to [[2022 Campeonato Brasileiro Série B|Campeonato Brasileiro Série B]]
+|status_text_X=Assured of Copa Sudamericana, but may still qualify for Copa Libertadores
+|note_res_LIB-CS=Athletico Paranaense qualified for the Copa Libertadores group stage by winning the [[2021 Copa Sudamericana]].
+|note_res_LIBG=Palmeiras qualified for the Copa Libertadores group stage by winning the [[2021 Copa Libertadores]].
+}}</onlyinclude>
+
+===Positions by round===
+The table lists the positions of teams after each week of matches.<br>In order to preserve chronological evolvements, any postponed matches are not included to the round at which they were originally scheduled, but added to the full round they were played immediately afterwards.
+
+{{#invoke:sports rbr table|table|sortable=y|legendpos=br
+|team1 = [[América Futebol Clube (MG)|América Mineiro]]
+| pos1 = 16/19/20/19/19/19/19/16/15/15/16/17/18/18/17/18/19/17/17/17/18/15/14/10/10/11/13/10/9/12/10/9/9/10/10/8/8/8
+|team2 = [[Club Athletico Paranaense|Athletico-PR]]
+| pos2 = 5/2/2/2/1/2/2/2/2/3/5/5/5/6/6/6/9/9/9/11/10/9/9/7/8/8/10/12/15/11/9/11/13/13/13/13/14/14
+|team3 = [[Atlético Clube Goianiense|Atlético-GO]]
+| pos3 = 7/3/4/8/8/6/7/10/7/8/10/11/8/9/9/7/7/7/8/10/11/12/10/11/11/12/11/9/11/13/15/14/16/15/15/11/9/9
+|team4 = [[Clube Atlético Mineiro|Atlético-MG]]
+| pos4 = 15/9/5/3/5/7/8/5/4/4/3/2/2/2/1/1/1/1/1/1/1/1/1/1/1/1/1/1/1/1/1/1/1/1/1/1/1/1
+|team5 = [[Esporte Clube Bahia|Bahia]]
+| pos5 = 2/5/8/7/7/4/5/9/6/6/6/8/9/10/10/13/15/16/16/15/15/17/17/18/17/17/16/15/16/15/16/16/17/17/17/17/16/18
+|team6 = [[Ceará Sporting Club|Ceará]]
+| pos6 = 3/11/11/12/12/12/12/12/8/9/11/7/7/7/7/8/8/8/10/12/13/11/12/13/14/14/14/14/13/10/12/10/10/9/8/9/10/11
+|team7 = [[Associação Chapecoense de Futebol|Chapecoense]]
+| pos7 = 19/20/18/17/16/18/18/19/19/19/19/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20
+|team8 = [[Sport Club Corinthians Paulista|Corinthians]]
+| pos8 = 18/10/10/10/11/11/11/11/13/10/12/12/10/11/12/11/6/6/6/6/6/6/6/5/6/6/6/7/6/6/6/5/5/4/4/4/4/5
+|team9 = [[Cuiabá Esporte Clube|Cuiabá]]
+| pos9 = 9/13/15/15/17/16/16/18/18/18/18/18/15/16/18/16/14/15/11/8/9/10/11/12/12/9/9/11/10/9/11/13/12/11/12/16/15/15
+|team10 = [[Clube de Regatas do Flamengo|Flamengo]]
+| pos10 = 6/8/3/9/10/8/10/6/10/12/8/6/6/5/5/5/5/5/5/3/3/4/3/2/2/2/2/4/3/3/3/2/2/2/2/2/2/2
+|team11 = [[Fluminense FC|Fluminense]]
+| pos11 = 13/6/7/5/6/9/9/13/9/11/7/9/11/12/13/15/16/13/7/7/8/8/8/9/9/10/8/8/8/8/8/8/8/7/7/7/7/7
+|team12 = [[Fortaleza Esporte Clube|Fortaleza]]
+| pos12 = 4/1/1/1/2/3/4/4/5/5/4/3/3/3/3/3/3/3/3/4/4/3/4/4/4/3/3/3/5/5/4/6/6/5/5/5/5/4
+|team13 = [[Grêmio Foot-Ball Porto Alegrense|Grêmio]]
+| pos13 = 14/18/19/20/20/20/20/20/20/20/20/19/19/19/19/19/17/18/19/18/17/18/18/17/19/19/19/19/19/19/19/19/19/18/18/18/18/17
+|team14 = [[Sport Club Internacional|Internacional]]
+| pos14 = 10/17/13/14/13/13/13/14/14/14/15/13/14/14/11/9/10/10/12/9/7/7/7/8/7/7/7/6/7/7/7/7/7/8/9/10/12/12
+|team15 = [[Esporte Clube Juventude|Juventude]]
+| pos15 = 11/16/14/18/14/14/14/8/12/13/13/14/13/13/14/12/13/14/13/14/16/14/15/15/15/15/17/16/18/18/17/17/15/16/16/15/17/16
+|team16 = [[Sociedade Esportiva Palmeiras|Palmeiras]]
+| pos16 = 17/7/9/6/4/5/3/3/3/1/1/1/1/1/2/2/2/2/2/2/2/2/2/3/3/5/4/2/2/2/2/3/3/3/3/3/3/3
+|team17 = {{nowrap|[[Red Bull Bragantino]]}}
+| pos17 = 1/4/6/4/3/1/1/1/1/2/2/4/4/4/4/4/4/4/4/5/5/5/5/6/5/4/5/5/4/4/5/4/4/6/6/6/6/6
+|team18 = [[Santos FC|Santos]]
+| pos18 = 20/12/12/13/9/10/6/7/11/7/9/10/12/8/8/10/11/11/14/13/14/16/16/16/16/16/15/17/14/16/13/12/11/12/11/12/11/10
+|team19 = [[São Paulo FC|São Paulo]]
+| pos19 = 12/15/17/16/18/17/17/17/17/16/14/15/17/17/16/14/12/12/15/16/12/13/13/14/13/13/12/13/12/14/14/15/14/14/14/14/13/13
+|team20 = [[Sport Club do Recife|Sport]]
+| pos20 = 8/14/16/11/15/15/15/15/16/17/17/16/16/15/15/17/18/19/18/19/19/19/19/19/18/18/18/18/17/17/18/18/18/19/19/19/19/19
+| color_1 =gold   |text_1=Leader and [[2022 Copa Libertadores#Group stage|Copa Libertadores group stage]]
+| color_2-4=green1|text_2-4=[[2022 Copa Libertadores#Group stage|Copa Libertadores group stage]]
+| color_5-6=green3|text_5-6=[[2022 Copa Libertadores#Second stage|Copa Libertadores second stage]]
+| color_7-12=blue2|text_7-12=[[2022 Copa Sudamericana#Group stage|Copa Sudamericana group stage]]
+| color_17-=red1  |text_17-=Relegation to [[2022 Campeonato Brasileiro Série B|Campeonato Brasileiro Série B]]
+|date=9 December 2021 |source=[https://www.cbf.com.br/futebol-brasileiro/competicoes/campeonato-brasileiro-serie-a/2021 CBF.com]
+}}
+
+== Results ==
+{{#invoke:Sports results|main
+|update=complete
+|source=[https://www.cbf.com.br/futebol-brasileiro/competicoes/campeonato-brasileiro-serie-a CBF]
+|matches_style=FBR
+|team1=AMG |team2=CAP |team3=ACG |team4=CAM |team5=BAH |team6=CEA |team7=CHA |team8=COR |team9=CUI |team10=FLA |team11=FLU |team12=FOR |team13=GRE |team14=INT |team15=JUV |team16=PAL |team17=RBB |team18=SAN |team19=SPA |team20=SPO 
+
+|name_AMG=[[América Futebol Clube (MG)|América Mineiro]]
+|name_CAP={{nowrap|[[Club Athletico Paranaense|Athletico Paranaense]]}}
+|name_ACG=[[Atlético Clube Goianiense|Atlético Goianiense]]
+|name_CAM=[[Clube Atlético Mineiro|Atlético Mineiro]]
+|name_BAH=[[Esporte Clube Bahia|Bahia]]
+|name_CEA=[[Ceará Sporting Club|Ceará]]
+|name_CHA=[[Associação Chapecoense de Futebol|Chapecoense]]
+|name_COR=[[Sport Club Corinthians Paulista|Corinthians]]
+|name_CUI=[[Cuiabá Esporte Clube|Cuiabá]]
+|name_FLA=[[Clube de Regatas do Flamengo|Flamengo]] 
+|name_FLU=[[Fluminense FC|Fluminense]]
+|name_FOR=[[Fortaleza Esporte Clube|Fortaleza]]
+|name_GOI=[[Goiás Esporte Clube|Goiás]]
+|name_GRE=[[Grêmio Foot-Ball Porto Alegrense|Grêmio]]
+|name_INT=[[Sport Club Internacional|Internacional]]
+|name_JUV=[[Esporte Clube Juventude|Juventude]]
+|name_PAL=[[Sociedade Esportiva Palmeiras|Palmeiras]]
+|name_RBB=[[Red Bull Bragantino]]
+|name_SAN=[[Santos FC|Santos]]
+|name_SPA=[[São Paulo FC|São Paulo]]
+|name_SPO=[[Sport Club do Recife|Sport]]
+
+|match_AMG_CAP=2–0
+|match_AMG_ACG=0–0
+|match_AMG_CAM=[[América Futebol Clube–Clube Atlético Mineiro rivalry|0–1]]
+|match_AMG_BAH=0–0
+|match_AMG_CEA=2–0
+|match_AMG_CHA=3–0
+|match_AMG_COR=0–1
+|match_AMG_CUI=0–0
+|match_AMG_FLA=1–1
+|match_AMG_FLU=1–0
+|match_AMG_FOR=2–1
+|match_AMG_GRE=3–1
+|match_AMG_INT=1–1
+|match_AMG_JUV=1–1
+|match_AMG_PAL=2–1
+|match_AMG_RBB=0–2
+|match_AMG_SAN=2–0
+|match_AMG_SPA=2–0
+|match_AMG_SPO=0–1
+
+|match_CAP_AMG=1–0
+|match_CAP_ACG=2–1
+|match_CAP_CAM=0–1
+|match_CAP_BAH=0–2
+|match_CAP_CEA=2–1
+|match_CAP_CHA=2–2
+|match_CAP_COR=0–1
+|match_CAP_CUI=1–0
+|match_CAP_FLA=2–2
+|match_CAP_FLU=0–1
+|match_CAP_FOR=2–1
+|match_CAP_GRE=4–2
+|match_CAP_INT=2–1
+|match_CAP_JUV=2–1
+|match_CAP_PAL=0–0
+|match_CAP_RBB=2–2
+|match_CAP_SAN=0–1
+|match_CAP_SPA=1–2
+|match_CAP_SPO=0–0
+
+|match_ACG_AMG=1–1
+|match_ACG_CAP=0–2
+|match_ACG_CAM=2–1
+|match_ACG_BAH=2–1
+|match_ACG_CEA=1–1
+|match_ACG_CHA=1–1
+|match_ACG_COR=1–1
+|match_ACG_CUI=0–0
+|match_ACG_FLA=2–0
+|match_ACG_FLU=1–0
+|match_ACG_FOR=0–0
+|match_ACG_GRE=2–0
+|match_ACG_INT=0–0
+|match_ACG_JUV=1–1
+|match_ACG_PAL=0–3
+|match_ACG_RBB=0–1
+|match_ACG_SAN=0–0
+|match_ACG_SPA=2–0
+|match_ACG_SPO=1–1
+
+|match_CAM_AMG=[[América Futebol Clube–Clube Atlético Mineiro rivalry|1–0]]
+|match_CAM_CAP=2–0
+|match_CAM_ACG=4–1
+|match_CAM_BAH=3–0
+|match_CAM_CEA=3–1
+|match_CAM_CHA=1–1
+|match_CAM_COR=3–0
+|match_CAM_CUI=2–1
+|match_CAM_FLA=[[Clube de Regatas do Flamengo–Clube Atlético Mineiro rivalry|2–1]]
+|match_CAM_FLU=2–1
+|match_CAM_FOR=1–2
+|match_CAM_GRE=2–1
+|match_CAM_INT=1–0
+|match_CAM_JUV=2–0
+|match_CAM_PAL=2–0
+|match_CAM_RBB=4–3
+|match_CAM_SAN=3–1
+|match_CAM_SPA=1–0
+|match_CAM_SPO=3–0
+
+|match_BAH_AMG=3–4
+|match_BAH_CAP=2–1
+|match_BAH_ACG=1–2
+|match_BAH_CAM=2–3
+|match_BAH_CEA=1–1
+|match_BAH_CHA=3–0
+|match_BAH_COR=0–0
+|match_BAH_CUI=0–0
+|match_BAH_FLA=0–5
+|match_BAH_FLU=2–0
+|match_BAH_FOR=4–2
+|match_BAH_GRE=3–1
+|match_BAH_INT=0–1
+|match_BAH_JUV=1–0
+|match_BAH_PAL=0–0
+|match_BAH_RBB=1–1
+|match_BAH_SAN=3–0
+|match_BAH_SPA=1–0
+|match_BAH_SPO=0–1
+
+|match_CEA_AMG=0–0
+|match_CEA_CAP=1–0
+|match_CEA_ACG=0–0
+|match_CEA_CAM=2–1
+|match_CEA_BAH=1–2
+|match_CEA_CHA=1–0
+|match_CEA_COR=2–1
+|match_CEA_CUI=1–0
+|match_CEA_FLA=1–1
+|match_CEA_FLU=1–0
+|match_CEA_FOR=3–1
+|match_CEA_GRE=3–2
+|match_CEA_INT=0–0
+|match_CEA_JUV=2–0
+|match_CEA_PAL=1–2
+|match_CEA_RBB=2–2
+|match_CEA_SAN=0–0
+|match_CEA_SPA=1–1
+|match_CEA_SPO=2–1
+
+|match_CHA_AMG=1–1
+|match_CHA_CAP=1–1
+|match_CHA_ACG=0–1
+|match_CHA_CAM=2–2
+|match_CHA_BAH=0–2
+|match_CHA_CEA=0–0
+|match_CHA_COR=0–1
+|match_CHA_CUI=2–3
+|match_CHA_FLA=2–2
+|match_CHA_FLU=1–2
+|match_CHA_FOR=1–2
+|match_CHA_GRE=1–3
+|match_CHA_INT=1–2
+|match_CHA_JUV=0–2
+|match_CHA_PAL=0–2
+|match_CHA_RBB=0–3
+|match_CHA_SAN=0–1
+|match_CHA_SPA=1–1
+|match_CHA_SPO=0–1
+
+|match_COR_AMG=1–1
+|match_COR_CAP=1–0
+|match_COR_ACG=0–1
+|match_COR_CAM=1–2
+|match_COR_BAH=3–1
+|match_COR_CEA=3–1
+|match_COR_CHA=1–0
+|match_COR_CUI=3–2
+|match_COR_FLA=1–3
+|match_COR_FLU=1–0
+|match_COR_FOR=1–0
+|match_COR_GRE=1–1
+|match_COR_INT=1–1
+|match_COR_JUV=1–1
+|match_COR_PAL=[[Paulista Derby|2–1]]
+|match_COR_RBB=1–2
+|match_COR_SAN=[[Clássico Alvinegro|2–0]]
+|match_COR_SPA=[[Clássico Majestoso|0–0]]
+|match_COR_SPO=2–1
+
+|match_CUI_AMG=0–2
+|match_CUI_CAP=1–0
+|match_CUI_ACG=2–1
+|match_CUI_CAM=0–1
+|match_CUI_BAH=1–1
+|match_CUI_CEA=2–2
+|match_CUI_CHA=0–0
+|match_CUI_COR=1–2
+|match_CUI_FLA=0–2
+|match_CUI_FLU=2–2
+|match_CUI_FOR=1–0
+|match_CUI_GRE=0–1
+|match_CUI_INT=1–0
+|match_CUI_JUV=2–2
+|match_CUI_PAL=1–3
+|match_CUI_RBB=1–0
+|match_CUI_SAN=2–1
+|match_CUI_SPA=0–0
+|match_CUI_SPO=1–0
+
+|match_FLA_AMG=2–0
+|match_FLA_CAP=3–0
+|match_FLA_ACG=2–0
+|match_FLA_CAM=[[Clube de Regatas do Flamengo–Clube Atlético Mineiro rivalry|1–0]]
+|match_FLA_BAH=3–0
+|match_FLA_CEA=2–1
+|match_FLA_CHA=2–1
+|match_FLA_COR=1–0
+|match_FLA_CUI=0–0
+|match_FLA_FLU=[[Fla–Flu|0–1]]
+|match_FLA_FOR=2–1
+|match_FLA_GRE=0–1
+|match_FLA_INT=0–4
+|match_FLA_JUV=3–1
+|match_FLA_PAL=1–0
+|match_FLA_RBB=2–3
+|match_FLA_SAN=0–1
+|match_FLA_SPA=5–1
+|match_FLA_SPO=2–0
+
+|match_FLU_AMG=2–0
+|match_FLU_CAP=1–4
+|match_FLU_ACG=0–0
+|match_FLU_CAM=1–1
+|match_FLU_BAH=2–0
+|match_FLU_CEA=0–0
+|match_FLU_CHA=3–0
+|match_FLU_COR=1–1
+|match_FLU_CUI=1–0
+|match_FLU_FLA=[[Fla–Flu|3–1]]
+|match_FLU_FOR=0–2
+|match_FLU_GRE=0–1
+|match_FLU_INT=1–0
+|match_FLU_JUV=1–1
+|match_FLU_PAL=2–1
+|match_FLU_RBB=2–1
+|match_FLU_SAN=1–0
+|match_FLU_SPA=2–1
+|match_FLU_SPO=1–0
+
+|match_FOR_AMG=4–0
+|match_FOR_CAP=3–0
+|match_FOR_ACG=0–3
+|match_FOR_CAM=0–2
+|match_FOR_BAH=1–1
+|match_FOR_CEA=0–4
+|match_FOR_CHA=3–2
+|match_FOR_COR=1–0
+|match_FOR_CUI=0–0
+|match_FOR_FLA=0–3
+|match_FOR_FLU=1–1
+|match_FOR_GRE=1–0
+|match_FOR_INT=5–1
+|match_FOR_JUV=1–0
+|match_FOR_PAL=1–0
+|match_FOR_RBB=1–0
+|match_FOR_SAN=1–1
+|match_FOR_SPA=1–1
+|match_FOR_SPO=1–0
+
+|match_GRE_AMG=1–1
+|match_GRE_CAP=0–1
+|match_GRE_ACG=0–1
+|match_GRE_CAM=4–3
+|match_GRE_BAH=2–0
+|match_GRE_CEA=2–0
+|match_GRE_CHA=2–1
+|match_GRE_COR=0–1
+|match_GRE_CUI=2–2
+|match_GRE_FLA=2–2
+|match_GRE_FLU=1–0
+|match_GRE_FOR=0–0
+|match_GRE_INT=[[Grenal|0–0]]
+|match_GRE_JUV=3–2
+|match_GRE_PAL=1–3
+|match_GRE_RBB=3–0
+|match_GRE_SAN=2–2
+|match_GRE_SPA=3–0
+|match_GRE_SPO=1–2
+
+|match_INT_AMG=3–1
+|match_INT_CAP=2–1
+|match_INT_ACG=1–2
+|match_INT_CAM=0–1
+|match_INT_BAH=2–0
+|match_INT_CEA=1–1
+|match_INT_CHA=5–2
+|match_INT_COR=2–2
+|match_INT_CUI=0–0
+|match_INT_FLA=1–2
+|match_INT_FLU=4–2
+|match_INT_FOR=1–0
+|match_INT_GRE=[[Grenal|1–0]]
+|match_INT_JUV=1–0
+|match_INT_PAL=1–2
+|match_INT_RBB=1–1
+|match_INT_SAN=1–1
+|match_INT_SPA=0–2
+|match_INT_SPO=2–2
+
+|match_JUV_AMG=1–1
+|match_JUV_CAP=0–3
+|match_JUV_ACG=1–1
+|match_JUV_CAM=1–2
+|match_JUV_BAH=0–0
+|match_JUV_CEA=0–0
+|match_JUV_CHA=1–0
+|match_JUV_COR=1–0
+|match_JUV_CUI=1–2
+|match_JUV_FLA=1–0
+|match_JUV_FLU=1–0
+|match_JUV_FOR=1–1
+|match_JUV_GRE=2–0
+|match_JUV_INT=2–1
+|match_JUV_PAL=0–3
+|match_JUV_RBB=1–0
+|match_JUV_SAN=3–0
+|match_JUV_SPA=1–1
+|match_JUV_SPO=1–0
+
+|match_PAL_AMG=2–1
+|match_PAL_CAP=2–1
+|match_PAL_ACG=4–0
+|match_PAL_CAM=2–2
+|match_PAL_BAH=3–2
+|match_PAL_CEA=1–0
+|match_PAL_CHA=3–1
+|match_PAL_COR=[[Paulista Derby|1–1]]
+|match_PAL_CUI=0–2
+|match_PAL_FLA=1–3
+|match_PAL_FLU=1–0
+|match_PAL_FOR=2–3
+|match_PAL_GRE=2–0
+|match_PAL_INT=1–0
+|match_PAL_JUV=1–1
+|match_PAL_RBB=2–4
+|match_PAL_SAN=[[Clássico da Saudade|3–2]]
+|match_PAL_SPA=[[Choque-Rei|0–2]]
+|match_PAL_SPO=2–1
+
+|match_RBB_AMG=1–1
+|match_RBB_CAP=0–2
+|match_RBB_ACG=1–0
+|match_RBB_CAM=1–1
+|match_RBB_BAH=3–3
+|match_RBB_CEA=0–0
+|match_RBB_CHA=1–2
+|match_RBB_COR=2–2
+|match_RBB_CUI=1–1
+|match_RBB_FLA=1–1
+|match_RBB_FLU=2–2
+|match_RBB_FOR=3–0
+|match_RBB_GRE=1–0
+|match_RBB_INT=1–0
+|match_RBB_JUV=1–2
+|match_RBB_PAL=3–1
+|match_RBB_SAN=2–2
+|match_RBB_SPA=1–0
+|match_RBB_SPO=3–0
+
+|match_SAN_AMG=0–2
+|match_SAN_CAP=2–1
+|match_SAN_ACG=0–1
+|match_SAN_CAM=2–0
+|match_SAN_BAH=0–0
+|match_SAN_CEA=3–1
+|match_SAN_CHA=2–0
+|match_SAN_COR=[[Clássico Alvinegro|0–0]]
+|match_SAN_CUI=1–1
+|match_SAN_FLA=0–4
+|match_SAN_FLU=2–0
+|match_SAN_FOR=2–0
+|match_SAN_GRE=1–0
+|match_SAN_INT=2–2
+|match_SAN_JUV=0–0
+|match_SAN_PAL=[[Clássico da Saudade|0–2]]
+|match_SAN_RBB=2–0
+|match_SAN_SPA=[[San-São|2–0]]
+|match_SAN_SPO=0–0
+
+|match_SPA_AMG=0–0
+|match_SPA_CAP=0–0
+|match_SPA_ACG=2–1
+|match_SPA_CAM=0–0
+|match_SPA_BAH=1–0
+|match_SPA_CEA=1–1
+|match_SPA_CHA=1–1
+|match_SPA_COR=[[Clássico Majestoso|1–0]]
+|match_SPA_CUI=2–2
+|match_SPA_FLA=0–4
+|match_SPA_FLU=0–0
+|match_SPA_FOR=0–1
+|match_SPA_GRE=2–1
+|match_SPA_INT=1–0
+|match_SPA_JUV=3–1
+|match_SPA_PAL=[[Choque-Rei|0–0]]
+|match_SPA_RBB=1–2
+|match_SPA_SAN=[[San-São|1–1]]
+|match_SPA_SPO=2–0
+
+|match_SPO_AMG=2–3
+|match_SPO_CAP=1–1
+|match_SPO_ACG=2–0
+|match_SPO_CAM=0–1
+|match_SPO_BAH=1–0
+|match_SPO_CEA=0–0
+|match_SPO_CHA=0–0
+|match_SPO_COR=1–0
+|match_SPO_CUI=0–0
+|match_SPO_FLA=1–1
+|match_SPO_FLU=1–2
+|match_SPO_FOR=0–1
+|match_SPO_GRE=1–0
+|match_SPO_INT=0–1
+|match_SPO_JUV=3–1
+|match_SPO_PAL=0–1
+|match_SPO_RBB=0–0
+|match_SPO_SAN=0–0
+|match_SPO_SPA=0–1
+}}
+
+==Season statistics==
+===Top scorers===
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Goals
+|-
+|1
+| align="left" |{{flagicon|BRA}} [[Hulk (footballer)|Hulk]]
+| align="left" |Atlético Mineiro
+|'''19'''
+|-
+|2
+| align="left" |{{flagicon|BRA}} [[Gilberto (footballer, born 1989)|Gilberto]]
+| align="left" |Bahia
+|'''15'''
+|-
+|3
+| align="left" |{{flagicon|BRA}} [[Michael (footballer, born March 1996)|Michael]]
+| align="left" |Flamengo
+|'''14'''
+|-
+|4
+| align="left" |{{flagicon|BRA}} [[Ademir (footballer, born 1995)|Ademir]]
+| align="left" |América Mineiro
+|'''13'''
+|-
+|rowspan="4"|5
+| align="left" |{{flagicon|BRA}} [[Artur (footballer, born 1998)|Artur]]
+| align="left" |Red Bull Bragantino
+|rowspan="4"|'''12'''
+|-
+| align="left" |{{flagicon|BRA}} [[Gabriel Barbosa]]
+| align="left" |Flamengo
+|-
+| align="left" |{{flagicon|BRA}} [[Ytalo]]
+| align="left" |Red Bull Bragantino
+|-
+| align="left" |{{flagicon|BRA}} [[Yuri Alberto]]
+| align="left" |Internacional
+|-
+|rowspan="2"|9
+| align="left" |{{flagicon|BRA}} [[Bruno Henrique Pinto|Bruno Henrique]]
+| align="left" |Flamengo
+|rowspan="2"|'''11'''
+|-
+| align="left" |{{flagicon|BRA}} [[Edenílson]]
+| align="left" |Internacional
+|}
+<small>Source: [https://www.soccerway.com/brazil/serie-a-2021/standings/ Soccerway]</small>
+
+===Hat-tricks===
+{|class="wikitable"
+|-
+! Player!! For !! Against !! Result !! Date !! Ref.
+|-
+| {{flagicon|BRA}} [[Ytalo]] || [[Red Bull Bragantino]] || [[Sociedade Esportiva Palmeiras|Palmeiras]] || align="center"|3–1 (H) || 23 June 2021 || align="center"|<ref>{{Cite web |url=https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/brasileirao-serie-a/jogo/23-06-2021/bragantino-palmeiras.ghtml |title=Com três de Ytalo, Bragantino vence Palmeiras e vira líder do Brasileirão  |website=globoesporte.com |language=pt |date=23 June 2021 |access-date=23 June 2021}}</ref>
+|-
+| {{flagicon|BRA}} [[Gabriel Barbosa]] || [[Clube de Regatas do Flamengo|Flamengo]] || [[Esporte Clube Bahia|Bahia]] || align="center"|5–0 (A) || 18 July 2021 || align="center"|<ref>{{Cite web |url=https://ge.globo.com/ba/futebol/brasileirao-serie-a/jogo/18-07-2021/bahia-flamengo.ghtml |title=Anotou a placa? Com hat-trick de Gabigol, Flamengo atropela o Bahia em Pituaçu  |website=globoesporte.com |language=pt |date=18 July 2021 |access-date=18 July 2021}}</ref>
+|-
+| {{flagicon|BRA}} [[Bruno Henrique Pinto|Bruno Henrique]] || Flamengo || [[São Paulo FC|São Paulo]] || align="center"|5–1 (H) || 25 July 2021 || align="center"|<ref>{{Cite web |url=https://ge.globo.com/rj/futebol/brasileirao-serie-a/jogo/25-07-2021/flamengo-sao-paulo.ghtml |title=Bruno Henrique brilha, Flamengo goleia São Paulo e encerra tabu de quatro anos |website=globoesporte.com |language=pt |date=25 July 2021 |access-date=25 July 2021}}</ref>
+|-
+| {{flagicon|BRA}} [[Yuri Alberto]] || [[Sport Club Internacional|Internacional]] || Flamengo || align="center"|4–0 (A) || 8 August 2021 || align="center"|<ref>{{Cite web |url=https://ge.globo.com/rj/futebol/brasileirao-serie-a/jogo/08-08-2021/flamengo-internacional.ghtml |title=Com direito a hat-trick de Yuri Alberto, Inter coloca o Flamengo na roda e goleia no Maracanã |website=globoesporte.com |language=pt |date=8 August 2021 |access-date=8 August 2021}}</ref>
+|-
+| {{flagicon|BRA}} Gabriel Barbosa || Flamengo || [[Santos FC|Santos]] || align="center"|4–0 (A) || 28 August 2021 || align="center"|<ref>{{Cite web |url=https://ge.globo.com/sp/santos-e-regiao/futebol/brasileirao-serie-a/jogo/28-08-2021/santos-flamengo.ghtml |title=Com três de Gabigol e um de Andreas, Flamengo goleia o Santos na Vila |website=globoesporte.com |language=pt |date=28 August 2021 |access-date=28 August 2021}}</ref>
+|-
+| {{flagicon|COL}} [[Hugo Rodallega]]<sup>4</sup> || Bahia || [[Fortaleza Esporte Clube|Fortaleza]] || align="center"|4–2 (H) || 4 September 2021 || align="center"|<ref>{{Cite web |url=https://ge.globo.com/ba/futebol/brasileirao-serie-a/jogo/04-09-2021/bahia-fortaleza.ghtml |title=Rodallega marca quatro gols, e Bahia vence Fortaleza em noite de protesto |website=globoesporte.com |language=pt |date=4 September 2021 |access-date=5 September 2021}}</ref>
+|-
+| {{flagicon|BRA}} Yuri Alberto || Internacional || [[Associação Chapecoense de Futebol|Chapecoense]] || align="center"|5–2 (H) || 10 October 2021 || align="center"|<ref>{{Cite web |url=https://ge.globo.com/rs/futebol/brasileirao-serie-a/jogo/10-10-2021/internacional-chapecoense.ghtml |title=Com três de Yuri Alberto, Inter goleia a Chapecoense no Beira-Rio |website=globoesporte.com |language=pt |date=10 August 2021 |access-date=10 August 2021}}</ref>
+|}
+;Notes
+<sup>4</sup> Player scored 4 goals<br>(H) – Home team<br>(A) – Away team
+
+===Assists===
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Assists
+|-
+|1
+| align="left" |{{flagicon|BRA}} [[Gustavo Scarpa]]
+| align="left" |Palmeiras
+|'''13'''
+|-
+|rowspan="2"|2
+| align="left" |{{flagicon|BRA}} [[Artur (footballer, born 1998)|Artur]]
+| align="left" |Red Bull Bragantino
+|rowspan="2"|'''8'''
+|-
+| align="left" |{{flagicon|BRA}} [[Vitinho (footballer, born October 1993)|Vitinho]]
+| align="left" |Flamengo
+|-
+|rowspan="5"|4
+| align="left" |{{flagicon|BRA}} [[Lucas Crispim]]
+| align="left" |Fortaleza
+|rowspan="5"|'''7'''
+|-
+| align="left" |{{flagicon|BRA}} [[Edenílson]]
+| align="left" |Internacional
+|-
+| align="left" |{{flagicon|BRA}} [[Hulk (footballer)|Hulk]]
+| align="left" |Atlético Mineiro
+|-
+| align="left" |{{flagicon|BRA}} [[Rafinha (footballer, born 1985)|Rafinha]]
+| align="left" |Grêmio
+|-
+| align="left" |{{flagicon|URU}} [[David Terans]]
+| align="left" |Athletico Paranaense
+|-
+|rowspan="2"|9
+| align="left" |{{flagicon|URU}} [[Giorgian De Arrascaeta]]
+| align="left" |Flamengo
+|rowspan="2"|'''6'''
+|-
+| align="left" |{{flagicon|BRA}} [[Ferreira (footballer, born 1997)|Ferreira]]
+| align="left" |Grêmio
+|}
+<small>Source: [https://www.soccerway.com/brazil/serie-a-2021/standings/ Soccerway]</small>
+
+===Clean sheets===
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Clean<br />sheets
+|-
+|rowspan="2"|1
+| align="left" |{{flagicon|BRA}} [[Everson (footballer, born 1990)|Everson]]
+| align="left" |Atlético Mineiro
+|rowspan="2"|'''16'''
+|-
+| align="left" |{{flagicon|BRA}} [[Fernando Miguel (footballer, born 1985)|Fernando Miguel]]
+| align="left" |Atlético Goianiense
+|-
+|3
+| align="left" |{{flagicon|BRA}} [[Walter (footballer, born 1987)|Walter]]
+| align="left" |Cuiabá
+|'''15'''
+|-
+|rowspan="3"|4
+| align="left" |{{flagicon|BRA}} [[João Paulo (footballer, born 1995)|João Paulo]]
+| align="left" |Santos
+|rowspan="3"|'''14'''
+|-
+| align="left" |{{flagicon|BRA}} [[Mailson Tenório dos Santos|Mailson]]
+| align="left" |Sport
+|-
+| align="left" |{{flagicon|BRA}} [[Tiago Volpi]]
+| align="left" |São Paulo
+|-
+|rowspan="3"|7
+| align="left" |{{flagicon|BRA}} [[Matheus Cavichioli]]
+| align="left" |América Mineiro
+|rowspan="3"|'''12'''
+|-
+| align="left" |{{flagicon|BRA}} [[Cleiton Schwengber|Cleiton]]
+| align="left" |Red Bull Bragantino
+|-
+| align="left" |{{flagicon|BRA}} [[Marcos Felipe]]
+| align="left" |Fluminense
+|-
+|10
+| align="left" |{{flagicon|BRA}} [[Cássio Ramos|Cássio]]
+| align="left" |Corinthians
+|'''11'''
+|}
+<small>Source: [https://fbref.com/en/comps/24/keepers/Serie-A-Stats#all_stats_keeper FBref.com]</small>
+
+==Awards==
+===Monthly awards===
+{| class="wikitable"
+|-
+!rowspan="2"|Month
+!colspan="2"|Player of the month
+!rowspan="2"|Ref.
+|-
+!Player
+!Club
+|-
+|June
+|{{flagicon|BRA}} [[Gustavo Scarpa]]
+|Palmeiras
+| align="center"|<ref>{{cite web |title=Gustavo Scarpa é o Jogador do Mês de Junho do Brasileirão Assaí 2021 |url=https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/gustavo-scarpa-e-o-jogador-do-mes-de-junho-do-brasileirao-assai-2021 |publisher=CBF |language=pt-BR |date=7 July 2021 |access-date=18 July 2021}}</ref>
+|-
+|July
+|{{flagicon|BRA}} [[Hulk (footballer)|Hulk]]
+|Atlético Mineiro
+| align="center"|<ref>{{cite web |title=Hulk, do Atlético-MG, é o Jogador do Mês de Julho do Brasileirão Assaí 2021 |url=https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/hulk-do-atletico-mg-e-o-jogador-do-mes-de-julho-do-brasileirao-assai |publisher=CBF |language=pt-BR |date=13 August 2021 |access-date=14 August 2021}}</ref>
+|-
+|August
+|{{flagicon|BRA}} [[Hulk (footballer)|Hulk]]
+|Atlético Mineiro
+| align="center"|<ref>{{cite web |title=#CraqueAssaí: Hulk é o Jogador do Mês de agosto do Brasileirão Assaí |url=https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/craqueassai-hulk-e-o-jogador-do-mes-de-agosto-do-brasileirao-assai |publisher=CBF |language=pt-BR |date=18 September 2021 |access-date=18 September 2021}}</ref>
+|-
+|September
+|{{flagicon|BRA}} [[Róger Guedes]]
+|Corinthians
+| align="center"|<ref>{{cite web |title=#CraqueAssaí Roger Guedes é o Jogador do Mês de setembro do Brasileirão Assaí |url=https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/craqueassai-roger-guedes-e-o-jogador-do-mes-de-setembro-do-brasileira |publisher=CBF |language=pt-BR |date=8 October 2021 |access-date=13 October 2021}}</ref>
+|-
+|October
+|{{flagicon|BRA}} [[Raphael Veiga]]
+|Palmeiras
+| align="center"|<ref>{{cite web |title=Craque Assaí: Raphael Veiga, do Palmeiras, é o Jogador do Mês de Outubro do Brasileirão Assaí |url=https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/raphael-veiga-do-palmeiras-e-o-jogador-do-mes-de-outubro |publisher=CBF |language=pt-BR |date=12 November 2021 |access-date=14 November 2021}}</ref>
+|-
+|November
+|{{flagicon|BRA}} [[Hulk (footballer)|Hulk]]
+|Atlético Mineiro
+| align="center"|<ref>{{cite web |title=Olha o esmaga aí mais uma vez! @Hulk foi eleito o #CraqueAssaí de novembro!|url=https://twitter.com/Brasileirao/status/1469370172930674699 |publisher=Twitter CBF |language=pt-BR |date=10 December 2021 |access-date=13 February 2022}}</ref>
+|-
+|December
+| align="center" colspan="2"|Not Awarded
+|
+|-
+|}
+
+===Annual awards===
+{| class="wikitable"
+|-
+! Award
+! Winner
+! Club
+|-
+| [[Prêmio Craque do Brasileirão]] Best Coach
+| {{flagicon|BRA}} [[Cuca (footballer, born 1963)|Cuca]]
+| Atlético Mineiro
+|-
+| [[Bola de Ouro|Bola de Prata]] Best Coach
+| {{flagicon|BRA}} [[Cuca (footballer, born 1963)|Cuca]]
+| Atlético Mineiro
+|-
+| [[Prêmio Craque do Brasileirão#Best Newcomer|Prêmio Craque do Brasileirão]] Best Newcomer
+| {{flagicon|BRA}} [[André (footballer, born 2001)|André]]
+| Fluminense
+|-
+| [[Bola de Ouro|Bola de Prata]] Best Newcomer
+| {{flagicon|ARG}} [[Matías Zaracho]]
+| Atlético Mineiro
+|-
+| [[Prêmio Craque do Brasileirão#Player of the Year ("Craque do Brasileirão")|Prêmio Craque do Brasileirão]] Best Player
+| {{flagicon|BRA}} [[Hulk (footballer)|Hulk]]
+| Atlético Mineiro
+|-
+| [[Bola de Ouro#2019|Bola de Ouro]] Best Player
+| {{flagicon|BRA}} [[Hulk (footballer)|Hulk]]
+| Atlético Mineiro
+|-
+| [[Prêmio Craque do Brasileirão#Most Beautiful Goal|Prêmio Craque do Brasileirão]] Goal of the Season
+| {{flagicon|BRA}} [[Michael (footballer, born March 1996)|Michael]]
+| Flamengo
+|}
+
+{| class="wikitable" style="text-align:center"
+|-
+! colspan="13" | [[Prêmio Craque do Brasileirão#Team of the Year|Série A Team of the Year]]<ref>{{cite web |url=https://www.cbf.com.br/futebol-brasileiro/noticias/index/premio-brasileirao-2021-confira-os-vencedores |title=Prêmio Brasileirão 2021: confira os vencedores |publisher=CBF |language=pt-BR |date=10 December 2021 |access-date=13 February 2022}}</ref>
+|-
+! Goalkeeper
+| colspan="12" | {{flagicon|BRA}} [[Weverton (footballer, born 1987)|Weverton]] (Palmeiras)
+|-
+! Defenders
+| colspan="3" | {{flagicon|BRA}} [[Yago Pikachu]] (Fortaleza)
+| colspan="3" | {{flagicon|PAR}} [[Gustavo Gómez]] (Palmeiras)
+| colspan="3" | {{flagicon|PAR}} [[Júnior Alonso]] (Atlético Mineiro)
+| colspan="3" | {{flagicon|BRA}} [[Guilherme Arana]] (Atlético Mineiro)
+|-
+! Midfielders
+| colspan="3" | {{flagicon|BRA}} [[Raphael Veiga]] (Palmeiras)
+| colspan="3" | {{flagicon|BRA}} [[Edenílson]] (Internacional)
+| colspan="3" | {{flagicon|BRA}} [[Jair (footballer, born 26 August 1994)|Jair]] (Atlético Mineiro)
+| colspan="3" | {{flagicon|ARG}} [[Ignacio Fernández (footballer)|Ignacio Fernández]] (Atlético Mineiro)
+|-
+! Forwards
+| colspan="6" | {{flagicon|BRA}} [[Michael (footballer, born March 1996)|Michael]] (Flamengo)
+| colspan="6" | {{flagicon|BRA}} [[Hulk (footballer)|Hulk]] (Atlético Mineiro)
+|}
+
+== References ==
+{{Reflist}}
+
+{{Campeonato Brasileiro Série A}}
+{{2021 in Brazilian football}}
+{{2021 in South American football (CONMEBOL)}}
+
+[[Category:2021 in Brazilian football]]
+[[Category:2021 in South American football leagues|Brazil]]
+[[Category:Campeonato Brasileiro Série A seasons]]

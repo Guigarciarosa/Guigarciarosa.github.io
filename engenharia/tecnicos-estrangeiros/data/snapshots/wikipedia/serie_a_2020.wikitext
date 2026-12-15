@@ -1,0 +1,1880 @@
+{{short description|Football league}}
+{{Infobox football league season
+| image = 2020 Campeonato Brasileiro Série A logo.png
+| competition = [[Campeonato Brasileiro Série A]]
+| season = [[2020 in Brazilian football|2020]]
+| dates = {{nowrap|8 August 2020 – 25 February 2021}}
+| num_teams = 20
+| winners = [[Clube de Regatas do Flamengo|Flamengo]] (7th title)
+| continentalcup1 = [[2021 Copa Libertadores|Copa Libertadores]]
+| continentalcup1 qualifiers = [[Sociedade Esportiva Palmeiras|Palmeiras]] (via [[2020 Copa Libertadores|Copa Libertadores]])<br/>[[Clube de Regatas do Flamengo|Flamengo]]<br/>[[Sport Club Internacional|Internacional]]<br/>[[Clube Atlético Mineiro|Atlético Mineiro]]<br/>[[São Paulo FC|São Paulo]]<br/>[[Fluminense FC|Fluminense]]<br/>[[Grêmio Foot-Ball Porto Alegrense|Grêmio]]<br/>[[Santos FC|Santos]]
+| continentalcup2 = [[2021 Copa Sudamericana|Copa Sudamericana]]
+| continentalcup2 qualifiers = [[Club Athletico Paranaense|Athletico Paranaense]]<br/>[[Red Bull Bragantino]]<br/>[[Ceará Sporting Club|Ceará]]<br/>[[Sport Club Corinthians Paulista|Corinthians]]<br/>[[Atlético Clube Goianiense|Atlético Goianiense]]<br/>[[Esporte Clube Bahia|Bahia]]
+| relegated = [[CR Vasco da Gama|Vasco da Gama]]<br/>[[Goiás Esporte Clube|Goiás]]<br/>[[Coritiba Foot Ball Club|Coritiba]]<br/>[[Botafogo de Futebol e Regatas|Botafogo]]
+| matches = 380
+| total goals = 944
+| league topscorer = [[Claudinho (footballer, born 1997)|Claudinho]]<br/>[[Luciano da Rocha Neves|Luciano]]<br/>(18 goals each)
+| biggest home win = [[Sport Club Corinthians Paulista|Corinthians]] 5–0 [[Fluminense FC|Fluminense]]<br/>(13 January 2021)
+| biggest away win = [[Sport Club Corinthians Paulista|Corinthians]] 1–5 [[Clube de Regatas do Flamengo|Flamengo]]<br/>(18 October 2020)<br/>[[São Paulo FC|São Paulo]] 1–5 [[Sport Club Internacional|Internacional]]<br/>(20 January 2021)<br/>[[Goiás Esporte Clube|Goiás]] 0–4 [[Ceará Sporting Club|Ceará]]<br/>(21 January 2021)<br/>[[Fortaleza Esporte Clube|Fortaleza]] 0–4 [[Esporte Clube Bahia|Bahia]]<br/>(20 February 2021)
+| highest scoring = [[Esporte Clube Bahia|Bahia]] 3–5 [[Clube de Regatas do Flamengo|Flamengo]]<br/>(2 September 2020)<br/>[[Sport Club do Recife|Sport]] 3–5 [[Sport Club Internacional|Internacional]]<br/>(14 October 2020)
+| longest wins = 9 games<br>[[Sport Club Internacional|Internacional]]
+| longest unbeaten = 17 games<br>[[São Paulo FC|São Paulo]]
+| longest winless = 11 games<br>[[Goiás Esporte Clube|Goiás]]
+| longest losses = 7 games<br>[[Esporte Clube Bahia|Bahia]]<br>[[Botafogo de Futebol e Regatas|Botafogo]]
+| highest attendance = 
+| lowest attendance = 
+| average attendance = 
+| prevseason = [[2019 Campeonato Brasileiro Série A|2019]]
+| nextseason = [[2021 Campeonato Brasileiro Série A|2021]]
+}}
+
+The '''2020 Campeonato Brasileiro Série A''' (officially the '''Brasileirão Assaí 2020''' for sponsorship reasons) was the 64th season of the {{Lang|pt|[[Campeonato Brasileiro Série A]]|italic=no}}, the top level of professional football in Brazil, and the 18th edition in a double round-robin since its establishment in 2003. The competition was originally scheduled to begin on 3 May and end on 6 December,<ref>{{cite web|url=https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/cbf-publica-calendario-de-2020-com-datas-fifas-livres-e-16-datas-para |title=CBF publica calendário de 2020 com Datas FIFA livres |date=3 October 2019 |publisher=CBF |language=pt}}</ref> however due to the [[COVID-19 pandemic in Brazil|COVID-19 pandemic]] the tournament was rescheduled, starting on 8 August 2020 and ending on 25 February 2021.<ref>{{cite web|url=https://www.cbf.com.br/futebol-brasileiro/noticias/index/cbf-publica-calendario-revisado-da-temporada-2020 |title=CBF publica calendário revisado da temporada 2020 |date=9 July 2020 |publisher=CBF |language=pt}}</ref>
+
+The top six teams as well as the [[2020 Copa do Brasil]] champions qualified for the [[2021 Copa Libertadores|Copa Libertadores]]. The next six best-placed teams not qualified for Copa Libertadores qualified for the [[2021 Copa Sudamericana|Copa Sudamericana]] and the last four were relegated to [[Campeonato Brasileiro Série B|Série B]] for 2021. The match ball for the 2020 season was the Nike Merlin CBF 2020, which was presented by the [[Brazilian Football Confederation]] on 31 January 2020. [[Clube de Regatas do Flamengo|Flamengo]] successfully defended the title, winning their seventh championship on the last day of the season despite losing 2–1 to [[São Paulo FC|São Paulo]], after [[Sport Club Internacional|Internacional]] drew with [[Sport Club Corinthians Paulista|Corinthians]] at home by a 0–0 score.<ref>{{cite web|url=https://globoesporte.globo.com/sp/futebol/brasileirao-serie-a/jogo/25-02-2021/sao-paulo-flamengo.ghtml |title=É campeão! Flamengo perde para o São Paulo, conta com tropeço do Internacional e celebra o título brasileiro |date=25 February 2021 |publisher=Globoesporte.com |language=pt}}</ref>
+[[File:2020 Nike Merlin CBF.jpg|thumb|2020 Nike Merlin CBF]]
+
+==Teams==
+{{Location map+ |Brazil |width=500|float=right |caption=Location of teams in '''2020 Série A''' |places=
+{{location map~ |Brazil |lat=-25.4482067 |long=-49.2791753 |label=<div style="font-size:80%;position:relative;left:1px;top:1px">'''{{nowrap|[[Club Athletico Paranaense|Athletico Paranaense]]}}'''</div> |position=left|mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-16.6707464 |long=-49.2646216 |label=<div style="font-size:80%;position:relative;left:0px;top:0px">{{nowrap|'''[[Atlético Clube Goianiense|Atlético Goianiense]]'''}}</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-19.9084792 |long=-43.9207976 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''{{nowrap|[[Clube Atlético Mineiro|Atlético Mineiro]]}}'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-12.9789022 |long=-38.5063587 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Esporte Clube Bahia|Bahia]]'''</div> |position=right|mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-22.9654139 |long=-46.5369361 |label=<div style="font-size:80%;position:relative;left:3px;top:-5px">'''{{nowrap|[[Red Bull Bragantino]]}}'''</div> |position=left |mark=Arrows 12x12 se.svg}}
+{{location map~ |Brazil |lat=-3.807278 |long=-38.5246218 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Ceará Sporting Club|Ceará]]<br>[[Fortaleza Esporte Clube|Fortaleza]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-25.4211191 |long=-49.2617217 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Coritiba Foot Ball Club|Coritiba]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-16.6990567 |long=-49.2363408 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Goiás Esporte Clube|Goiás]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-29.9739843 |long=-51.1970725 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Grêmio Foot-Ball Porto Alegrense|Grêmio]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-30.0654803 |long=-51.2380358 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Sport Club Internacional|Internacional]]'''</div> |position=left|mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-23.9510794 |long=-46.3388549 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Santos FC|Santos]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-8.0629115 |long=-34.9050981 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Sport Club do Recife|Sport]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-23.6815314 |long=-46.8755015 |label=<div style="font-size:80%;position:relative;left:1px;top:1px">'''São Paulo'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-22.9132525 |long=-43.7261847 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''{{nowrap|Rio de Janeiro}}'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+
+{{location map~ |Brazil |lat=4.0 |long=-74.25 |label={{nowrap|'''Rio de Janeiro teams:'''}}<br>[[Botafogo de Futebol e Regatas|Botafogo]]<br>[[Clube de Regatas do Flamengo|Flamengo]]<br>[[Fluminense FC|Fluminense]]<br>[[CR Vasco da Gama|Vasco da Gama]]<br>'''São Paulo teams:'''<br>[[Sport Club Corinthians Paulista|Corinthians]]<br>[[Sociedade Esportiva Palmeiras|Palmeiras]]<br>[[São Paulo FC|São Paulo]] |position=right |mark=TransparentPlaceholder.png |background = #F9F9F9 }}
+}}
+<!--
+{{Location map+ |Brazil Rio de Janeiro City |width=350|float=right |caption=Location of teams in '''2018 Série A''' within [[Rio de Janeiro]] |places=
+{{location map~ |Brazil Rio de Janeiro City |lat=-22.8932699 |long=-43.2945015 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Botafogo de Futebol e Regatas|Botafogo]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil Rio de Janeiro City |lat=-22.8017822 |long=-43.2108485 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Clube de Regatas do Flamengo|Flamengo]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil Rio de Janeiro City |lat=-22.9130062 |long=-43.2318957 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Fluminense FC|Fluminense]]'''</div> |position=left|mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil Rio de Janeiro City |lat=-22.8911598 |long=-43.2302314 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[CR Vasco da Gama|Vasco]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+}}
+
+{{Location map+ |São Paulo City |width=350|float=right |caption=Location of teams in '''2018 Série A''' within [[São Paulo]] |places=
+{{location map~ |São Paulo City |lat=-23.5453172 |long=-46.4764563 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Sport Club Corinthians Paulista|Corinthians]]'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |São Paulo City |lat=-22.8017822 |long=-43.2108485 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Clube de Regatas do Flamengo|Flamengo]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |São Paulo City |lat=-22.9130062 |long=-43.2318957 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Fluminense FC|Fluminense]]'''</div> |position=left|mark=Arrows 12x12 e.svg}}
+}}-->
+Twenty teams competed in the league – the top sixteen teams from the previous season, as well as four teams promoted from the [[2019 Campeonato Brasileiro Série B|Série B]].
+
+[[Red Bull Bragantino]] became the first club to be promoted, assured of a return to the top flight after 22 years of absence following a 3–1 win against Guarani on 5 November 2019.<ref>{{cite web|url=https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/em-noite-de-serie-b-bragantino-carimba-acesso-a-elite-do-brasileirao |title=Em noite de Série B, Bragantino carimba acesso à elite do Brasileirão |date=5 November 2019 |publisher=CBF |language=pt}}</ref> 
+
+[[Sport Club do Recife|Sport]] was promoted on 20 November,<ref>{{cite web|url=https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/sport-vence-a-ponte-preta-e-confirma-acesso-a-serie-a-do-brasileirao |title=Sport vence a Ponte Preta e confirma acesso à Série A do Brasileirão |date=20 November 2019 |publisher=CBF |language=pt}}</ref>  making an immediate return to the first division after a season away.
+
+The final two teams to be promoted were [[Coritiba Foot Ball Club|Coritiba]] and [[Atlético Clube Goianiense|Atlético Goianiense]], on 30 November, both returning after a two-year absence.<ref>{{cite web|url=https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/coritiba-e-atletico-go-garantem-ultimas-vagas-de-acesso-na-serie-b |title=Coritiba e Atlético-GO garantem últimas vagas de acesso na Série B |date=30 November 2019 |publisher=CBF |language=pt}}</ref>
+{{col-begin|width=auto}}
+{{col-break}}
+{| class="wikitable"
+|-
+! style="text-align:center;"|Pos.
+! width=300|Relegated from [[2019 Campeonato Brasileiro Série A|2019 Série A]]
+|- style="background: #FF8888;"
+|17
+|'''[[Cruzeiro Esporte Clube|Cruzeiro]]'''
+|- style="background: #FF8888;" 
+|18
+|'''[[Centro Sportivo Alagoano|CSA]]'''
+|- style="background: #FF8888;" 
+|19
+|'''[[Associação Chapecoense de Futebol|Chapecoense]]'''
+|- style="background: #FF8888;" 
+|20
+|'''[[Avaí FC|Avaí]]'''
+|}
+{{col-break}}
+{| class="wikitable"
+|-
+! style="text-align:center;"|Pos.
+! width=300|Promoted from [[2019 Campeonato Brasileiro Série B|2019 Série B]]
+|- style="background: #ACE1AF;" 
+|1
+|'''[[Red Bull Bragantino]]'''
+|- style="background: #ACE1AF;" 
+|2
+|'''[[Sport Club do Recife|Sport]]'''
+|- style="background: #ACE1AF;" 
+|3
+|'''[[Coritiba Foot Ball Club|Coritiba]]'''
+|- style="background: #ACE1AF;" 
+|4
+|'''[[Atlético Clube Goianiense|Atlético Goianiense]]'''
+|}
+{{col-end}}
+
+===Number of teams by state===
+{| class="wikitable" style="text-align:center"
+|-
+! Number of teams
+! [[States of Brazil|State]]
+! Team(s)
+|-
+|5
+|align=left|{{flag|São Paulo}} || [[Sport Club Corinthians Paulista|Corinthians]], [[Sociedade Esportiva Palmeiras|Palmeiras]], [[Red Bull Bragantino]], [[Santos FC|Santos]] and [[São Paulo FC|São Paulo]]
+|-
+|4
+|align=left|{{flag|Rio de Janeiro}} || [[Botafogo de Futebol e Regatas|Botafogo]], [[Clube de Regatas do Flamengo|Flamengo]], [[Fluminense FC|Fluminense]] and [[CR Vasco da Gama|Vasco da Gama]]
+|-
+|rowspan=4|2
+|align=left|{{flag|Ceará}} || [[Ceará Sporting Club|Ceará]] and [[Fortaleza Esporte Clube|Fortaleza]]
+|-
+|align=left|{{flag|Goiás}} || [[Atlético Clube Goianiense|Atlético Goianiense]] and [[Goiás Esporte Clube|Goiás]]
+|-
+|align=left|{{flag|Paraná}} || [[Club Athletico Paranaense|Athletico Paranaense]] and [[Coritiba Foot Ball Club|Coritiba]]
+|-
+|align=left|{{nowrap|{{flag|Rio Grande do Sul}}}} || [[Grêmio Foot-Ball Porto Alegrense|Grêmio]] and [[Sport Club Internacional|Internacional]]
+|-
+|rowspan=3|1
+|align=left|{{flag|Bahia}} || [[Esporte Clube Bahia|Bahia]]
+|-
+|align=left|{{flag|Minas Gerais}} || [[Clube Atlético Mineiro|Atlético Mineiro]]
+|-
+|align=left|{{flag|Pernambuco}} || [[Sport Club do Recife|Sport]]
+|}
+
+===Stadiums and locations===
+{| class="wikitable sortable" style="text-align: left;"
+|-
+! Team
+! Location
+! State
+! Stadium
+! Capacity
+|-
+|[[Club Athletico Paranaense|Athletico Paranaense]]
+|[[Curitiba]]
+|{{flag|Paraná}}
+|[[Arena da Baixada]]
+|align=center | 42,372
+|-
+|[[Atlético Clube Goianiense|Atlético Goianiense]]
+|[[Goiânia]]
+|{{flag|Goiás}}
+|[[Estádio Antônio Accioly|Antônio Accioly]]
+|align=center | 12,500
+|-
+|[[Clube Atlético Mineiro|Atlético Mineiro]]
+|[[Belo Horizonte]]
+|{{flag|Minas Gerais}}
+|[[Mineirão]]
+|align=center | 61,846
+|-
+|[[Esporte Clube Bahia|Bahia]]
+|[[Salvador, Bahia|Salvador]]
+|{{flag|Bahia}}
+|[[Estádio de Pituaçu|Pituaçu]]
+|align=center| 32,157
+|-
+|[[Botafogo de Futebol e Regatas|Botafogo]]
+|[[Rio de Janeiro]]
+|{{flag|Rio de Janeiro}}
+|[[Estádio Olímpico Nilton Santos|Olímpico Nilton Santos]]
+|align=center | 44,661
+|-
+|[[Ceará Sporting Club|Ceará]]
+|[[Fortaleza]]
+|{{flag|Ceará}}
+|[[Castelão (Ceará)|Castelão]] 
+|align=center | 63,903 
+|-
+|[[Sport Club Corinthians Paulista|Corinthians]]
+|[[São Paulo]]
+|{{flag|São Paulo}}
+|[[Arena Corinthians|Neo Química Arena]]
+|align=center | 47,605
+|-
+|[[Coritiba Foot Ball Club|Coritiba]]
+|[[Curitiba]]
+|{{flag|Paraná}}
+|[[Estádio Couto Pereira|Couto Pereira]]
+|align=center | 40,502
+|-
+|[[Clube de Regatas do Flamengo|Flamengo]]
+|[[Rio de Janeiro]]
+|{{flag|Rio de Janeiro}}
+|[[Maracanã Stadium|Maracanã]]
+|align=center | 78,838
+|-
+|[[Fluminense FC|Fluminense]]
+|[[Rio de Janeiro]]
+|{{flag|Rio de Janeiro}}
+|[[Maracanã Stadium|Maracanã]] 
+|align=center | 78,838
+|-
+|[[Fortaleza Esporte Clube|Fortaleza]]
+|[[Fortaleza]]
+|{{flag|Ceará}}
+|[[Castelão (Ceará)|Castelão]]
+|align=center | 63,903
+|-
+|[[Goiás Esporte Clube|Goiás]]
+|[[Goiânia]]
+|{{flag|Goiás}}
+|[[Estádio da Serrinha]]
+|align=center | 12,500
+|-
+|[[Grêmio Foot-Ball Porto Alegrense|Grêmio]]
+|[[Porto Alegre]]
+|{{flag|Rio Grande do Sul}}
+|[[Arena do Grêmio]]
+|align=center | 55,662
+|-
+|[[Sport Club Internacional|Internacional]]
+|[[Porto Alegre]]
+|{{flag|Rio Grande do Sul}}
+|[[Estádio Beira-Rio|Beira-Rio]]
+|align=center | 50,128
+|-
+|[[Sociedade Esportiva Palmeiras|Palmeiras]]
+|[[São Paulo]]
+|{{flag|São Paulo}}
+|[[Allianz Parque]] 
+|align=center | 43,713
+|-
+|[[Red Bull Bragantino]]
+|[[Bragança Paulista]]
+|{{flag|São Paulo}}
+|[[Estádio Nabi Abi Chedid|Nabi Abi Chedid]]
+|align=center | 17,128
+|-
+|[[Santos FC|Santos]]
+|[[Santos, São Paulo|Santos]]
+|{{flag|São Paulo}}
+|[[Estádio Urbano Caldeira|Vila Belmiro]] 
+|align=center | 16,068 
+|-
+|[[São Paulo FC|São Paulo]]
+|[[São Paulo]]
+|{{flag|São Paulo}}
+|[[Estádio do Morumbi|Morumbi]]
+|align=center | 72,039
+|-
+|[[Sport Club do Recife|Sport]] 
+|[[Recife]]
+|{{flag|Pernambuco}}
+|[[Estádio Ilha do Retiro|Ilha do Retiro]]
+|style="text-align:center"|32,983
+|-
+|[[CR Vasco da Gama|Vasco da Gama]]
+|[[Rio de Janeiro]]
+|{{flag|Rio de Janeiro}}
+|[[Estádio São Januário|São Januário]] 
+|align=center | 24,584 
+|}
+{{clear}}
+
+==Personnel and kits== 
+{{commons|2020 Campeonato Brasileiro Série A kits}}
+{| class="wikitable sortable"
+|-
+!Team
+!Manager
+!Captain
+!Kit manufacturer
+!Shirt main sponsor
+|-
+| Athletico Paranaense
+| {{flagicon|BRA}} [[Paulo Autuori]] 
+| {{flagicon|BRA}} [[Thiago Heleno]]
+| [[Umbro]]<ref>{{cite web | url= https://mantosdofutebol.com.br/2019/10/athletico-pr-anunciar-renovacao-umbro/ | title= Athletico-PR deve anunciar renovação com a Umbro | date= 17 October 2019 | access-date= 27 February 2020 | publisher= mantosdofutebol.com.br}}</ref>
+| VisitaARevolucao.com.br
+|-
+| Atlético Goianiense
+| {{flagicon|BRA}} [[Marcelo Cabo]] 
+| {{flagicon|BRA}} [[Gilvan (footballer)|Gilvan]]
+| Dragão Premium <small>(club manufactured kit)</small><ref>{{cite web | url= https://www.showdecamisas.com.br/2019/02/dragao-premium-e-nova-marca-esportiva.html | title= Dragão Premium é a nova marca esportiva do Atlético Goianiense | access-date= 28 October 2020 | publisher= showdecamisas.com.br}}</ref>
+| ''None''
+|-
+| Atlético Mineiro
+| {{flagicon|ARG}} [[Jorge Sampaoli]]
+| {{flagicon|BRA}} [[Réver]]
+| [[Le Coq Sportif]]<ref>{{cite web | url= https://www.otempo.com.br/superfc/atletico/dirigente-revela-detalhes-do-contrato-entre-galo-e-lecoq-sportif-1.2181994 | title= Dirigente revela detalhes do contrato entre Galo e LeCoq Sportif | date= 15 May 2019 | access-date= 27 February 2020 | publisher= otempo.com.br}}</ref>
+| [[Banco BMG|Galo BMG]]
+|-
+| Bahia
+| {{flagicon|BRA}} [[Dado Cavalcanti]]
+| {{flagicon|BRA}} [[Gregore de Magalhães da Silva|Gregore]]
+| Esquadrão <small>(club manufactured kit)</small><ref>{{cite web | url= https://mantosdofutebol.com.br/2018/09/esquadrao-ec-bahia-oficializa-marca-propria/ | title= Esquadrão: EC Bahia oficializa sua marca própria | date= 18 September 2018 | access-date= 28 October 2020 | publisher= mantosdofutebol.com.br}}</ref>
+| Casa de Apostas
+|-
+| Botafogo
+| {{flagicon|BRA}} [[Lúcio Flávio dos Santos|Lúcio Flávio]] <small>(caretaker)</small>
+| {{flagicon|PAR}} [[Gatito Fernández]]
+| [[Kappa (brand)|Kappa]]<ref>{{cite web | url= https://maquinadoesporte.uol.com.br/artigo/botafogo-oficializa-kappa-no-lugar-da-topper-e-lanca-camisas_38525.html | title= Botafogo oficializa Kappa no lugar da Topper e lança camisas | date= 21 October 2019 | access-date= 27 February 2020 | publisher= Máquina do Esporte | archive-date= 21 October 2019 | archive-url= https://web.archive.org/web/20191021134658/https://maquinadoesporte.uol.com.br/artigo/botafogo-oficializa-kappa-no-lugar-da-topper-e-lanca-camisas_38525.html | url-status= dead }}</ref>
+| Gold Meat
+|-
+| Ceará
+| {{flagicon|BRA}} [[Guto Ferreira]]
+| {{flagicon|BRA}} [[Luiz Otávio (footballer, born 1988)|Luiz Otávio]]
+| Vozão <small>(club manufactured kit)</small><ref>{{cite web | url= https://globoesporte.globo.com/ce/futebol/times/ceara/noticia/ceara-mostra-detalhe-do-primeiro-uniforme-da-marca-propria-veja.ghtml | title= Ceará mostra detalhe do primeiro uniforme da marca própria; veja | date= 16 December 2019 | access-date= 17 December 2019 | publisher= Globoesporte.com}}</ref>
+| estadium.bet
+|-
+| Corinthians
+| {{flagicon|BRA}} [[Vágner Mancini]]
+| {{flagicon|BRA}} [[Cássio Ramos|Cássio]]
+| [[Nike, Inc.|Nike]]<ref>{{cite web | url= http://www.espn.com.br/blogs/varalespn/750060_corinthians-renova-com-a-nike-ate-2029-e-fatura-bolada-em-luvas | title= Corinthians renova com a Nike até 2029 e fatura 'bolada' em luvas | date= 13 December 2017 | access-date= 27 February 2020 | publisher= ESPN Brasil}}</ref>
+| [[Banco BMG|Corinthians BMG]]
+|-
+| Coritiba
+| {{flagicon|PAR}} [[Gustavo Morínigo]]
+| {{flagicon|BRA}} [[Rafinha (footballer, born 1983)|Rafinha]]
+| 1909 <small>(club manufactured kit)</small><ref>{{cite web | url= https://mantosdofutebol.com.br/2018/08/camisas-coritiba-fc-2018-2019-1909/ | title= Camisas do Coritiba FC 2018-2019 1909 | date= 3 August 2018 | access-date= 28 October 2020 | publisher= mantosdofutebol.com.br}}</ref> 
+| Paraná Banco
+|-
+| Flamengo
+| {{flagicon|BRA}} [[Rogério Ceni]]
+| {{flagicon|BRA}} [[Éverton Ribeiro]]
+| [[Adidas]]<ref>{{cite web | url= http://www.sambafoot.com/en/news/40523_flamengo_approve____150_million_adidas_kit_deal.html | title= Flamengo approve €150 million Adidas kit deal | date= 20 December 2012 | access-date= 27 February 2020 | publisher= sambafoot.com}}</ref>
+| [[Banco de Brasília|Banco BRB]]<ref>{{cite web | url= https://globoesporte.globo.com/futebol/times/flamengo/noticia/flamengo-apresenta-o-banco-brb-como-novo-patrocinador-master.ghtml | title= Flamengo diz que não será S/A e estima receita em R$ 50 milhões por ano com BRB | date= 1 July 2020 | access-date= 16 July 2020 | publisher= Globoesporte.com}}</ref>
+|-
+| Fluminense
+| {{flagicon|BRA}} [[Marcão (footballer, born 1972)|Marcão]]
+| {{flagicon|BRA}} [[Fred (footballer, born 1983)|Fred]]
+| [[Umbro]]<ref>{{cite web | url= https://globoesporte.globo.com/futebol/times/fluminense/noticia/fluminense-anuncia-assinatura-de-contrato-com-a-umbro.ghtml | title= Fluminense anuncia assinatura de contrato com a Umbro por três anos | date= 12 December 2019 | access-date= 12 December 2019 | publisher= Globoesporte.com}}</ref>
+| ''None''
+|-
+| Fortaleza
+| {{flagicon|BRA}} [[Enderson Moreira]]
+| {{flagicon|BRA}} [[Paulão (footballer, born 1986)|Paulão]]
+| Leão1918 <small>(club manufactured kit)</small><ref>{{cite web | url= https://mantosdofutebol.com.br/2018/04/camisas-fortaleza-ec-2018-2019-leao1918/ | title= Camisas do Fortaleza EC 2018-2019 Leão1918 | date= 20 April 2018 | access-date= 28 October 2020 | publisher= mantosdofutebol.com.br}}</ref> 
+| EsporteNet
+|-
+| Goiás
+| {{flagicon|BRA}} [[Augusto César (footballer, born 1968)|Augusto César]]
+| {{flagicon|BRA}} [[Rafael Moura]]
+| Gr33n <small>(club manufactured kit)</small><ref>{{cite web | url= https://mantosdofutebol.com.br/2020/07/camisas-goias-ec-2020-2021-green/ | title= Camisas do Goiás EC 2020-2021 GREEN | date= 19 July 2020 | access-date= 28 October 2020 | publisher= mantosdofutebol.com.br}}</ref> 
+| Marjo Sports
+|-
+| Grêmio
+| {{flagicon|BRA}} [[Renato Portaluppi]]
+| {{flagicon|BRA}} [[Pedro Geromel]]
+| [[Umbro]]<ref>{{cite web | url= https://www.mantosdofutebol.com.br/2020/03/camisas-gremio-2020-2021-umbro/ | title= Camisas do Grêmio 2020-2021 Umbro | date= 30 March 2020 | access-date= 16 July 2020 | publisher= mantos dofutebol.com.br}}</ref>
+| [[Banrisul]]
+|-
+| Internacional
+| {{flagicon|BRA}} [[Abel Braga]]
+| {{flagicon|BRA}} [[Edenílson]]
+| [[Adidas]]<ref>{{cite web | url= https://globoesporte.globo.com/rs/futebol/times/internacional/noticia/na-virada-do-ano-inter-apresenta-uniforme-para-a-temporada-2020-com-novo-fornecedor.ghtml | title= Na virada do ano, Inter apresenta uniforme para a temporada 2020 com novo fornecedor | date= 1 January 2020 | access-date= 1 January 2020 | publisher= Globoesporte.com}}</ref>
+| [[Banrisul]]
+|-
+| Palmeiras
+| {{flagicon|POR}} [[Abel Ferreira]]
+| {{flagicon|BRA}} [[Felipe Melo]]
+| [[Puma SE|Puma]]<ref>{{cite web | url= https://www.sportspro.com/news/palmeiras-puma-kit-deal/ | title= Palmeiras ink kit supply deal with Puma | date= 23 March 2018 | access-date= 27 February 2020 | publisher= SportsPro}}</ref>
+| Crefisa
+|-
+| Red Bull Bragantino
+| {{flagicon|BRA}} [[Maurício Barbieri]]
+| {{flagicon|BRA}} [[Léo Ortiz]]
+| [[Nike, Inc.|Nike]]<ref>{{cite web | url= https://www.nike.com.br/Produto/Camisa-Nike-Red-Bull-Bragantino-III-202021-Torcedor-Masculina/153-189-195-144909 | title= Camisa Nike Red Bull Bragantino III 2020/21 | access-date= 28 October 2020 | publisher= Nike.com.br}}</ref>
+| [[Red Bull]]
+|-
+| Santos
+| {{flagicon|BRA}} [[Marcelo Fernandes]] <small>(caretaker)</small>
+| {{flagicon|URU}} [[Carlos Sánchez (Uruguayan footballer)|Carlos Sánchez]]
+| [[Umbro]]<ref>{{cite web | url= https://www.santosfc.com.br/santos-fc-e-umbro-brasil-lancam-novas-camisas-com-tema-o-maior-brasileiro-do-mundo/ | title= Santos FC e Umbro Brasil lançam novas camisas com tema "O Maior Brasileiro do Mundo" |date= 17 May 2020 | access-date= 28 October 2020 | publisher= Santosfc.com.br}}</ref>
+| ''None''
+|-
+| São Paulo
+| {{flagicon|BRA}} [[Marcos Vizolli]] <small>(caretaker)</small>
+| {{flagicon|BRA}} [[Dani Alves]]
+| [[Adidas]]<ref>{{cite web | url= https://www.espn.com.br/futebol/artigo/_/id/4052216/prazo-valores-condicoes-veja-detalhes-do-contrato-entre-sao-paulo-e-adidas | title= Prazo, valores, condições: veja detalhes do contrato entre São Paulo e Adidas |date= 6 March 2018 | access-date= 28 October 2020 | publisher= espn.com.br}}</ref>
+| Banco Inter
+|-
+| Sport
+| {{flagicon|BRA}} [[Jair Ventura]]
+| {{flagicon|BRA}} [[Patric Cabral Lalau|Patric]]
+| [[Umbro]]<ref>{{cite web | url= https://globoesporte.globo.com/pe/futebol/times/sport/noticia/sport-oficializa-acerto-com-a-umbro-nova-fornecedora-de-material.ghtml | title= Sport oficializa acerto com a Umbro, nova fornecedora de material |date= 15 June 2019 | access-date= 28 October 2020 | publisher= Globoesporte.com}}</ref>
+| Galera.bet
+|-
+| Vasco da Gama
+| {{flagicon|BRA}} [[Vanderlei Luxemburgo]]
+| {{flagicon|BRA}} [[Leandro Castán]]
+| [[Kappa (brand)|Kappa]]<ref>{{cite web | url= https://globoesporte.globo.com/futebol/times/vasco/noticia/vasco-anuncia-acordo-com-nova-fornecedora-de-material-esportivo.ghtml | title= Vasco anuncia acordo com nova fornecedora de material esportivo | date= 20 February 2020 | access-date= 26 February 2020 | publisher= Globoesporte.com}}</ref>
+| [[Banco BMG|Vasco BMG]]
+|}
+
+===Foreign players===
+The clubs can have a maximum of five foreign players in their Campeonato Brasileiro squads per match, but there is no limit of foreigners in the clubs' squads.
+
+{| class="wikitable sortable"
+|-
+! style="width:190px;"| Club
+! style="width:220px;"| Player 1
+! style="width:220px;"| Player 2
+! style="width:220px;"| Player 3
+! style="width:220px;"| Player 4
+! style="width:220px;"| Player 5
+! style="width:220px;"| Player 6
+|-
+| Athletico Paranaense
+| {{flagicon|ARG}} [[Lucho González]]
+| {{flagicon|COL}} [[Felipe Aguilar (footballer)|Felipe Aguilar]]  
+| {{flagicon|COL}} [[Jaime Alvarado]]
+|
+|
+|
+|-
+| Atlético Goianiense 
+| {{flagicon|KOR}} [[Francisco Hyun-sol Kim|Chico]]<sup>dn</sup>
+|
+|
+|
+|
+|
+|-
+| Atlético Mineiro
+| {{flagicon|COL}} [[Dylan Borrero]]
+| {{flagicon|VEN}} [[Jefferson Savarino]]
+| {{flagicon|PAR}} [[Júnior Alonso]]
+| {{flagicon|ECU}} [[Alan Franco (footballer, born 1998)|Alan Franco]]
+| {{flagicon|ARG}} [[Matías Zaracho]]
+| {{flagicon|CHI}} [[Eduardo Vargas]]
+|-
+| Bahia
+| {{flagicon|COL}} [[Juan Pablo Ramírez|Juan Ramírez]]
+| 
+| 
+|
+| 
+|
+|-
+| Botafogo
+| {{flagicon|PAR}} [[Gatito Fernández]]
+| {{flagicon|URU}} [[Federico Barrandeguy]]
+| {{flagicon|PER}} [[Alexander Lecaros]]
+| {{flagicon|JPN}} [[Keisuke Honda]]
+| {{flagicon|CIV}} [[Salomon Kalou]]
+| {{flagicon|COL}} [[Iván Angulo]]
+| 
+|-
+| Ceará
+| 
+| 
+|
+|
+|
+|
+|-
+| Corinthians
+| {{flagicon|URU}} [[Bruno Méndez (footballer)|Bruno Méndez]]
+| {{flagicon|CHI}} [[Ángelo Araos]]
+| {{flagicon|COL}} [[Víctor Cantillo]]
+| {{flagicon|VEN}} [[Rómulo Otero]]
+| {{flagicon|ECU}} [[Juan Cazares]]
+|
+|-
+| Coritiba 
+| {{flagicon|ARG}} [[Martín Sarrafiore]]
+| {{flagicon|ARG}} [[Ezequiel Cerutti]]
+| {{flagicon|COL}} [[Brayan Damián Lucumí Lucumí|Brayan Lucumí]]
+|
+|
+|
+|-
+| Flamengo
+| {{flagicon|URU}} [[Giorgian De Arrascaeta]]
+| {{flagicon|CHI}} [[Mauricio Isla]]
+| {{flagicon|COL}} [[Richard Ríos]]
+|
+|
+|
+|-
+| Fluminense
+| {{flagicon|POR}} [[Marcos Paulo (footballer)|Marcos Paulo]]<sup>dn</sup>
+| {{flagicon|URU}} [[Michel Araújo]]
+| {{flagicon|PER}} [[Fernando Pacheco Rivas|Fernando Pacheco]]
+|
+|
+|
+|-
+| Fortaleza
+| {{flagicon|COL}} [[Juan Sebastián Quintero|Juan Quintero]]
+| {{flagicon|ARG}} [[Mariano Vázquez (footballer)|Mariano Vázquez]]
+| 
+|
+|
+|
+|-
+| Goiás
+| {{flagicon|ARG}} [[Ariel Cabral]]
+|
+|
+|
+|
+|
+|-
+| Grêmio
+| {{flagicon|ARG}} [[Walter Kannemann]]
+| {{flagicon|ARG}} [[Diego Churín]]
+| {{flagicon|CHI}} [[César Pinares]]
+|
+|
+|
+|-
+| Internacional
+| {{flagicon|ARG}} [[Víctor Cuesta]]
+| {{flagicon|PER}} [[Paolo Guerrero]]
+| {{flagicon|USA}} [[Johnny Cardoso]]<sup>dn</sup>
+| {{flagicon|ARG}} [[Renzo Saravia]]
+| {{flagicon|URU}} [[Abel Hernández]]
+| {{flagicon|ARG}} [[Leandro Fernández (footballer, born 1991)|Leandro Fernández]]
+|-
+| Palmeiras
+| {{flagicon|PAR}} [[Gustavo Gómez]]
+| {{flagicon|URU}} [[Matías Viña]]
+| {{flagicon|CHI}} [[Benjamín Kuscevic]]
+|
+|
+|
+|-
+| Red Bull Bragantino 
+| {{flagicon|ECU}} [[Leonardo Realpe]]
+| {{flagicon|VEN}} [[Jan Carlos Hurtado|Jan Hurtado]]  
+| {{flagicon|COL}} [[César Haydar]]
+| {{flagicon|ARG}} [[Tomás Cuello]]
+|
+|
+|-
+| Santos
+| {{flagicon|URU}} [[Carlos Andrés Sánchez|Carlos Sánchez]]
+| {{flagicon|VEN}} [[Yeferson Soteldo]]
+|
+|
+|
+|
+|-
+| São Paulo
+| {{flagicon|ECU}} [[Robert Arboleda]]
+| {{flagicon|ECU}} [[Joao Rojas (footballer, born 1989)|Joao Rojas]]
+| {{flagicon|URU}} [[Gonzalo Carneiro]]
+| {{flagicon|COL}} [[Santiago Tréllez]]
+| {{flagicon|SPA}} [[Juanfran (footballer, born 1985)|Juanfran]]
+| {{flagicon|PAR}} [[Antonio Galeano]]
+|-
+| Sport
+| {{flagicon|URU}} [[Leandro Barcia]]
+|
+|
+|
+|
+|
+|-
+| Vasco da Gama
+| {{flagicon|ARG}} [[Germán Cano]]
+| {{flagicon|ARG}} [[Martín Benítez]]
+| {{flagicon|ARG}} [[Leonardo Gil]]
+| {{flagicon|COL}} [[Gustavo Torres]]
+|
+|
+|}
+<small>(dn) = Player holding Brazilian dual nationality.</small>
+
+===Managerial changes===
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing manager
+!Manner of departure
+!Date of vacancy
+!Position in table
+!Incoming manager
+!Date of appointment
+!Ref
+|-
+|Atlético Goianiense
+|{{flagicon|BRA}} [[Eduardo Barroca]]
+|Resigned
+|30 November 2019
+|rowspan=20|''Pre-season''
+|{{flagicon|BRA}} [[Cristóvão Borges]]
+|19 January 2020
+|<ref>{{cite web | url= https://www.foxsports.com.br/news/435554-atletico-go-confirma-saida-de-barroca-mesmo-apos-acesso-e-segue-em-busca-de-novo-tecnico | title= Atlético-GO confirma saída de Barroca mesmo após acesso e segue em busca de novo técnico | date= 30 November 2019 | access-date= 11 December 2019 | publisher= [[Fox Sports (Brazil)]] | archive-date= 11 December 2019 | archive-url= https://web.archive.org/web/20191211234323/https://www.foxsports.com.br/news/435554-atletico-go-confirma-saida-de-barroca-mesmo-apos-acesso-e-segue-em-busca-de-novo-tecnico | url-status= dead }}</ref><ref>{{cite web | url= https://globoesporte.globo.com/go/futebol/times/atletico-go/noticia/cristovao-borges-e-o-novo-tecnico-do-atletico-go.ghtml | title= Cristóvão Borges é o novo técnico do Atlético-GO | date= 19 January 2019 | access-date= 17 February 2020 | publisher= Globoesporte.com}}</ref>
+|-
+|Internacional
+|{{flagicon|BRA}} [[Zé Ricardo]]
+|rowspan=2|End of contract
+|rowspan=4|8 December 2019
+|{{flagicon|ARG}} [[Eduardo Coudet]]
+|16 December 2019
+|<ref>{{cite web | url= https://www.terra.com.br/esportes/lance/internacional-confirma-a-saida-de-ze-ricardo,bc8a1c1d6e608f999a5b1f1059b8ce79hp3wny0d.html | title= Internacional confirma a saída de Zé Ricardo | date= 8 December 2019 | access-date= 11 December 2019 | publisher= Terra}}</ref><ref>{{cite web | url= https://globoesporte.globo.com/rs/futebol/times/internacional/noticia/inter-oficializa-a-contratacao-do-tecnico-argentino-eduardo-coudet.ghtml | title= Inter oficializa a contratação do técnico argentino Eduardo Coudet até o fim de 2021 | date= 16 December 2019 | access-date= 16 December 2019 | publisher= Globoesporte.com}}</ref>
+|-
+|Atlético Mineiro
+|{{flagicon|BRA}} [[Vágner Mancini]]
+|{{flagicon|VEN|football}} [[Rafael Dudamel]]
+|2 January 2020
+|<ref>{{cite web | url= https://globoesporte.globo.com/futebol/times/atletico-mg/noticia/rafael-dudamel-acerta-com-o-atletico-mg-e-assina-contrato-por-duas-temporadas.ghtml | title= Rafael Dudamel acerta com o Atlético-MG e assina contrato por duas temporadas | date= 2 January 2020 | access-date= 2 January 2020 | publisher= Globoesporte.com}}</ref>
+|-
+|Corinthians
+|{{flagicon|BRA}} [[Dyego Coelho]]
+|rowspan=3|End of caretaker tenure
+|{{flagicon|BRA}} [[Tiago Nunes]]
+|5 November 2019
+|<ref>{{cite web | url= https://www.lance.com.br/corinthians/contrato-fechado-tiago-nunes-novo-tecnico.html | title= Contrato fechado! Tiago Nunes é o novo técnico do Corinthians | date= 7 November 2019 | access-date= 11 December 2019 | publisher= Lance!}}</ref>
+|-
+|Athletico Paranaense
+|{{flagicon|BRA}} [[Eduardo Maciel de Barros|Eduardo Barros]]
+|{{flagicon|BRA}} [[Dorival Júnior]]
+|27 December 2019
+|<ref>{{cite web | url= https://globoesporte.globo.com/pr/futebol/times/athletico-pr/noticia/athletico-confirma-a-contratacao-do-tecnico-dorival-junior.ghtml | title= Athletico confirma a contratação do técnico Dorival Junior | date= 27 December 2019 | access-date= 1 January 2020 | publisher= Globoesporte.com}}</ref>
+|-
+|Palmeiras
+|{{flagicon|BRA}} [[Andrey Lopes]]
+|9 December 2019
+|{{flagicon|BRA}} [[Vanderlei Luxemburgo]]
+|15 December 2019
+|<ref>{{cite web | url= https://globoesporte.globo.com/futebol/times/palmeiras/noticia/vanderlei-luxemburgo-e-o-novo-tecnico-do-palmeiras.ghtml | title= Vanderlei Luxemburgo é o novo técnico do Palmeiras | date= 15 December 2019 | access-date= 16 December 2019 | publisher= Globoesporte.com}}</ref>
+|-
+|Santos
+|{{flagicon|ARG}} [[Jorge Sampaoli]]
+|Resigned
+|10 December 2019
+|{{flagicon|POR}} [[Jesualdo Ferreira]]
+|23 December 2019
+|<ref>{{cite web | url= https://globoesporte.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/sampaoli-pede-retirada-de-multa-para-saida-de-auxiliares-do-santos-peres-recusa-acordo.ghtml | title= Sampaoli pede retirada de multa para saída de auxiliares do Santos; Peres recusa acordo | date= 10 December 2019 | access-date= 17 December 2019 | publisher= Globoesporte.com}}</ref>
+|-
+|Fluminense
+|{{flagicon|BRA}} [[Marcão (footballer, born 1972)|Marcão]]
+|Demoted to assistant coach
+|11 December 2019
+|{{flagicon|BRA}} [[Odair Hellmann]]
+|11 December 2019
+|<ref>{{cite web | url= https://globoesporte.globo.com/futebol/times/fluminense/noticia/odair-hellmann-e-o-novo-tecnico-do-fluminense.ghtml | title= Odair Hellmann é o novo técnico do Fluminense | date= 11 December 2019 | access-date= 11 December 2019 | publisher= Globoesporte.com}}</ref>
+|-
+|Coritiba
+|{{flagicon|BRA}} [[Jorginho (footballer, born 1964)|Jorginho]]
+|rowspan=2|End of contract
+|rowspan=2|12 December 2019
+|{{flagicon|BRA}} [[Eduardo Barroca]]
+|20 December 2019
+|<ref>{{cite web | url= https://globoesporte.globo.com/pr/futebol/times/coritiba/noticia/jorginho-lamenta-falta-de-acordo-com-o-coritiba-mas-agradece-clube-e-torcida-missao-cumprida.ghtml | title= Jorginho lamenta falta de acordo com o Coritiba, mas agradece clube e torcida: "Missão cumprida" | date= 12 December 2019 | access-date= 12 December 2019 | publisher= Globoesporte.com}}</ref><ref>{{cite web | url= https://globoesporte.globo.com/pr/blogs/blog-da-nadja/post/2019/12/20/eduardo-barroca-e-o-novo-tecnico-do-coritiba.ghtml | title= Eduardo Barroca é o novo técnico do Coritiba | date= 20 December 2019 | access-date= 20 December 2019 | publisher= Globoesporte.com}}</ref>
+|-
+|Vasco da Gama
+|{{flagicon|BRA}} [[Vanderlei Luxemburgo]]
+|{{flagicon|BRA}} [[Abel Braga]]
+|16 December 2019
+|<ref>{{cite web | url= https://globoesporte.globo.com/futebol/times/vasco/noticia/vanderlei-luxemburgo-nao-sera-treinador-do-vasco-em-2020.ghtml | title= Vanderlei Luxemburgo não será treinador do Vasco em 2020 | date= 12 December 2019 | access-date= 12 December 2019 | publisher= Globoesporte.com}}</ref><ref>{{cite web | url= https://globoesporte.globo.com/futebol/times/vasco/noticia/abel-braga-e-o-novo-tecnico-do-vasco.ghtml | title= Abel Braga é o novo técnico do Vasco | date= 16 December 2019 | access-date= 16 December 2019 | publisher= Globoesporte.com}}</ref>
+|-
+|Red Bull Bragantino
+|{{flagicon|BRA}} [[Antônio Carlos Zago]]
+|Signed by [[Kashima Antlers]]
+|24 December 2019
+|{{flagicon|BRA}} [[Felipe Conceição]]
+|26 January 2020
+|<ref>{{cite web | url= https://www.esporteinterativo.com.br/futebolbrasileiro/Zago-troca-Red-Bull-Bragantino-por-time-do-Japo-20191224-0009.html | title= Zago troca Red Bull Bragantino por time do Japão | date= 24 December 2019 | access-date= 24 December 2019 | publisher= Esporte Interativo}}</ref><ref>{{cite web | url=https://globoesporte.globo.com/mg/futebol/noticia/america-mg-oficializa-saida-de-felipe-conceicao-que-assume-o-comando-tecnico-do-bragantino.ghtml | title= América-MG oficializa saída de Felipe Conceição, que assume o comando técnico do Bragantino | date= 25 January 2020 | publisher= Globoesporte.com}}</ref>
+|-
+|Botafogo
+|{{flagicon|BRA}} [[Alberto Valentim]]
+|rowspan=7|Sacked
+|rowspan=2|9 February 2020
+|{{flagicon|BRA}} [[Paulo Autuori]]
+|13 February 2020
+|<ref>{{cite web | url= https://www.uol.com.br/esporte/futebol/ultimas-noticias/2020/02/09/alberto-valentim-e-demitido-do-botafogo-apos-derrota-em-classico-para-o-flu.htm | title= Alberto Valentim é demitido do Botafogo após derrota em clássico para o Flu | date= 9 February 2020 | access-date= 17 February 2020 | publisher= UOL}}</ref><ref>{{cite web | url = https://globoesporte.globo.com/futebol/times/botafogo/noticia/paulo-autuori-e-apresentado-oficialmente-no-botafogo.ghtml | title= Na volta ao Botafogo, Paulo Autuori se declara: "Tudo o que eu sou no Brasil devo à instituição" | date= 13 February 2020 | access-date= 17 February 2020 | publisher= Globoesporte.com}}</ref>
+|-
+|Ceará
+|{{flagicon|BRA}} [[Argel Fucks]]
+|{{flagicon|BRA}} [[Enderson Moreira]]
+|9 February 2020
+|<ref>{{cite web | url= https://globoesporte.globo.com/ce/futebol/times/ceara/noticia/apos-novo-empate-argel-fucks-deixa-o-ceara.ghtml | title= Após novo empate, Argel Fucks deixa o Ceará | date= 9 February 2020 | access-date= 17 February 2020 | publisher= Globoesporte.com}}</ref><ref>{{cite web | url = https://globoesporte.globo.com/ce/futebol/times/ceara/noticia/apos-saida-de-argel-ceara-anuncia-volta-de-enderson-moreira.ghtml | title= Após saída de Argel, Ceará anuncia volta de Enderson Moreira | date= 9 February 2020 | access-date= 17 February 2020 | publisher= Globoesporte.com}}</ref>
+|-
+|Sport
+|{{flagicon|BRA}} [[Guto Ferreira]]
+|13 February 2020
+|{{flagicon|BRA}} [[Daniel Paulista]]
+|15 February 2020
+|<ref>{{cite web | url= https://www.espn.com.br/futebol/artigo/_/id/6640531/guto-ferreira-e-demitido-do-sport-apos-eliminacao-na-copa-do-brasil | title= Guto Ferreira é demitido do Sport após eliminação na Copa do Brasil | date= 13 February 2020 | access-date= 17 February 2020 | publisher= ESPN Brasil}}</ref><ref>{{cite web|url= https://sportrecife.com.br/futebol/daniel-paulista-e-o-novo-tecnico-do-leao/ | title= Daniel Paulista é o novo técnico do Leão | publisher= Sport Club do Recife | date= 15 February 2020 | access-date=17 February 2020}}</ref>
+|-
+|Atlético Goianiense
+|{{flagicon|BRA}} [[Cristóvão Borges]]
+|25 February 2020
+|{{flagicon|BRA}} [[Vágner Mancini]]
+|25 June 2020
+|<ref>{{cite web | url= https://globoesporte.globo.com/go/futebol/times/atletico-go/noticia/cristovao-borges-e-demitido-do-atletico-go-com-apenas-uma-derrota-e-66percent-de-aproveitamento.ghtml | title= Cristóvão Borges é demitido do Atlético-GO com apenas uma derrota e 66% de aproveitamento | date= 25 February 2020 | access-date= 26 February 2020 | publisher= Globoesporte.com}}</ref><ref>{{cite web | url= https://globoesporte.globo.com/futebol/times/atletico-go/noticia/atletico-go-anuncia-o-tecnico-vagner-mancini.ghtml | title= Atlético-GO anuncia o técnico Vagner Mancini | date= 25 June 2020 | access-date= 25 June 2020 | publisher= Globoesporte.com}}</ref>
+|-
+|Atlético Mineiro
+|{{flagicon|VEN}} [[Rafael Dudamel]]
+|27 February 2020
+|{{flagicon|ARG}} [[Jorge Sampaoli]]
+|1 March 2020
+|<ref>{{cite web | url= https://globoesporte.globo.com/futebol/times/atletico-mg/noticia/analise-atletico-mg-tem-seu-maior-vexame-na-copa-do-brasil-e-inicia-2020-nas-trevas.ghtml | title= Análise: Atlético-MG tem seu maior vexame na Copa do Brasil e inicia 2020 nas trevas | date= 27 February 2020 | access-date= 27 February 2020 | publisher= Globoesporte.com}}</ref><ref>{{cite web | url= https://globoesporte.globo.com/futebol/times/atletico-mg/noticia/atletico-mg-fecha-com-jorge-sampaoli-argentino-estreia-contra-o-cruzeiro.ghtml | title= Atlético-MG fecha com Jorge Sampaoli; argentino estreia no clássico contra o Cruzeiro | date= 1 March 2020 | access-date= 1 March 2020 | publisher= Globoesporte.com}}</ref>
+|-
+|Vasco da Gama
+|{{flagicon|BRA}} [[Abel Braga]]
+|16 March 2020
+|{{flagicon|BRA}} [[Ramon Menezes]]
+|30 March 2020
+|<ref>{{cite web | url= https://globoesporte.globo.com/futebol/times/vasco/noticia/abel-braga-nao-e-mais-tecnico-do-vasco.ghtml | title= Abel Braga não é mais técnico do Vasco | date= 16 March 2020 | access-date= 17 March 2020 | publisher= Globoesporte.com}}</ref><ref>{{cite web | url= https://www.vasco.com.br/site/noticia/detalhe/20118/ramon-menezes-e-o-novo-tecnico-do-vasco | title= Ramon Menezes é o novo técnico do Vasco; Auxiliar permanente desde 2019, ex-jogador do Cruzmaltino assume em substituição a Abel Braga. Antônio Lopes volta ao Clube como coordenador técnico | date= 30 March 2020 | access-date= 30 March 2020 | publisher= vasco.com.br | archive-date= 24 April 2020 | archive-url= https://web.archive.org/web/20200424152257/https://www.vasco.com.br/site/noticia/detalhe/20118/ramon-menezes-e-o-novo-tecnico-do-vasco | url-status= dead }}</ref>
+|-
+|Ceará
+|{{flagicon|BRA}} [[Enderson Moreira]]
+|17 March 2020
+|{{flagicon|BRA}} [[Guto Ferreira]]
+|17 March 2020
+|<ref>{{cite web | url= https://globoesporte.globo.com/ce/futebol/times/ceara/noticia/ceara-anuncia-saida-de-enderson-moreira-guto-ferreira-e-o-novo-treinador-do-vovo.ghtml | title= Ceará anuncia saída de Enderson Moreira; Guto Ferreira é o novo treinador do Vovô | date= 18 March 2020 | access-date= 19 March 2020 | publisher= Globoesporte.com}}</ref>
+|-
+|Flamengo
+|{{flagicon|POR}} [[Jorge Jesus]]
+|Signed by [[S.L. Benfica|Benfica]]
+|17 July 2020
+|{{flagicon|ESP}} [[Domènec Torrent]]
+|31 July 2020
+|<ref>{{cite web | url= https://abola.pt/clubes/2020-07-17/benfica-acordo-fechado-jesus-confirmado-no-benfica/853802/40 | title= Acordo fechado: Jesus confirmado no Benfica | date= 17 July 2020 | access-date= 17 July 2020 | publisher= A BOLA}}</ref><ref>{{cite web|title=Flamengo anuncia contratação do técnico Domènec Torrent|url=https://globoesporte.globo.com/futebol/times/flamengo/noticia/flamengo-anuncia-contratacao-do-tecnico-domenec-torrent.ghtml|language=pt-br|publisher=Globoesporte.com|date=31 July 2020|access-date=31 July 2020}}</ref>
+|-
+|Santos
+|{{flagicon|POR}} [[Jesualdo Ferreira]]
+|rowspan=4|Sacked
+|5 August 2020
+|{{flagicon|BRA}} [[Cuca (footballer, born 1963)|Cuca]]
+|7 August 2020
+|<ref>{{cite web|title=Santos demite Jesualdo Ferreira; Cuca é o favorito para assumir|url=https://globoesporte.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/noticias-santos-demite-jesualdo-ferreira.ghtml|language=pt-br|publisher=Globoesporte.com|date=5 August 2020|access-date=5 August 2020}}</ref><ref>{{cite web|title=Santos contrata o técnico Cuca para substituir Jesualdo Ferreira|url=https://globoesporte.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/noticias-santos-contrata-o-tecnico-cuca-para-substituir-jesualdo-ferreira.ghtml|language=pt-br|publisher=Globoesporte.com|date=7 August 2020|access-date=7 August 2020}}</ref>
+|-
+|Coritiba
+|{{flagicon|BRA}} [[Eduardo Barroca]]
+|rowspan=2|20 August 2020
+|20th
+|{{flagicon|BRA}} [[Mozart (footballer)|Mozart]] (caretaker)
+|20 August 2020
+|<ref>{{cite web|title=Coritiba demite técnico Barroca e diretor de futebol após derrota para o Corinthians|url=https://globoesporte.globo.com/pr/futebol/times/coritiba/noticia/coritiba-demite-tecnico-e-diretor-de-futebol-apos-derrota-para-o-corinthians.ghtml|language=pt-br|publisher=Globoesporte.com|date=20 August 2020|access-date=20 August 2020}}</ref>
+|-
+|Goiás
+|{{flagicon|BRA}} [[Ney Franco]]
+|18th
+|{{flagicon|BRA}} [[Thiago Larghi]]
+|21 August 2020
+|<ref>{{cite web|title=Debandada! Goiás demite Ney Franco e diretor de futebol depois de três rodadas no Brasileirão|url=https://globoesporte.globo.com/go/futebol/times/goias/noticia/debandada-goias-demite-ney-franco-e-diretor-de-futebol-apos-tres-rodadas-no-brasileirao.ghtml|language=pt-br|publisher=Globoesporte.com|date=20 August 2020|access-date=21 August 2020}}</ref><ref>{{cite web|title=Goiás contrata o técnico Thiago Larghi, ex-Sport e Atlético-MG|url=https://globoesporte.globo.com/go/futebol/times/goias/noticia/goias-contrata-o-tecnico-thiago-larghi-ex-sport-e-atletico-mg.ghtml|language=pt-br|publisher=Globoesporte.com|date=21 August 2020|access-date=21 August 2020}}</ref>
+|-
+|Sport
+|{{flagicon|BRA}} [[Daniel Paulista]]
+|rowspan=2|24 August 2020
+| 18th
+|{{flagicon|BRA}} [[Jair Ventura]]
+|rowspan=2|24 August 2020
+|<ref>{{cite tweet | user = sportrecife | author = Sport Club do Recife | number = 1297965899643785219 | date = 24 August 2020 | title = "O Sport Club do Recife comunica que Daniel Paulista não faz mais parte do comando técnico do Clube." }}</ref><ref>{{cite web|title=Sport anuncia técnico Jair Ventura como substituto de Daniel Paulista para o comando do clube|url=https://globoesporte.globo.com/pe/futebol/times/sport/noticia/sport-encaminha-acerto-e-jair-ventura-deve-ser-o-novo-tecnico.ghtml|language=pt-br|publisher=Globoesporte.com|date=24 August 2020|access-date=24 August 2020}}</ref>
+|-
+|Coritiba
+|{{flagicon|BRA}} [[Mozart (footballer)|Mozart]]
+|End of caretaker tenure
+| 20th
+|{{flagicon|BRA}} [[Jorginho (footballer, born 1964)|Jorginho]]
+|<ref>{{cite web|title=Jorginho: "O Coritiba é uma equipe de primeira divisão. Vamos permanecer e ainda surpreender"|url=https://globoesporte.globo.com/pr/blogs/blog-da-nadja/post/2020/08/22/jorginho-o-coritiba-e-uma-equipe-de-primeira-divisao-vamos-permanecer-e-ainda-surpreender.ghtml|language=pt-br|publisher=Globoesporte.com|date=24 August 2020|access-date=24 August 2020}}</ref>
+|-
+|Athletico Paranaense
+|{{flagicon|BRA}} [[Dorival Júnior]]
+|rowspan=2|Sacked
+| 28 August 2020
+| 10th
+|{{flagicon|BRA}} [[Eduardo Maciel de Barros|Eduardo Barros]] (caretaker)
+| 28 August 2020
+|<ref>{{cite web|title=Dorival Júnior é demitido no Athletico após série de quatro derrotas no Brasileirão|url=https://globoesporte.globo.com/pr/futebol/times/athletico-pr/noticia/dorival-junior-e-demitido-do-athletico.ghtml|language=pt-br|publisher=Globoesporte.com|date=28 August 2020|access-date=29 August 2020}}</ref>
+|-
+|rowspan=2|Red Bull Bragantino
+|{{flagicon|BRA}} [[Felipe Conceição]]
+| 31 August 2020
+| 17th
+|{{flagicon|BRA}} [[Marcinho (footballer, born 20 March 1981)|Marcinho]] (caretaker)
+| 31 August 2020
+|<ref>{{cite web|title=Bragantino demite técnico Felipe Conceição|url=https://globoesporte.globo.com/sp/vale-do-paraiba-regiao/futebol/times/bragantino/noticia/bragantino-demite-tecnico-felipe-conceicao.ghtml|language=pt-br|publisher=Globoesporte.com|date=31 August 2020|access-date=31 August 2020}}</ref>
+|-
+|{{flagicon|BRA}} [[Marcinho (footballer, born 20 March 1981)|Marcinho]]
+| End of caretaker tenure
+|rowspan=2| 2 September 2020
+| 17th
+|{{flagicon|BRA}} [[Maurício Barbieri]]
+|rowspan=2|2 September 2020
+|<ref>{{cite web|title=Mauricio Barbieri vai comandar o Red Bull Bragantino|url=https://www.lance.com.br/bragantino/mauricio-barbieri-vai-comandar-red-bull-bragantino.html|language=pt-br|publisher=Lance!|date=2 September 2020|access-date=2 September 2020}}</ref>
+|-
+|rowspan=2|Bahia
+|{{flagicon|BRA}} [[Roger Machado Marques|Roger Machado]]
+| Sacked
+| 12th
+|{{flagicon|BRA}} [[Cláudio Mendes Prates|Cláudio Prates]] (caretaker)
+|<ref>{{cite web|title=Após goleada para o Flamengo, Roger Machado deixa o comando do Bahia|url=https://globoesporte.globo.com/ba/futebol/times/bahia/noticia/apos-derrota-para-o-flamengo-roger-machado-deixa-o-comando-do-bahia.ghtml|language=pt-br|publisher=Globoesporte.com|date=2 September 2020|access-date=2 September 2020}}</ref>
+|-
+|{{flagicon|BRA}} [[Cláudio Mendes Prates|Cláudio Prates]]
+| End of caretaker tenure
+| 9 September 2020
+| 12th
+|{{flagicon|BRA}} [[Mano Menezes]]
+| 9 September 2020
+|<ref>{{cite web|title=Bahia acerta com Mano Menezes, e treinador vai assinar até dezembro de 2021|url=https://globoesporte.globo.com/ba/futebol/times/bahia/noticia/bahia-acerta-com-mano-menezes-e-treinador-vai-assinar-ate-o-fim-de-2021.ghtml|language=pt-br|publisher=Globoesporte.com|date=9 September 2020|access-date=9 September 2020}}</ref>
+|-
+|Corinthians
+|{{flagicon|BRA}} [[Tiago Nunes]]
+| rowspan=4 | Sacked
+| 11 September 2020
+| 13th
+|{{flagicon|BRA}} [[Dyego Coelho]] (caretaker)
+| 11 September 2020
+|<ref>{{cite web|title=Tiago Nunes não é mais técnico do Corinthians|url=https://globoesporte.globo.com/futebol/times/corinthians/noticia/noticias-corinthians-tiago-nunes-demitido.ghtml|language=pt-br|publisher=Globoesporte.com|date=11 September 2020|access-date=12 September 2020}}</ref>
+|-
+| Goiás
+|{{flagicon|BRA}} [[Thiago Larghi]]
+| 28 September 2020
+| 20th
+|{{flagicon|BRA}} [[Enderson Moreira]]
+| 28 September 2020
+|<ref>{{cite web | url = https://www.goiasec.com.br/nota-oficial-6/ | title = Nota Oficial | trans-title = Official Statement | language = pt-br | author = Goiás Esporte Clube | date = 28 September 2020 | publisher = [[Goiás Esporte Clube]] | access-date = 1 October 2020 | quote = O Goiás Esporte Clube informa que, após reunião realizada nesta segunda-feira, foi decidido que Thiago Larghi não seguirá no cargo de treinador da equipe de futebol profissional. (Goiás Esporte Clube declares that, following a meeting held this Monday, it was decided that Thiago Larghi will no longer serve as manager of the club's professional football team.)}}</ref><ref>{{cite tweet | user = goiasoficial | author = Goiás Esporte Clube | author-link = Goiás Esporte Clube | number = 1310684477715292167 | date = 28 September 2020 | title = Enderson Moreira é o novo comandante emeraldino! Desejamos boas-vindas ao vitorioso e experiente treinador, que chega para a sua terceira passagem no Verdão. | trans-title = Enderson Moreira is the new Goiás manager! We welcome the expert and triumphant coach, who's here for his third stint at the club. | language = pt-br}}</ref>
+|-
+| Botafogo
+|{{flagicon|BRA}} [[Paulo Autuori]]
+| 1 October 2020
+| 19th
+|{{flagicon|BRA}} [[Bruno Lazaroni]]
+| 1 October 2020
+|<ref>{{cite web | url = https://botafogo.com.br/ler-noticia.php?cod=5996 | title = Nota Oficial | trans-title = Official Statement | language = pt-br | author = Botafogo de Futebol e Regatas | author-link = Botafogo de Futebol e Regatas | date = 1 October 2020 | publisher = [[Botafogo de Futebol e Regatas]] | access-date = 1 October 2020}}</ref>
+|-
+| Vasco da Gama
+| {{flagicon|BRA}} [[Ramon Menezes]]
+| 8 October 2020
+| 10th
+| {{flagicon|POR}} [[Ricardo Sá Pinto]]
+| 14 October 2020
+|<ref>{{cite web | url = https://www.vasco.com.br/site/noticia/detalhe/20537/ramon-menezes-nao-e-mais-o-tecnico-do-vasco | title = Ramon Menezes não é mais o técnico do Vasco | trans-title = Ramon Menezes is no longer the Vasco da Gama manager | language = pt-br | author = Club de Regatas Vasco da Gama | author-link = Club de Regatas Vasco da Gama | date = 8 October 2020 | publisher = [[Club de Regatas Vasco da Gama]] | access-date = 8 October 2020 | archive-date = 13 October 2020 | archive-url = https://web.archive.org/web/20201013234058/https://www.vasco.com.br/site/noticia/detalhe/20537/ramon-menezes-nao-e-mais-o-tecnico-do-vasco | url-status = dead }}</ref><ref>{{cite web|title=Vasco e Sá Pinto têm acordo, e técnico viaja na quinta ao Rio; contrato será até o fim do Brasileiro|url=https://globoesporte.globo.com/futebol/times/vasco/noticia/vasco-e-sa-pinto-chegam-a-acordo-e-tecnico-portugues-viaja-na-quinta-ao-rio.ghtml|language=pt-br|publisher=Globoesporte.com|date=13 October 2020|access-date=14 October 2020}}</ref>
+|-
+| Atlético Goianiense
+| {{flagicon|BRA}} [[Vágner Mancini]]
+| Signed by [[Sport Club Corinthians Paulista|Corinthians]]
+| 12 October 2020
+| 12th
+| {{flagicon|BRA}} [[Eduardo do Nascimento Souza|Eduardo Souza]] (caretaker)
+| rowspan=2 | 12 October 2020
+| <ref>{{cite web | url = https://atleticogoianiense.com.br/noticias/nota-oficial-vagner-mancini.html | title =  Nota Oficial - Vágner Mancini | trans-title = Official Statement - Vágner Mancini | language = pt-br | author = Atlético Clube Goianiense | author-link = Atlético Clube Goianiense | date = 12 October 2020 | publisher = [[Atlético Clube Goianiense]] | access-date = 13 October 2020}}</ref><ref>{{cite web | title = Mancini deixa o Atlético-GO com números modestos, mas boa impressão pelo futebol do time | trans-title = Mancini's tenure at Atlético Goianiense ends with humble numbers but leaves a good impression for how the team had been playing | url = https://globoesporte.globo.com/go/futebol/times/atletico-go/noticia/mancini-deixa-o-atletico-go-com-numeros-modestos-mas-boa-impressao-pelo-futebol-do-time.ghtml | language = pt-br | publisher = Globoesporte.com | date = 12 October 2020 | access-date = 13 October 2020}}</ref>
+|-
+| Corinthians
+| {{flagicon|BRA}} [[Dyego Coelho]]
+| End of caretaker tenure
+| 12 October 2020
+| 17th
+| {{flagicon|BRA}} [[Vagner Mancini]]
+| <ref>{{cite web | url = https://www.corinthians.com.br/noticias/vagner-mancini-e-o-novo-treinador-do-corinthians | title =  Vágner Mancini é o novo treinador do Corinthians | trans-title = Vágner Mancini is the new Corinthians manager | language = pt-br | author = Sport Club Corinthians Paulista | author-link = Sport Club Corinthians Paulista | date = 12 October 2020 | publisher = [[Sport Club Corinthians Paulista]] | access-date = 13 October 2020}}</ref>
+|-
+| Palmeiras
+| {{flagicon|BRA}} [[Vanderlei Luxemburgo]]
+| rowspan=4 | Sacked
+| 14 October 2020
+| 7th
+| {{flagicon|BRA}} [[Andrey Lopes]] (caretaker)
+| 14 October 2020
+| <ref>{{cite web | url = https://globoesporte.globo.com/futebol/times/palmeiras/noticia/palmeiras-demite-vanderlei-luxemburgo-apos-derrota-para-o-coritiba.ghtml | title = Palmeiras demite Vanderlei Luxemburgo após derrota para o Coritiba | language = pt-br | website = Globoesporte.com | date = 14 October 2020 | access-date = 15 October 2020}}</ref>
+|-
+| Athletico Paranaense
+| {{flagicon|BRA}} [[Eduardo Maciel de Barros|Eduardo Barros]]
+| 22 October 2020
+| 17th
+| {{flagicon|BRA}} [[Paulo Autuori]]
+| 22 October 2020
+| <ref>{{cite web | url = https://globoesporte.globo.com/pr/futebol/times/athletico-pr/noticia/athletico-demite-eduardo-barros-contrata-antonio-oliveira-e-deixa-paulo-autuori-como-tecnico.ghtml | title = Athletico demite Eduardo Barros, contrata António Oliveira e deixa Paulo Autuori como técnico | language = pt-br | website = Globoesporte.com | date = 22 October 2020 | access-date = 23 October 2020}}</ref>
+|-
+| Coritiba
+| {{flagicon|BRA}} [[Jorginho (footballer, born 1964)|Jorginho]]
+| 25 October 2020
+| 19th
+| {{flagicon|BRA}} [[Rodrigo Marques de Santana|Rodrigo Santana]]
+| 29 October 2020
+| <ref>{{cite web | url = https://www.coritiba.com.br/artigo/36848/mudanca_no_comando_tecnico | title =  Mudança no comando técnico | trans-title = Changes in the coaching staff | language = pt-br | author = Coritiba Foot Ball Club | author-link = Coritiba Foot Ball Club | date = 25 October 2020 | publisher = [[Coritiba Foot Ball Club]] | access-date = 25 October 2020 | quote = O técnico Jorginho deixa o comando da equipe alviverde após 13 partidas. (Jorginho is relieved of his role as Coritiba manager after 13 matches.)}}</ref><ref>{{cite web | url = https://globoesporte.globo.com/pr/futebol/times/coritiba/noticia/coritiba-anuncia-rodrigo-santana-como-o-novo-tecnico.ghtml | title = Coritiba anuncia Rodrigo Santana como o novo técnico | language = pt-br | publisher = Globoesporte.com | date = 29 October 2020 | access-date = 8 November 2020}}</ref>
+|-
+| Botafogo
+| {{flagicon|BRA}} [[Bruno Lazaroni]]
+| 28 October 2020
+| 16th
+| {{flagicon|ARG}} [[Ramón Díaz]]
+| 5 November 2020
+| <ref>{{cite web | url = https://www.botafogo.com.br/ler-noticia.php?cod=6023 | title =  Botafogo comunica mudanças no departamento de futebol | trans-title = Botafogo announces changes in the football department | language = pt-br | author = Botafogo de Futebol e Regatas | author-link = Botafogo de Futebol e Regatas | date = 28 October 2020 | publisher = [[Botafogo de Futebol e Regatas]] | access-date = 30 October 2020| quote = O Clube informa que Bruno Lazaroni não é mais o técnico da equipe profissional. (The Club informs that Bruno Lazaroni is no longer the manager of the professional team.)}}</ref><ref>{{cite web | url = https://globoesporte.globo.com/futebol/times/botafogo/noticia/botafogo-anuncia-contratacao-do-tecnico-argentino-ramon-diaz.ghtml | title = Botafogo anuncia contratação do técnico argentino Ramón Díaz | language = pt-br | publisher = Globoesporte.com | date = 6 November 2020 | access-date = 6 November 2020}}</ref>
+|-
+| Palmeiras
+| {{flagicon|BRA}} [[Andrey Lopes]]
+| rowspan=2 | End of caretaker tenure
+| 30 October 2020
+| 7th
+| {{flagicon|POR}} [[Abel Ferreira]]
+| 30 October 2020
+| <ref>{{cite web | url = https://www.palmeiras.com.br/pt-br/noticias/abel-ferreira-e-o-novo-tecnico-do-palmeiras/ | title =  Abel Ferreira é o novo técnico do Palmeiras | trans-title = Abel Ferreira is the new Palmeiras manager | language = pt-br | author = Sociedade Esportiva Palmeiras | author-link = Sociedade Esportiva Palmeiras | date = 30 October 2020 | publisher = [[Sociedade Esportiva Palmeiras]] | access-date = 30 October 2020}}</ref>
+|-
+| Atlético Goianiense
+| {{flagicon|BRA}} [[Eduardo do Nascimento Souza|Eduardo Souza]] 
+| 7 November 2020
+| 13th
+| {{flagicon|BRA}} [[Marcelo Cabo]] 
+| 7 November 2020
+| <ref>{{cite web | url = https://globoesporte.globo.com/go/futebol/noticia/atletico-go-acerta-com-o-tecnico-marcelo-cabo-que-deixara-o-crb.ghtml | title =  Atlético-GO acerta com o técnico Marcelo Cabo, que deixará o CRB | language = pt-br | author = Guilherme Gonçalves e Victor Melo |  date = 7 November 2020 | publisher = globoesporte.com | access-date = 8 November 2020}}</ref>
+|-
+|Internacional
+|{{flagicon|ARG}} [[Eduardo Coudet]]
+|Signed by [[Celta de Vigo]]
+| rowspan=3|9 November 2020
+| 1st
+|{{flagicon|BRA}} [[Abel Braga]]
+| rowspan=2| 10 November 2020
+|
+|-
+|Flamengo
+|{{flagicon|SPA}} [[Domènec Torrent]]
+|Sacked
+| 3rd
+|{{flagicon|BRA}} [[Rogério Ceni]]
+|
+|-
+|Fortaleza
+|{{flagicon|BRA}} [[Rogério Ceni]]
+|Signed by [[Clube de Regatas do Flamengo|Flamengo]]
+| 11th
+| {{flagicon|BRA}} [[Marcelo Chamusca]]
+| 11 November 2020
+|
+|-
+| Goiás
+| {{flagicon|BRA}} [[Enderson Moreira]]
+|Sacked
+| 17 November 2020
+| 20th
+| {{flagicon|BRA}} [[Augusto César (footballer, born 1968)|Augusto César]]
+| 17 November 2020
+|<ref>{{cite web|url=https://globoesporte.globo.com/go/futebol/times/goias/noticia/lanterna-do-brasileirao-goias-demite-tecnico-enderson-moreira.ghtml|title=Lanterna do Brasileirão, Goiás demite técnico Enderson Moreira|trans-title=In the last place of ''Brasileirão'', Goiás sack manager Enderson Moreira|publisher=GloboEsporte.com|language=pt-BR|date=17 November 2020|access-date=18 November 2020}}</ref>
+|-
+| Botafogo
+| {{flagicon|ARG}} [[Ramón Díaz]]
+|Resigned
+| 27 November 2020
+| 16th
+| {{flagicon|BRA}} [[Eduardo Barroca]]
+| 27 November 2020
+|
+|-
+|Fluminense
+| {{flagicon|BRA}} [[Odair Hellmann]]
+| Signed by [[Al-Wasl F.C.|Al-Wasl]]
+| 7 December 2020
+| 5th
+| {{flagicon|BRA}} [[Marcão (footballer, born 1972)|Marcão]]
+| 7 December 2020
+|
+|-
+|Coritiba
+| {{flagicon|BRA}} [[Rodrigo Marques de Santana|Rodrigo Santana]]
+|rowspan=3| Sacked
+| 13 December 2020
+| 19th
+| {{flagicon|BRA}} [[Pachequinho]] (caretaker)
+| 13 December 2020
+| <ref>{{cite web|url=https://coritiba.com.br/artigo/37021/rodrigo_santana_deixa_o_coritiba|title=Rodrigo Santana deixa o Coritiba|trans-title=Rodrigo Santana leaves Coritiba|publisher=Coritiba FBC|language=pt-BR|date=13 December 2020|access-date=15 December 2020}}</ref>
+|-
+|Bahia
+| {{flagicon|BRA}} [[Mano Menezes]]
+| 20 December 2020
+| 16th
+| {{flagicon|BRA}} [[Dado Cavalcanti]]
+| 21 December 2020
+| 
+|-
+|Vasco da Gama
+| {{flagicon|POR}} [[Ricardo Sá Pinto]]
+| 29 December 2020
+| 17th
+| {{flagicon|BRA}} [[Vanderlei Luxemburgo]]
+| 31 December 2020
+| <ref>{{cite web|url=https://vasco.com.br/nota-oficial-10/|title=Nota Oficial|trans-title=Official note|publisher=CR Vasco da Gama|language=pt-BR|date=29 December 2020|access-date=29 December 2020|archive-date=29 December 2020|archive-url=https://web.archive.org/web/20201229153047/https://vasco.com.br/nota-oficial-10/|url-status=dead}}</ref>
+|-
+|Coritiba
+| {{flagicon|BRA}} [[Pachequinho]]
+|End of caretaker tenure
+| 31 December 2020
+| 20th
+| {{flagicon|PAR}} [[Gustavo Morínigo]]
+| 6 January 2021
+| 
+|-
+|Fortaleza
+| {{flagicon|BRA}} [[Marcelo Chamusca]]
+|rowspan=3| Sacked
+| 7 January 2021
+| 15th
+| {{flagicon|BRA}} [[Enderson Moreira]]
+| 7 January 2021
+| <ref>{{cite web|url=https://fortaleza1918.com.br/fortaleza-oficializa-saida-do-treinador-marcelo-chamusca/|title=Fortaleza oficializa saída do Treinador Marcelo Chamusca|trans-title=Fortaleza turn official the departure of manager Marcelo Chamusca|publisher=Fortaleza EC|language=pt-BR|date=7 January 2021|access-date=12 January 2021}}</ref><ref>{{cite web|url=https://fortaleza1918.com.br/enderson-moreira-e-o-novo-tecnico-do-fortaleza/|title=Enderson Moreira é o novo técnico do Fortaleza|trans-title=Enderson Moreira is the new manager of Fortaleza|publisher=Fortaleza EC|language=pt-BR|date=7 January 2021|access-date=12 January 2021}}</ref>
+|-
+|São Paulo
+| {{flagicon|BRA}} [[Fernando Diniz]]
+| 1 February 2021
+| 4th
+| {{flagicon|BRA}} [[Marcos Vizolli]] (caretaker)
+| 1 February 2021
+| <ref>{{cite web|url=https://globoesporte.globo.com/futebol/times/sao-paulo/noticia/noticias-spfc-sao-paulo-fernando-diniz-rai-demitidos-demissao.ghtml|title=São Paulo demite Fernando Diniz; Raí também deixa o Morumbi|trans-title=São Paulo dismisses Fernando Diniz; Raí also leaves Morumbi|publisher=Globoesporte.com|language=pt-BR|date=1 February 2021|access-date=1 February 2021}}</ref>
+|-
+|Botafogo
+| {{flagicon|BRA}} [[Eduardo Barroca]]
+| 6 February 2021
+| 20th
+| {{flagicon|BRA}} [[Lúcio Flávio dos Santos|Lúcio Flávio]] (caretaker)
+| 6 February 2021
+| <ref>{{cite web|url=https://globoesporte.globo.com/futebol/times/botafogo/noticia/botafogo-decide-pelas-saidas-do-tecnico-eduardo-barroca-e-do-gerente-de-futebol-tulio-lustosa.ghtml|title=Botafogo demite o técnico Eduardo Barroca e o gerente de futebol Tulio Lustosa|trans-title=Botafogo dismisses manager Eduardo Barroca and director of football Tulio Lustosa|publisher=Globoesporte.com|language=pt-BR|date=6 February 2021|access-date=6 February 2021}}</ref>
+|-
+|Santos
+| {{flagicon|BRA}} [[Cuca (footballer, born 1963)|Cuca]]
+| Mutual agreement
+| 21 February 2021
+| 8th
+| {{flagicon|BRA}} [[Marcelo Fernandes]] (caretaker)
+| 22 February 2021
+| <ref name="SFC_21">{{cite web|url=https://www.santosfc.com.br/jogo-contra-o-fluminense-marca-a-despedida-de-cuca/|title=Jogo contra o Fluminense marca a despedida de Cuca|trans-title=Match against Fluminense sets the departure of Cuca|publisher=Santos FC|language=pt-BR|date=21 February 2021|accessdate=22 February 2021|archive-date=21 February 2021|archive-url=https://web.archive.org/web/20210221232937/https://www.santosfc.com.br/jogo-contra-o-fluminense-marca-a-despedida-de-cuca/|url-status=dead}}</ref>
+|}
+
+==Standings==
+===League table===
+<onlyinclude>{{#invoke:Sports table|main|style=WDL
+|update=complete
+|source=[https://www.cbf.com.br/futebol-brasileiro/competicoes/campeonato-brasileiro-serie-a CBF]
+|show_limit=5
+
+<!--Update team positions here-->
+|team1=FLA |team2=INT |team3=CAM |team4=SPA |team5=FLU |team6=GRE |team7=PAL |team8=SAN |team9=CAP |team10=RBB |team11=CEA |team12=COR |team13=ACG |team14=BAH |team15=SPO |team16=FOR |team17=VAS |team18=GOI |team19=CFC |team20=BOT
+
+<!--Team definitions (wikilinks in table)-->
+|name_CAP=[[Club Athletico Paranaense|Athletico Paranaense]]
+|name_ACG=[[Atlético Clube Goianiense|Atlético Goianiense]]
+|name_CAM=[[Clube Atlético Mineiro|Atlético Mineiro]]
+|name_BAH=[[Esporte Clube Bahia|Bahia]]
+|name_BOT=[[Botafogo de Futebol e Regatas|Botafogo]]
+|name_CEA=[[Ceará Sporting Club|Ceará]]
+|name_COR=[[Sport Club Corinthians Paulista|Corinthians]]
+|name_CFC=[[Coritiba Foot Ball Club|Coritiba]]
+|name_FLA=[[Clube de Regatas do Flamengo|Flamengo]] 
+|name_FLU=[[Fluminense FC|Fluminense]]
+|name_FOR=[[Fortaleza Esporte Clube|Fortaleza]]
+|name_GOI=[[Goiás Esporte Clube|Goiás]]
+|name_GRE=[[Grêmio Foot-Ball Porto Alegrense|Grêmio]]
+|name_INT=[[Sport Club Internacional|Internacional]]
+|name_PAL=[[Sociedade Esportiva Palmeiras|Palmeiras]]
+|name_RBB=[[Red Bull Bragantino]]
+|name_SAN=[[Santos FC|Santos]]
+|name_SPA=[[São Paulo FC|São Paulo]]
+|name_SPO=[[Sport Club do Recife|Sport]]
+|name_VAS=[[CR Vasco da Gama|Vasco da Gama]]
+
+<!--Update team qualifications here (defined below)-->
+|result1=LIBG |result2=LIBG |result3=LIBG |result4=LIBG |result5=LIBG |result6=LIB2 |result7=LIBG-CL |result8=LIB2
+|result9=CSA |result10=CSA |result11=CSA |result12=CSA |result13=CSA |result14=CSA
+|result17=REL |result18=REL |result19=REL |result20=REL
+
+<!--Notes here-->
+
+<!--Update team results here and then (if needed positions above). Don't forget to update the date above (update parameter)-->
+|win_CAP=15|draw_CAP=8 |loss_CAP=15|gf_CAP=38|ga_CAP=36
+|win_ACG=12|draw_ACG=14|loss_ACG=12|gf_ACG=40|ga_ACG=45
+|win_CAM=20|draw_CAM=8 |loss_CAM=10|gf_CAM=64|ga_CAM=45
+|win_BAH=12|draw_BAH=8 |loss_BAH=18|gf_BAH=48|ga_BAH=59
+|win_BOT=5 |draw_BOT=12|loss_BOT=21|gf_BOT=32|ga_BOT=62
+|win_CEA=14|draw_CEA=10|loss_CEA=14|gf_CEA=54|ga_CEA=51
+|win_COR=13|draw_COR=12|loss_COR=13|gf_COR=45|ga_COR=45
+|win_CFC=7 |draw_CFC=10|loss_CFC=21|gf_CFC=31|ga_CFC=54
+|win_FLA=21|draw_FLA=8 |loss_FLA=9 |gf_FLA=68|ga_FLA=48
+|win_FLU=18|draw_FLU=10|loss_FLU=10|gf_FLU=55|ga_FLU=42
+|win_FOR=10|draw_FOR=11|loss_FOR=17|gf_FOR=34|ga_FOR=44
+|win_GOI=9 |draw_GOI=10|loss_GOI=19|gf_GOI=41|ga_GOI=63
+|win_GRE=14|draw_GRE=17|loss_GRE=7 |gf_GRE=53|ga_GRE=40
+|win_INT=20|draw_INT=10|loss_INT=8 |gf_INT=61|ga_INT=35
+|win_PAL=15|draw_PAL=13|loss_PAL=10|gf_PAL=51|ga_PAL=37
+|win_RBB=13|draw_RBB=14|loss_RBB=11|gf_RBB=50|ga_RBB=40
+|win_SAN=14|draw_SAN=12|loss_SAN=12|gf_SAN=52|ga_SAN=51
+|win_SPA=18|draw_SPA=12|loss_SPA=8 |gf_SPA=59|ga_SPA=41
+|win_SPO=12|draw_SPO=6 |loss_SPO=20|gf_SPO=31|ga_SPO=50
+|win_VAS=10|draw_VAS=11|loss_VAS=17|gf_VAS=37|ga_VAS=56
+
+<!---Competition rules-->
+|class_rules=1) points; 2) wins; 3) goal difference; 4) goals scored; 5) head-to-head results (only between 2 teams); 6) fewest red cards; 7) fewest yellow cards; 8) draw.<ref>{{cite web|url=https://conteudo.cbf.com.br/cdn/202003/20200304095332_562.pdf |title=Regulamento Específico da Competição - Campeonato Brasileiro Série A de 2020 |date=3 March 2020 |publisher=CBF |language=pt}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_LIBG=green1 |text_LIBG=Qualification for [[2021 Copa Libertadores#Group stage|Copa Libertadores group stage]]
+|col_LIBG-CL=green1 |text_LIBG-CL=Qualification for [[2021 Copa Libertadores#Group stage|Copa Libertadores group stage]]
+|col_LIB2=green2 |text_LIB2={{nowrap|Qualification for [[2021 Copa Libertadores#Second stage|Copa Libertadores second stage]]}}
+|col_CSA=blue2 |text_CSA=Qualification for [[2021 Copa Sudamericana#Group stage|Copa Sudamericana group stage]]
+|col_REL=red1 |text_REL=Relegation to [[2021 Campeonato Brasileiro Série B|Campeonato Brasileiro Série B]]
+
+<!--Status-->
+|status_CAP=|status_ACG=|status_CAM=|status_BAH=|status_BOT=R|status_CEA=|status_COR=|status_CFC=R|status_FLA=C|status_FLU=|status_FOR=|status_GOI=R|status_GRE=|status_INT=|status_PAL=|status_RBB=|status_SAN=|status_SPA=|status_SPO=|status_VAS=R
+|status_text_X=Assured of Copa Sudamericana, but may still qualify for Copa Libertadores
+|note_res_LIBG-CL=[[Sociedade Esportiva Palmeiras|Palmeiras]] qualified for the [[2021 Copa Libertadores#Group stage|Copa Libertadores group stage]] by winning the [[2020 Copa Libertadores]] and the [[2020 Copa do Brasil]].
+}}</onlyinclude>
+
+===Positions by round===
+The table lists the positions of teams after each week of matches.<br>In order to preserve chronological evolvements, any postponed matches are not included to the round at which they were originally scheduled, but added to the full round they were played immediately afterwards.
+
+{{#invoke:sports rbr table|table|sortable=y|legendpos=br
+|team1 = [[Club Athletico Paranaense|Athletico-PR]]
+| pos1 = 1/1/5/6/10/13/13/16/17/13/15/11/12/12/15/18/17/18/19/19/17/9/12/12/14/12/11/10/11/10/12/12/8/10/10/8/9/9
+|team2 = [[Atlético Clube Goianiense|Atlético-GO]]
+| pos2 = 8/5/7/12/17/20/19/18/14/11/14/13/11/16/12/9/9/11/13/13/14/12/14/15/12/11/12/12/12/13/13/13/12/13/13/13/13/13
+|team3 = [[Clube Atlético Mineiro|Atlético-MG]]
+| pos3 = 4/3/1/3/4/5/3/3/5/2/1/1/1/1/1/1/3/3/3/2/1/1/1/2/2/3/2/3/3/3/4/4/3/3/3/3/3/3
+|team4  = [[Esporte Clube Bahia|Bahia]]
+| pos4  = 9/7/4/4/8/8/12/12/15/16/19/20/16/13/16/16/12/14/15/14/9/10/13/13/16/16/16/17/17/17/15/17/15/17/16/16/15/14
+|team5 = [[Botafogo de Futebol e Regatas|Botafogo]]
+| pos5 = 10/11/14/8/11/15/17/15/16/17/18/18/19/17/13/15/14/16/14/17/19/19/19/19/20/18/19/19/19/20/20/20/20/20/20/20/20/20
+|team6 = [[Ceará Sporting Club|Ceará]]
+| pos6 = 16/13/18/19/19/11/7/10/12/9/11/12/13/14/11/13/13/10/12/12/13/16/10/9/10/10/10/11/10/11/10/8/9/12/12/12/12/11
+|team7 = [[Sport Club Corinthians Paulista|Corinthians]]
+| pos7 = 11/16/16/11/12/16/9/11/13/15/13/15/14/15/17/14/16/13/11/10/11/14/11/11/9/9/9/9/8/9/8/10/10/8/8/10/10/12
+|team8  = [[Coritiba Foot Ball Club|Coritiba]]
+| pos8  = 17/18/20/20/20/14/15/17/18/19/16/16/17/18/18/17/18/19/17/15/18/18/18/18/18/19/20/20/20/19/18/19/19/19/19/19/19/19 
+|team9 = [[Clube de Regatas do Flamengo|Flamengo]]
+| pos9 = 18/20/12/17/15/9/6/5/2/5/6/6/4/3/3/3/2/2/2/3/4/2/3/3/3/2/3/4/4/4/3/3/2/2/2/2/1/1
+|team10 = [[Fluminense FC|Fluminense]]
+| pos10 = 19/14/9/14/7/4/5/8/9/8/9/7/8/6/5/5/6/4/4/5/8/5/8/5/7/7/7/7/7/7/7/7/5/5/5/5/5/5
+|team11  = [[Fortaleza Esporte Clube|Fortaleza]]
+| pos11  = 20/19/19/15/14/7/10/13/8/10/8/10/10/9/8/8/7/8/10/11/12/11/9/10/13/14/14/15/16/16/14/16/17/15/15/15/16/16
+|team12 = [[Goiás Esporte Clube|Goiás]]
+| pos12 = 12/17/17/18/16/18/20/20/20/18/20/19/20/20/20/20/20/20/20/20/20/20/20/20/19/20/18/18/18/18/19/18/18/18/18/18/18/18
+|team13 = [[Grêmio Foot-Ball Porto Alegrense|Grêmio]]
+| pos13 = 3/4/6/7/9/12/16/14/10/12/12/14/15/11/14/11/10/9/8/8/7/8/7/4/6/5/5/5/5/6/6/6/7/7/6/7/6/6
+|team14  = [[Sport Club Internacional|Internacional]]
+| pos14  = 5/2/3/2/1/1/1/1/1/1/2/2/2/2/2/2/1/1/1/1/2/4/4/6/5/4/4/2/2/2/1/1/1/1/1/1/2/2
+|team15  = [[Sociedade Esportiva Palmeiras|Palmeiras]]
+| pos15  = 13/12/13/9/5/6/8/6/4/6/4/4/3/5/7/7/8/7/7/6/5/6/5/7/4/6/6/6/6/5/5/5/6/6/7/6/7/7
+|team16  = {{nowrap|[[Red Bull Bragantino]]}}
+| pos16  = 7/10/15/10/13/17/18/19/19/20/17/17/18/19/19/19/19/15/18/16/15/13/15/14/11/13/13/13/13/12/11/11/13/9/9/11/11/10
+|team17  = [[Santos FC|Santos]]
+| pos17  = 6/15/8/5/6/10/11/7/7/7/7/9/6/7/6/6/5/6/6/7/6/7/6/8/8/8/8/8/9/8/9/9/11/11/11/9/8/8
+|team18  = [[São Paulo FC|São Paulo]]
+| pos18  = 14/8/11/13/3/2/2/2/3/3/3/3/7/4/4/4/4/5/5/4/3/3/2/1/1/1/1/1/1/1/2/2/4/4/4/4/4/4
+|team19  = [[Sport Club do Recife|Sport]]
+| pos19  = 2/9/10/16/18/19/14/9/11/14/10/8/5/8/9/10/11/12/9/9/10/15/16/16/15/15/15/14/14/14/16/14/16/14/14/14/14/15
+|team20 = [[CR Vasco da Gama|Vasco da Gama]]
+| pos20 = 15/6/2/1/2/3/4/4/6/4/5/5/9/10/10/12/15/17/16/18/16/17/17/17/17/17/17/16/15/15/17/15/14/16/17/17/17/17
+| color_1 =gold   |text_1=Leader and [[2021 Copa Libertadores#Group stage|Copa Libertadores group stage]]
+| color_2-4=green1|text_2-4=[[2021 Copa Libertadores#Group stage|Copa Libertadores group stage]]
+| color_5-6=green3|text_5-6=[[2021 Copa Libertadores#Second stage|Copa Libertadores second stage]]
+| color_7-12=blue2|text_7-12=[[2021 Copa Sudamericana#Group stage|Copa Sudamericana group stage]]
+| color_17-=red1  |text_17-=Relegation to [[2021 Campeonato Brasileiro Série B|Campeonato Brasileiro Série B]]
+|date=25 February 2021 |source=[https://www.cbf.com.br/futebol-brasileiro/competicoes/campeonato-brasileiro-serie-a/2020 CBF.com]
+}}
+
+== Results ==
+{{#invoke:Sports results|main
+|update=complete
+|source=[https://www.cbf.com.br/futebol-brasileiro/competicoes/campeonato-brasileiro-serie-a CBF]
+|matches_style=FBR
+|team1=CAP |team2=ACG |team3=CAM |team4=BAH |team5=BOT |team6=CEA |team7=COR |team8=CFC |team9=FLA |team10=FLU |team11=FOR |team12=GOI |team13=GRE |team14=INT |team15=PAL |team16=RBB |team17=SAN |team18=SPA |team19=SPO |team20=VAS
+
+|name_CAP={{nowrap|[[Club Athletico Paranaense|Athletico Paranaense]]}}
+|name_ACG=[[Atlético Clube Goianiense|Atlético Goianiense]]
+|name_CAM=[[Clube Atlético Mineiro|Atlético Mineiro]]
+|name_BAH=[[Esporte Clube Bahia|Bahia]]
+|name_BOT=[[Botafogo de Futebol e Regatas|Botafogo]]
+|name_CEA=[[Ceará Sporting Club|Ceará]]
+|name_COR=[[Sport Club Corinthians Paulista|Corinthians]]
+|name_CFC=[[Coritiba Foot Ball Club|Coritiba]]
+|name_FLA=[[Clube de Regatas do Flamengo|Flamengo]] 
+|name_FLU=[[Fluminense FC|Fluminense]]
+|name_FOR=[[Fortaleza Esporte Clube|Fortaleza]]
+|name_GOI=[[Goiás Esporte Clube|Goiás]]
+|name_GRE=[[Grêmio Foot-Ball Porto Alegrense|Grêmio]]
+|name_INT=[[Sport Club Internacional|Internacional]]
+|name_PAL=[[Sociedade Esportiva Palmeiras|Palmeiras]]
+|name_RBB=[[Red Bull Bragantino]]
+|name_SAN=[[Santos FC|Santos]]
+|name_SPA=[[São Paulo FC|São Paulo]]
+|name_SPO=[[Sport Club do Recife|Sport]]
+|name_VAS=[[CR Vasco da Gama|Vasco da Gama]]
+
+|match_CAP_ACG=2–1
+|match_CAP_CAM=0–1
+|match_CAP_BAH=1–0
+|match_CAP_BOT=1–1
+|match_CAP_CEA=0–0
+|match_CAP_COR=0–1
+|match_CAP_CFC=[[Atle-Tiba|1–0]]
+|match_CAP_FLA=2–1
+|match_CAP_FLU=0–1
+|match_CAP_FOR=2–1
+|match_CAP_GOI=2–1
+|match_CAP_GRE=1–2
+|match_CAP_INT=0–0
+|match_CAP_PAL=0–1
+|match_CAP_RBB=1–1
+|match_CAP_SAN=1–0
+|match_CAP_SPA=1–1
+|match_CAP_SPO=2–0
+|match_CAP_VAS=3–0
+
+|match_ACG_CAP=1–1
+|match_ACG_CAM=3–4
+|match_ACG_BAH=1–1
+|match_ACG_BOT=1–1
+|match_ACG_CEA=0–2
+|match_ACG_COR=1–1
+|match_ACG_CFC=3–1
+|match_ACG_FLA=3–0
+|match_ACG_FLU=2–1
+|match_ACG_FOR=2–0
+|match_ACG_GOI=0–1
+|match_ACG_GRE=1–1
+|match_ACG_INT=0–0
+|match_ACG_PAL=0–3
+|match_ACG_RBB=2–1
+|match_ACG_SAN=1–1
+|match_ACG_SPA=2–1
+|match_ACG_SPO=1–1
+|match_ACG_VAS=0–0
+
+|match_CAM_CAP=0–2
+|match_CAM_ACG=3–1
+|match_CAM_BAH=1–1
+|match_CAM_BOT=2–1
+|match_CAM_CEA=2–0
+|match_CAM_COR=3–2
+|match_CAM_CFC=2–0
+|match_CAM_FLA=4–0
+|match_CAM_FLU=1–1
+|match_CAM_FOR=2–0
+|match_CAM_GOI=3–0
+|match_CAM_GRE=3–1
+|match_CAM_INT=2–2
+|match_CAM_PAL=2–0
+|match_CAM_RBB=2–1
+|match_CAM_SAN=2–0
+|match_CAM_SPA=3–0
+|match_CAM_SPO=0–0
+|match_CAM_VAS=4–1
+
+|match_BAH_CAP=1–0
+|match_BAH_ACG=0–1
+|match_BAH_CAM=3–1
+|match_BAH_BOT=1–0
+|match_BAH_CEA=0–2
+|match_BAH_COR=2–1
+|match_BAH_CFC=1–0
+|match_BAH_FLA=3–5
+|match_BAH_FLU=0–1
+|match_BAH_FOR=2–1
+|match_BAH_GOI=3–3
+|match_BAH_GRE=0–2
+|match_BAH_INT=1–2
+|match_BAH_PAL=1–1
+|match_BAH_RBB=2–1
+|match_BAH_SAN=2–0
+|match_BAH_SPA=1–3
+|match_BAH_SPO=1–2
+|match_BAH_VAS=3–0
+
+|match_BOT_CAP=0–2
+|match_BOT_ACG=1–3
+|match_BOT_CAM=2–1
+|match_BOT_BAH=1–2
+|match_BOT_CEA=2–2
+|match_BOT_COR=0–2
+|match_BOT_CFC=0–0
+|match_BOT_FLA=0–1
+|match_BOT_FLU=1–1
+|match_BOT_FOR=1–2
+|match_BOT_GOI=0–0
+|match_BOT_GRE=2–5
+|match_BOT_INT=0–2
+|match_BOT_PAL=2–1
+|match_BOT_RBB=1–2
+|match_BOT_SAN=0–0
+|match_BOT_SPA=1–0
+|match_BOT_SPO=0–1
+|match_BOT_VAS=2–3
+
+|match_CEA_CAP=0–2
+|match_CEA_ACG=1–2
+|match_CEA_CAM=2–2
+|match_CEA_BAH=2–0
+|match_CEA_BOT=2–1
+|match_CEA_COR=2–1
+|match_CEA_CFC=2–1
+|match_CEA_FLA=2–0
+|match_CEA_FLU=1–3
+|match_CEA_FOR=1–0
+|match_CEA_GOI=2–2
+|match_CEA_GRE=1–1
+|match_CEA_INT=0–2
+|match_CEA_PAL=2–1
+|match_CEA_RBB=1–2
+|match_CEA_SAN=0–1
+|match_CEA_SPA=1–1
+|match_CEA_SPO=0–0
+|match_CEA_VAS=0–3
+
+|match_COR_CAP=3–3
+|match_COR_ACG=0–0
+|match_COR_CAM=1–2
+|match_COR_BAH=3–2
+|match_COR_BOT=2–2
+|match_COR_CEA=2–1
+|match_COR_CFC=3–1
+|match_COR_FLA=1–5
+|match_COR_FLU=5–0
+|match_COR_FOR=1–1
+|match_COR_GOI=2–1
+|match_COR_GRE=0–0
+|match_COR_INT=1–0
+|match_COR_PAL=[[Paulista Derby|0–2]]
+|match_COR_RBB=0–2
+|match_COR_SAN=[[Clássico Alvinegro|1–1]]
+|match_COR_SPA=[[Clássico Majestoso|1–0]]
+|match_COR_SPO=3–0
+|match_COR_VAS=0–0
+
+|match_CFC_CAP=[[Atle-Tiba|0–0]]
+|match_CFC_ACG=1–0
+|match_CFC_CAM=0–1
+|match_CFC_BAH=1–2
+|match_CFC_BOT=1–2
+|match_CFC_CEA=0–2
+|match_CFC_COR=0–1
+|match_CFC_FLA=0–1
+|match_CFC_FLU=3–3
+|match_CFC_FOR=0–0
+|match_CFC_GOI=1–2
+|match_CFC_GRE=1–1
+|match_CFC_INT=0–1
+|match_CFC_PAL=1–0
+|match_CFC_RBB=0–0
+|match_CFC_SAN=1–2
+|match_CFC_SPA=1–1
+|match_CFC_SPO=1–0
+|match_CFC_VAS=1–0
+
+|match_FLA_CAP=3–1
+|match_FLA_ACG=1–1
+|match_FLA_CAM=0–1
+|match_FLA_BAH=4–3
+|match_FLA_BOT=1–1
+|match_FLA_CEA=0–2
+|match_FLA_COR=2–1
+|match_FLA_CFC=3–1
+|match_FLA_FLU=[[Fla–Flu|1–2]]
+|match_FLA_FOR=2–1
+|match_FLA_GOI=2–1
+|match_FLA_GRE=1–1
+|match_FLA_INT=2–1
+|match_FLA_PAL=2–0
+|match_FLA_RBB=1–1
+|match_FLA_SAN=4–1
+|match_FLA_SPA=1–4
+|match_FLA_SPO=3–0
+|match_FLA_VAS=[[Clássico dos Milhões|2–0]]
+
+|match_FLU_CAP=3–1
+|match_FLU_ACG=1–1
+|match_FLU_CAM=0–0
+|match_FLU_BAH=1–0
+|match_FLU_BOT=2–0
+|match_FLU_CEA=2–2
+|match_FLU_COR=2–1
+|match_FLU_CFC=4–0
+|match_FLU_FLA=[[Fla–Flu|1–2]]
+|match_FLU_FOR=2–0
+|match_FLU_GOI=3–0
+|match_FLU_GRE=0–1
+|match_FLU_INT=2–1
+|match_FLU_PAL=1–1
+|match_FLU_RBB=0–0
+|match_FLU_SAN=3–1
+|match_FLU_SPA=1–2
+|match_FLU_SPO=1–0
+|match_FLU_VAS=2–1
+
+|match_FOR_CAP=0–2
+|match_FOR_ACG=0–0
+|match_FOR_CAM=2–1
+|match_FOR_BAH=0–4
+|match_FOR_BOT=0–0
+|match_FOR_CEA=0–2
+|match_FOR_COR=0–0
+|match_FOR_CFC=3–1
+|match_FOR_FLA=0–0
+|match_FOR_FLU=0–1
+|match_FOR_GOI=1–1
+|match_FOR_GRE=0–0
+|match_FOR_INT=1–0
+|match_FOR_PAL=2–0
+|match_FOR_RBB=3–0
+|match_FOR_SAN=2–0
+|match_FOR_SPA=2–3
+|match_FOR_SPO=1–0
+|match_FOR_VAS=3–0
+
+|match_GOI_CAP=0–1
+|match_GOI_ACG=2–0
+|match_GOI_CAM=1–0
+|match_GOI_BAH=1–1
+|match_GOI_BOT=2–0
+|match_GOI_CEA=0–4
+|match_GOI_COR=1–2
+|match_GOI_CFC=3–3
+|match_GOI_FLA=0–3
+|match_GOI_FLU=2–4
+|match_GOI_FOR=1–3
+|match_GOI_GRE=0–0
+|match_GOI_INT=1–0
+|match_GOI_PAL=1–0
+|match_GOI_RBB=0–0
+|match_GOI_SAN=2–3
+|match_GOI_SPA=0–3
+|match_GOI_SPO=1–0
+|match_GOI_VAS=1–1
+
+|match_GRE_CAP=1–0
+|match_GRE_ACG=2–1
+|match_GRE_CAM=1–1
+|match_GRE_BAH=2–1
+|match_GRE_BOT=3–1
+|match_GRE_CEA=4–2
+|match_GRE_COR=0–0
+|match_GRE_CFC=2–1
+|match_GRE_FLA=2–4
+|match_GRE_FLU=1–0
+|match_GRE_FOR=1–1
+|match_GRE_GOI=2–1
+|match_GRE_INT=[[Grenal|1–1]]
+|match_GRE_PAL=1–1
+|match_GRE_RBB=2–1
+|match_GRE_SAN=3–3
+|match_GRE_SPA=1–2
+|match_GRE_SPO=1–2
+|match_GRE_VAS=4–0
+
+|match_INT_CAP=2–1
+|match_INT_ACG=3–0
+|match_INT_CAM=1–0
+|match_INT_BAH=2–2
+|match_INT_BOT=2–1
+|match_INT_CEA=2–0
+|match_INT_COR=0–0
+|match_INT_CFC=2–2
+|match_INT_FLA=2–2
+|match_INT_FLU=1–2
+|match_INT_FOR=4–2
+|match_INT_GOI=1–0
+|match_INT_GRE=[[Grenal|2–1]]
+|match_INT_PAL=2–0
+|match_INT_RBB=2–1
+|match_INT_SAN=2–0
+|match_INT_SPA=1–1
+|match_INT_SPO=1–2
+|match_INT_VAS=2–0
+
+|match_PAL_CAP=3–0
+|match_PAL_ACG=1–1
+|match_PAL_CAM=3–0
+|match_PAL_BAH=3–0
+|match_PAL_BOT=1–1
+|match_PAL_CEA=2–1
+|match_PAL_COR=[[Paulista Derby|4–0]]
+|match_PAL_CFC=1–3
+|match_PAL_FLA=1–1
+|match_PAL_FLU=2–0
+|match_PAL_FOR=3–0
+|match_PAL_GOI=1–1
+|match_PAL_GRE=1–1
+|match_PAL_INT=1–1
+|match_PAL_RBB=1–0
+|match_PAL_SAN=[[Clássico da Saudade|2–1]]
+|match_PAL_SPA=[[Choque-Rei|0–2]]
+|match_PAL_SPO=2–2
+|match_PAL_VAS=1–1
+
+|match_RBB_CAP=0–1
+|match_RBB_ACG=2–0
+|match_RBB_CAM=2–2
+|match_RBB_BAH=4–0
+|match_RBB_BOT=1–1
+|match_RBB_CEA=4–2
+|match_RBB_COR=0–0
+|match_RBB_CFC=1–2
+|match_RBB_FLA=1–1
+|match_RBB_FLU=2–1
+|match_RBB_FOR=2–1
+|match_RBB_GOI=2–0
+|match_RBB_GRE=1–0
+|match_RBB_INT=0–2
+|match_RBB_PAL=1–2
+|match_RBB_SAN=1–1
+|match_RBB_SPA=4–2
+|match_RBB_SPO=2–0
+|match_RBB_VAS=4–1
+
+|match_SAN_CAP=3–1
+|match_SAN_ACG=0–1
+|match_SAN_CAM=3–1
+|match_SAN_BAH=3–1
+|match_SAN_BOT=2–1
+|match_SAN_CEA=1–1
+|match_SAN_COR=[[Clássico Alvinegro|1–0]]
+|match_SAN_CFC=2–0
+|match_SAN_FLA=0–1
+|match_SAN_FLU=1–1
+|match_SAN_FOR=1–1
+|match_SAN_GOI=3–4
+|match_SAN_GRE=2–1
+|match_SAN_INT=2–0
+|match_SAN_PAL=[[Clássico da Saudade|2–2]]
+|match_SAN_RBB=1–1
+|match_SAN_SPA=[[San-São|2–2]]
+|match_SAN_SPO=4–2
+|match_SAN_VAS=2–2
+
+|match_SPA_CAP=1–0
+|match_SPA_ACG=3–0
+|match_SPA_CAM=3–0
+|match_SPA_BAH=1–1
+|match_SPA_BOT=4–0
+|match_SPA_CEA=1–1
+|match_SPA_COR=[[Clássico Majestoso|2–1]]
+|match_SPA_CFC=1–1
+|match_SPA_FLA=2–1
+|match_SPA_FLU=3–1
+|match_SPA_FOR=1–0
+|match_SPA_GOI=2–1
+|match_SPA_GRE=0–0
+|match_SPA_INT=1–5
+|match_SPA_PAL=[[Choque-Rei|1–1]]
+|match_SPA_RBB=1–1
+|match_SPA_SAN=[[San-São|0–1]]
+|match_SPA_SPO=1–0
+|match_SPA_VAS=1–1
+
+|match_SPO_CAP=1–0
+|match_SPO_ACG=0–1
+|match_SPO_CAM=2–3
+|match_SPO_BAH=2–0
+|match_SPO_BOT=1–2
+|match_SPO_CEA=3–2
+|match_SPO_COR=1–0
+|match_SPO_CFC=1–0
+|match_SPO_FLA=0–3
+|match_SPO_FLU=1–0
+|match_SPO_FOR=1–0
+|match_SPO_GOI=2–1
+|match_SPO_GRE=1–1
+|match_SPO_INT=3–5
+|match_SPO_PAL=0–1
+|match_SPO_RBB=0–0
+|match_SPO_SAN=0–1
+|match_SPO_SPA=0–1
+|match_SPO_VAS=0–2
+
+|match_VAS_CAP=1–0
+|match_VAS_ACG=1–2
+|match_VAS_CAM=3–2
+|match_VAS_BAH=0–0
+|match_VAS_BOT=3–0
+|match_VAS_CEA=1–4
+|match_VAS_COR=1–2
+|match_VAS_CFC=0–1
+|match_VAS_FLA=[[Clássico dos Milhões|1–2]]
+|match_VAS_FLU=1–1
+|match_VAS_FOR=0–0
+|match_VAS_GOI=3–2
+|match_VAS_GRE=0–0
+|match_VAS_INT=0–2
+|match_VAS_PAL=0–1
+|match_VAS_RBB=1–1
+|match_VAS_SAN=1–0
+|match_VAS_SPA=2–1
+|match_VAS_SPO=2–0
+}}
+
+==Season statistics==
+===Top scorers===
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Goals
+|-
+|rowspan="2"|1
+| align="left" |{{flagicon|BRA}} [[Claudinho (footballer, born 1997)|Claudinho]]
+| align="left" |[[Red Bull Bragantino]]
+|rowspan="2"|'''18'''
+|-
+| align="left" |{{flagicon|BRA}} [[Luciano da Rocha Neves|Luciano]]
+| align="left" |[[São Paulo FC|São Paulo]]
+|-
+|rowspan="2"|3
+| align="left" |{{flagicon|BRA}} [[Thiago Galhardo]]
+| align="left" |[[Sport Club Internacional|Internacional]]
+|rowspan="2"|'''17'''
+|-
+| align="left" |{{flagicon|BRA}} [[Marinho (footballer, born 1990)|Marinho]]
+| align="left" |[[Santos FC|Santos]]
+|-
+|rowspan="2"|5
+| align="left" |{{flagicon|BRA}} [[Gabriel Barbosa]]
+| align="left" |[[Clube de Regatas do Flamengo|Flamengo]]
+|rowspan="2"|'''14'''
+|-
+| align="left" |{{flagicon|ARG}} [[Germán Cano]]
+| align="left" |[[CR Vasco da Gama|Vasco da Gama]]
+|-
+|rowspan="3"|7
+| align="left" |{{flagicon|BRA}} [[Diego Souza (footballer, born 1985)|Diego Souza]]
+| align="left" |[[Grêmio Foot-Ball Porto Alegrense|Grêmio]]
+|rowspan="3"|'''13'''
+|-
+| align="left" |{{flagicon|BRA}} [[Pedro (footballer, born 1997)|Pedro]]
+| align="left" |[[Clube de Regatas do Flamengo|Flamengo]]
+|-
+| align="left" |{{flagicon|BRA}} [[Vinícius Goes|Vina]]
+| align="left" |[[Ceará Sporting Club|Ceará]]
+|-
+|rowspan="3"|10
+| align="left" |{{flagicon|BRA}} [[Brenner (footballer, born 2000)|Brenner]]
+| align="left" |[[São Paulo FC|São Paulo]]
+|rowspan="3"|'''11'''
+|-
+| align="left" |{{flagicon|BRA}} [[Renato Kayzer]]
+| align="left" |[[Atlético Clube Goianiense|Atlético Goianiense]] / [[Club Athletico Paranaense|Athletico Paranaense]]
+|-
+| align="left" |{{flagicon|BRA}} [[Raphael Veiga]]
+| align="left" |[[Sociedade Esportiva Palmeiras|Palmeiras]]
+|}
+<small>Source: [https://www.soccerway.com/brazil/serie-a-2020/standings/ Soccerway]</small>
+
+===Assists===
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Assists
+|-
+|rowspan="3"|1
+| align="left" |{{flagicon|URU}} [[Giorgian De Arrascaeta]]
+| align="left" |[[Clube de Regatas do Flamengo|Flamengo]]
+|rowspan="3"|'''9'''
+|-
+| align="left" |{{flagicon|BRA}} [[Keno (footballer)|Keno]]
+| align="left" |[[Clube Atlético Mineiro|Atlético Mineiro]]
+|-
+| align="left" |{{flagicon|BRA}} [[Vinícius Goes|Vina]]
+| align="left" |[[Ceará Sporting Club|Ceará]]
+|-
+|4
+| align="left" |{{flagicon|BRA}} [[Ytalo]]
+| align="left" |[[Red Bull Bragantino]]
+|'''8'''
+|-
+|rowspan="3"|5
+| align="left" |{{flagicon|BRA}} [[Bruno Henrique Pinto|Bruno Henrique]]
+| align="left" |[[Clube de Regatas do Flamengo|Flamengo]]
+|rowspan="3"|'''7'''
+|-
+| align="left" |{{flagicon|BRA}} [[Egídio Pereira Júnior|Egídio]]
+| align="left" |[[Fluminense FC|Fluminense]]
+|-
+| align="left" |{{flagicon|BRA}} [[Marinho (footballer, born 1990)|Marinho]]
+| align="left" |[[Santos FC|Santos]]
+|-
+|rowspan="7"|8
+| align="left" |{{flagicon|BRA}} [[Guilherme Arana]]
+| align="left" |[[Clube Atlético Mineiro|Atlético Mineiro]]
+|rowspan="7"|'''6'''
+|-
+| align="left" |{{flagicon|BRA}} [[Claudinho (footballer, born 1997)|Claudinho]]
+| align="left" |[[Red Bull Bragantino]]
+|-
+| align="left" |{{flagicon|BRA}} [[Éverton Ribeiro]]
+| align="left" |[[Clube de Regatas do Flamengo|Flamengo]]
+|-
+| align="left" |{{flagicon|BRA}} [[Gabriel Menino]]
+| align="left" |[[Sociedade Esportiva Palmeiras|Palmeiras]]
+|-
+| align="left" |{{flagicon|BRA}} [[Léo Chú]]
+| align="left" |[[Ceará Sporting Club|Ceará]]
+|-
+| align="left" |{{flagicon|BRA}} [[Reinaldo Manoel da Silva|Reinaldo]]
+| align="left" |[[São Paulo FC|São Paulo]]
+|-
+| align="left" |{{flagicon|VEN|football}} [[Jefferson Savarino]]
+| align="left" |[[Clube Atlético Mineiro|Atlético Mineiro]]
+|}
+<small>Source: [https://www.soccerway.com/brazil/serie-a-2020/standings/ Soccerway]</small>
+
+===Clean sheets===
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Clean<br />sheets
+|-
+|1
+| align="left" |{{flagicon|BRA}} [[Marcelo Lomba]]
+| align="left" |[[Sport Club Internacional|Internacional]]
+|'''15'''
+|-
+|rowspan="2"|2
+| align="left" |{{flagicon|BRA}} [[Felipe Alves Raymundo|Felipe Alves]]
+| align="left" |[[Fortaleza Esporte Clube|Fortaleza]]
+|rowspan="2"|'''12'''
+|-
+| align="left" |{{flagicon|BRA}} [[Aderbar Melo dos Santos Neto|Santos]]
+| align="left" |[[Club Athletico Paranaense|Athletico Paranaense]]
+|-
+|rowspan="3"|4
+| align="left" |{{flagicon|BRA}} [[Cássio Ramos|Cássio]]
+| align="left" |[[Sport Club Corinthians Paulista|Corinthians]]
+|rowspan="3"|'''11'''
+|-
+| align="left" |{{flagicon|BRA}} [[Fernando Miguel (footballer, born 1985)|Fernando Miguel]]
+| align="left" |[[CR Vasco da Gama|Vasco da Gama]]
+|-
+| align="left" |{{flagicon|BRA}} [[Weverton Pereira da Silva|Weverton]]
+| align="left" |[[Sociedade Esportiva Palmeiras|Palmeiras]]
+|-
+|rowspan="3"|7
+| align="left" |{{flagicon|BRA}} [[Cleiton Schwengber|Cleiton]]
+| align="left" |[[Red Bull Bragantino]]
+|rowspan="3"|'''10'''
+|-
+| align="left" |{{flagicon|BRA}} [[Luan Polli]]
+| align="left" |[[Sport Club do Recife|Sport]]
+|-
+| align="left" |{{flagicon|BRA}} [[Tiago Volpi]]
+| align="left" |[[São Paulo FC|São Paulo]]
+|-
+|rowspan="2"|10
+| align="left" |{{flagicon|BRA}} [[Everson (footballer, born 1990)|Everson]]
+| align="left" |[[Santos FC|Santos]] / [[Clube Atlético Mineiro|Atlético Mineiro]]
+|rowspan="2"|'''9'''
+|-
+| align="left" |{{flagicon|BRA}} [[Jean Paulo Fernandes Filho|Jean]]
+| align="left" |[[Atlético Clube Goianiense|Atlético Goianiense]]
+|}
+<small>Source: [https://fbref.com/en/comps/24/10072/keepers/2020-Serie-A-Stats FBref.com]</small>
+
+==Awards==
+===Monthly awards===
+{| class="wikitable"
+|-
+!rowspan="2"|Month
+!colspan="2"|Player of the month
+!rowspan="2"|Ref.
+|-
+!Player
+!Club
+|-
+|August
+|{{flagicon|BRA}} [[Thiago Galhardo]]
+|[[Sport Club Internacional|Internacional]]
+|<ref>{{cite web |title=Thiago Galhardo, do Internacional, é eleito o Jogador do Mês de agosto no Brasileirão Assaí |url=https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/thiago-galhardo-e-eleito-o-jogador-do-mes-de-agosto-brasileirao-assai |publisher=CBF |language=pt-BR |date=7 September 2020 |access-date=11 February 2021}}</ref>
+|-
+|September
+|{{flagicon|BRA}} [[Marinho (footballer, born 1990)|Marinho]]
+|[[Santos FC|Santos]]
+|<ref>{{cite web |title=Marinho, do Santos, é eleito o Jogador do Mês de setembro no Brasileirão Assaí |url=https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/marinho-do-santos-e-eleito-o-jogador-do-mes-de-setembro-no-brasileir |publisher=CBF |language=pt-BR |date=9 October 2020 |access-date=11 February 2021}}</ref>
+|-
+|October
+|{{flagicon|BRA}} [[Pedro (footballer, born 1997)|Pedro]]
+|[[Clube de Regatas do Flamengo|Flamengo]]
+|<ref>{{cite web |title=Brasileirão Assaí: Pedro, do Flamengo, é o Jogador do Mês de outubro |url=https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/brasileirao-assai-pedro-do-flamengo-e-o-jogador-do-mes-de-outubro |publisher=CBF |language=pt-BR |date=1 November 2020 |access-date=11 February 2021}}</ref>
+|-
+|November
+|{{flagicon|BRA}} [[Luciano da Rocha Neves|Luciano]]
+|[[São Paulo FC|São Paulo]]
+|<ref>{{cite web |title=Luciano, do São Paulo, é o Jogador do Mês de novembro do Brasileirão Assaí |url=https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/luciano-do-sao-paulo-e-o-jogador-do-mes-de-novembro-do-brasileirao |publisher=CBF |language=pt-BR | date=6 December 2020 |access-date=10 December 2020}}</ref>
+|-
+|December
+|{{flagicon|BRA}} [[Brenner (footballer, born 2000)|Brenner]]
+|[[São Paulo FC|São Paulo]]
+|<ref>{{cite web |title=Brenner, do São Paulo, é o Jogador do Mês de dezembro do Brasileirão Assaí |url=https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/brenner-do-sao-paulo-e-o-jogador-do-mes-dezembro-brasileirao-assai |publisher=CBF |language=pt-BR | date=10 January 2021 |access-date=11 February 2021}}</ref>
+|-
+|January
+|{{flagicon|BRA}} [[Claudinho (footballer, born 1997)|Claudinho]]
+|[[Red Bull Bragantino]]
+|<ref>{{cite web |title=Claudinho é eleito o Jogador do Mês de janeiro do Brasileirão Assaí |url=https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/claudinho-e-eleito-o-jogador-do-mes-de-janeiro-do-brasileirao-assai |publisher=CBF |language=pt-BR | date=6 February 2021 |access-date=11 February 2021}}</ref>
+|-
+|February
+|{{flagicon|BRA}} [[Gabriel Barbosa]]
+|[[Clube de Regatas do Flamengo|Flamengo]]
+|<ref>{{cite web |title=Gabriel Barbosa é eleito o Jogador do Mês de fevereiro do Brasileirão Assaí jogador do mês |url=https://www.instagram.com/p/CMQMVvQHY8V/ |archive-url=https://ghostarchive.org/iarchive/s/instagram/CMQMVvQHY8V |archive-date=2021-12-26 |url-access=registration|publisher=CBF |language=pt-BR | date=10 March 2021 |access-date=10 March 2021}}{{cbignore}}</ref>
+|-
+|}
+
+===Annual awards===
+{| class="wikitable"
+|-
+! Award
+! Winner
+! Club
+|-
+| [[Prêmio Craque do Brasileirão]] Best Coach
+| {{flagicon|BRA}} [[Abel Braga]]
+| Internacional
+|-
+| [[Bola de Ouro|Bola de Prata]] Best Coach
+| {{flagicon|BRA}} [[Rogério Ceni]]
+| Flamengo
+|-
+| [[Prêmio Craque do Brasileirão#Best Newcomer|Prêmio Craque do Brasileirão]] Best Newcomer
+| {{flagicon|BRA}} [[Claudinho (footballer, born 1997)|Claudinho]]
+| Red Bull Bragantino
+|-
+| [[Bola de Ouro|Bola de Prata]] Best Newcomer
+| {{flagicon|BRA}} [[Claudinho (footballer, born 1997)|Claudinho]]
+| Red Bull Bragantino
+|-
+| [[Prêmio Craque do Brasileirão#Player of the Year ("Craque do Brasileirão")|Prêmio Craque do Brasileirão]] Best Player
+| {{flagicon|BRA}} [[Claudinho (footballer, born 1997)|Claudinho]]
+| Red Bull Bragantino
+|-
+| [[Bola de Ouro#2019|Bola de Ouro]] Best Player
+| {{flagicon|BRA}} [[Claudinho (footballer, born 1997)|Claudinho]]
+| Red Bull Bragantino
+|-
+| [[Prêmio Craque do Brasileirão#Most Beautiful Goal|Prêmio Craque do Brasileirão]] Goal of the Season
+| {{flagicon|BRA}} [[Éverton Ribeiro]]
+| Flamengo
+|}
+
+{| class="wikitable" style="text-align:center"
+|-
+! colspan="13" | [[Prêmio Craque do Brasileirão#Team of the Year|Série A Team of the Year]]<ref>{{cite web |url=https://globoesporte.globo.com/futebol/brasileirao-serie-a/noticia/premio-brasileirao-2020-confira-os-eleitos-para-a-selecao-do-campeonato-nesta-temporada.ghtml |title=Prêmio Brasileirão 2020: confira os eleitos para a seleção do campeonato nesta temporada |publisher=Globo |language=pt |date=26 February 2021 |access-date=27 February 2021}}</ref>
+|-
+|'''Goalkeeper'''
+| colspan="12" | {{flagicon|BRA}} [[Weverton Pereira da Silva|Weverton]] (Palmeiras)
+|-
+|'''Defence'''
+| colspan="3" | {{flagicon|BRA}} [[Fagner Conserva Lemos|Fagner]] (Corinthians)
+| colspan="3" | {{flagicon|PAR}} [[Gustavo Gómez]] (Palmeiras)
+| colspan="3" | {{flagicon|ARG}} [[Víctor Cuesta]] (Internacional)
+| colspan="3" | {{flagicon|BRA}} [[Guilherme Arana]] (Atlético Mineiro)
+|-
+|'''Midfield'''
+| colspan="3" | {{flagicon|BRA}} [[Vinícius Goes|Vina]] (Ceará)
+| colspan="3" | {{flagicon|BRA}} [[Edenílson]] (Internacional)
+| colspan="3" | {{flagicon|BRA}} [[Gerson (footballer, born 1997)|Gerson]] (Flamengo)
+| colspan="3" | {{flagicon|BRA}} [[Claudinho (footballer, born 1997)|Claudinho]] (Red Bull Bragantino)
+|-
+|'''Attack'''
+| colspan="6" | {{flagicon|BRA}} [[Gabriel Barbosa]] (Flamengo)
+| colspan="6" | {{flagicon|BRA}} [[Marinho (footballer, born 1990)|Marinho]] (Santos)
+|}
+
+== References ==
+{{Reflist}}
+
+{{Campeonato Brasileiro Série A}}
+{{2020 in Brazilian football}}
+{{2020 in South American football (CONMEBOL)}}
+{{2021 in South American football (CONMEBOL)}}
+
+{{DEFAULTSORT:2020 Campeonato Brasileiro Serie A}}
+[[Category:2020 in Brazilian football]]
+[[Category:2021 in Brazilian football]]
+[[Category:2020 in South American football leagues|Brazil]]
+[[Category:Campeonato Brasileiro Série A seasons]]
+[[Category:Association football events postponed due to the COVID-19 pandemic|Campeonato Brasileiro Série A]]

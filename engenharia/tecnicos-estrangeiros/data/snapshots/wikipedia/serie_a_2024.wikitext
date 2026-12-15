@@ -1,0 +1,2099 @@
+{{short description|Football league}}
+{{Infobox football league season
+| image = 
+| competition = [[Campeonato Brasileiro Série A]]
+| season = [[2024 in Brazilian football|2024]]
+| dates = 13 April – 8 December 2024
+| num_teams = 20
+| winners = [[Botafogo de Futebol e Regatas|Botafogo]] (3rd title)
+| continentalcup1 = [[2025 Copa Libertadores|Copa Libertadores]]
+| continentalcup1 qualifiers = {{nowrap|Botafogo (via [[2024 Copa Libertadores|Copa Libertadores]])}}<br/>[[SE Palmeiras|Palmeiras]]<br/>[[CR Flamengo|Flamengo]] (via [[2024 Copa do Brasil|Copa do Brasil]])<br/>[[Fortaleza Esporte Clube|Fortaleza]]<br/>[[SC Internacional|Internacional]]<br/>[[São Paulo FC|São Paulo]]<br/>[[Sport Club Corinthians Paulista|Corinthians]]<br/>[[Esporte Clube Bahia|Bahia]]
+| continentalcup2 = [[2025 Copa Sudamericana|Copa Sudamericana]]
+| continentalcup2 qualifiers = [[Cruzeiro Esporte Clube|Cruzeiro]]<br/>[[CR Vasco da Gama|Vasco da Gama]]<br/>[[Esporte Clube Vitória|Vitória]]<br/>[[Clube Atlético Mineiro|Atlético Mineiro]]<br/>[[Fluminense FC|Fluminense]]<br/>[[Grêmio FBPA|Grêmio]]
+| relegated = [[Club Athletico Paranaense|Athletico Paranaense]]<br/>[[Criciúma Esporte Clube|Criciúma]]<br/>[[Atlético Clube Goianiense|Atlético Goianiense]]<br/>[[Cuiabá Esporte Clube|Cuiabá]]
+| matches = 380
+| total goals = 929
+| league topscorer = [[Yuri Alberto]]<br/>[[Alerrandro]]<br/>(15 goals each)
+| biggest home win = Cuiabá 5–0 Fortaleza<br/>(16 June)<br/>Palmeiras 5–0 Cuiabá<br/>(24 August)<br/>Palmeiras 5–0 Criciúma<br/>(15 September)
+| biggest away win = Vasco da Gama 1–6 Flamengo<br/>(2 June)
+| highest scoring = Juventude 3–5 Palmeiras<br/>(20 October)
+| longest wins = <!--n games<br/>Team-->
+| longest unbeaten = <!--n games<br/>Team-->
+| longest winless = <!--n games<br/>Team-->
+| longest losses = <!--n games<br/>Team-->
+| highest attendance = 
+| lowest attendance = 
+| average attendance = 24,384<ref>https://www.worldfootball.net/competition/co112/brazil-serie-a/se66971/2024/attendance/</ref>
+| prevseason = [[2023 Campeonato Brasileiro Série A|2023]]
+| nextseason = [[2025 Campeonato Brasileiro Série A|2025]]
+}}
+
+The '''2024 Campeonato Brasileiro Série A''' (officially the '''Brasileirão Betano 2024''' for sponsorship reasons)<ref>{{cite web|url=https://ge.globo.com/negocios-do-esporte/noticia/2024/04/05/casa-de-aposta-chega-a-acordo-com-a-cbf-para-compra-de-naming-rights-do-brasileirao-2024.ghtml |title=Casa de aposta chega a acordo com a CBF para compra de naming rights do Brasileirão 2024 |publisher=Globo |language=pt |date=5 April 2024}}</ref> was the 68th season of the [[Campeonato Brasileiro Série A]], the top level of professional football in Brazil, and the 22nd edition in a double round-robin since its establishment in 2003. The competition began on 13 April and ended on 8 December 2024.<ref>{{cite web|url=https://www.cbf.com.br/futebol-brasileiro/noticias/index/campeonato-brasileiro-2024-tera-pela-primeira-vez-jogo-de-abertura |title=Campeonato Brasileiro 2024 terá pela primeira vez jogo de abertura |publisher=CBF |language=pt |date=31 October 2023}}</ref>
+
+The top six teams as well as the [[2024 Copa do Brasil]] champions qualified for the [[2025 Copa Libertadores|Copa Libertadores]]. Meanwhile, the next six best-placed teams not qualified for Copa Libertadores qualified for the [[2025 Copa Sudamericana|Copa Sudamericana]], and the last four were relegated to [[Campeonato Brasileiro Série B|Série B]] for 2025.
+
+In this tournament, [[Botafogo de Futebol e Regatas|Botafogo]] won their third Brazilian championship and first since [[1995 Campeonato Brasileiro Série A|1995]], clinching the title after defeating [[São Paulo FC|São Paulo]] 2–1 on the final day of the season.<ref>{{cite web|url=https://www.uol.com.br/esporte/futebol/ultimas-noticias/2024/12/08/botafogo-campeao-brasileirao-2024.htm |title=É tri! Botafogo vence o São Paulo e conquista o Brasileirão após 29 anos |trans-title=It's three-time! Botafogo beat São Paulo and claim the ''Brasileirão'' after 29 years |publisher=[[Universo Online|UOL]] |language=pt-br |date=8 December 2024 |access-date=8 December 2024}}</ref> [[SE Palmeiras|Palmeiras]] were the defending champions.
+
+==Teams==
+Twenty teams competed in the league: the top 16 teams from the previous season and four teams promoted from the [[2023 Campeonato Brasileiro Série B|Série B]].
+
+[[Esporte Clube Vitória|Vitória]] became the first club to be promoted on 12 November 2023 after a 2–1 win against [[Novorizontino]].<ref>{{cite web|url=https://ge.globo.com/sp/tem-esporte/futebol/brasileirao-serie-b/jogo/12-11-2023/novorizontino-vitoria.ghtml |title=Vitória marca nos acréscimos, ganha e sobe para a Série A do Brasileiro |publisher=Globo |language=pt |date=12 November 2023}}</ref> [[Criciúma Esporte Clube|Criciúma]] were promoted on 18 November 2023,<ref>{{cite web|url=https://ge.globo.com/sc/futebol/brasileirao-serie-b/jogo/18-11-2023/criciuma-botafogo-sp.ghtml |title=Mais um na Série A! Criciúma vence o Botafogo-SP e carimba o acesso |publisher=Globo |language=pt |date=18 November 2023}}</ref> and [[Esporte Clube Juventude|Juventude]] and [[Atlético Clube Goianiense|Atlético Goianiense]] were promoted on 25 November 2023.<ref>{{cite web|url=https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/juventude-garante-acesso-a-serie-a-de-2024 |title=Juventude garante acesso à Série A |publisher=CBF |language=pt |date=25 November 2023}}</ref><ref>{{cite web|url=https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/atletico-go-esta-de-volta-a-serie-a-do-brasileirao |title=Atlético-GO vai disputar a Série A do Brasileirão de 2024 |publisher=CBF |language=pt |date=25 November 2023}}</ref>
+
+{{Location map+ |Brazil |width=500|float=right |caption=Location of teams in '''2024 Série A''' |places=
+{{location map~ |Brazil |lat=-25.4482067 |long=-49.2791753 |label=<div style="font-size:80%;position:relative;left:1px;top:1px">'''{{nowrap|[[Club Athletico Paranaense|Athletico Paranaense]]}}'''</div> |position=left|mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-16.670151 |long=-49.284244 |label=<div style="font-size:80%;position:relative;left:0px;top:0px">{{nowrap|'''[[Atlético Clube Goianiense|Atlético Goianiense]]'''}}</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-19.930161 |long=-44.015653 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''{{nowrap|[[Clube Atlético Mineiro|Atlético Mineiro]]}}'''</div> |position=left|mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-12.9789022 |long=-38.5063587 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Esporte Clube Bahia|Bahia]]'''</div> |position=left|mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-28.6845169 |long=-49.3676877 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Criciúma Esporte Clube|Criciúma]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-19.865907 |long=-43.971069 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Cruzeiro Esporte Clube|Cruzeiro]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-15.6040194 |long=-56.1216245 |label=<div style="font-size:80%;position:relative;left:1px;top:1px">'''[[Cuiabá Esporte Clube|Cuiabá]]'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-3.807278 |long=-38.5246218 |label=<div style="font-size:80%;position:relative;left:2px;top:1px">'''[[Fortaleza Esporte Clube|Fortaleza]]'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-29.9739843 |long=-51.1970725 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Grêmio FBPA|Grêmio]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-30.0654803 |long=-51.2380358 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[SC Internacional|Internacional]]'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-29.162314 |long=-51.176265 |label=<div style="font-size:80%;position:relative;left:0px;top:0px">'''[[Esporte Clube Juventude|Juventude]]'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-22.9654139 |long=-46.5369361 |label=<div style="font-size:80%;position:relative;left:3px;top:-5px">'''{{nowrap|[[Red Bull Bragantino]]}}'''</div> |position=left |mark=Arrows 12x12 se.svg}}
+{{location map~ |Brazil |lat=-12.9196328 |long=-38.4289764 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Esporte Clube Vitória|Vitória]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+
+{{location map~ |Brazil |lat=-23.6815314 |long=-46.8755015 |label=<div style="font-size:80%;position:relative;left:1px;top:1px">'''[[2024 Campeonato Paulista|<span style="color:black !important">São Paulo</span>]]'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-22.9132525 |long=-43.7261847 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''{{nowrap|[[2024 Campeonato Carioca|<span style="color:black !important">Rio de Janeiro</span>]]}}'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+
+{{location map~ |Brazil |lat=4.0 |long=-74.25 |label={{nowrap|'''Rio de Janeiro teams:'''}}<br>[[Botafogo de Futebol e Regatas|Botafogo]]<br>[[Clube de Regatas do Flamengo|Flamengo]]<br>[[Fluminense FC|Fluminense]]<br>[[CR Vasco da Gama|Vasco da Gama]]<br>'''São Paulo teams:'''<br>[[Sport Club Corinthians Paulista|Corinthians]]<br>[[SE Palmeiras|Palmeiras]]<br>[[São Paulo FC|São Paulo]] |position=right |mark=TransparentPlaceholder.png |background = #F9F9F9 }}
+}}
+
+{{col-begin|width=auto}}
+{{col-break}}
+{| class="wikitable"
+|-
+! style="text-align:center;"|Pos.
+! width=300|Relegated from [[2023 Campeonato Brasileiro Série A|2023 Série A]]
+|- style="background: #FFBBBB;"
+|17th
+|'''[[Santos FC|Santos]]'''
+|- style="background: #FFBBBB;" 
+|18th
+|'''[[Goiás Esporte Clube|Goiás]]'''
+|- style="background: #FFBBBB;" 
+|19th
+|'''[[Coritiba Foot Ball Club|Coritiba]]'''
+|- style="background: #FFBBBB;" 
+|20th
+|'''[[América Futebol Clube (MG)|América Mineiro]]'''
+|}
+{{col-break}}
+{| class="wikitable"
+|-
+! style="text-align:center;"|Pos.
+! width=300|Promoted from [[2023 Campeonato Brasileiro Série B|2023 Série B]]
+|- style="background: #BBF3BB;" 
+|1st
+|'''[[Esporte Clube Vitória|Vitória]]'''
+|- style="background: #BBF3BB;" 
+|2nd
+|'''[[Esporte Clube Juventude|Juventude]]'''
+|- style="background: #BBF3BB;" 
+|3rd
+|'''[[Criciúma Esporte Clube|Criciúma]]'''
+|- style="background: #BBF3BB;" 
+|4th
+|'''[[Atlético Clube Goianiense|Atlético Goianiense]]'''
+|}
+{{col-end}}
+
+===Number of teams by state===
+{| class="wikitable" style="text-align:center"
+|-
+! {{Abbr|N.T.|Number of teams}}
+! [[States of Brazil|State]]
+! Team(s)
+|-
+|rowspan=2|4
+|align=left|{{flag|Rio de Janeiro}} || [[Botafogo de Futebol e Regatas|Botafogo]], [[CR Flamengo|Flamengo]], [[Fluminense FC|Fluminense]] and [[CR Vasco da Gama|Vasco da Gama]]
+|-
+|align=left|{{flag|São Paulo}} || [[Sport Club Corinthians Paulista|Corinthians]], [[SE Palmeiras|Palmeiras]], {{nowrap|[[Red Bull Bragantino]]}} and [[São Paulo FC|São Paulo]]
+|-
+|3
+|align=left|{{flag|Rio Grande do Sul}} || [[Grêmio FBPA|Grêmio]], [[SC Internacional|Internacional]] and [[Esporte Clube Juventude|Juventude]]
+|-
+|rowspan=2|2
+|align=left|{{flag|Bahia}} || [[Esporte Clube Bahia|Bahia]] and [[Esporte Clube Vitória|Vitória]]
+|-
+|align=left|{{flag|Minas Gerais}} || [[Clube Atlético Mineiro|Atlético Mineiro]] and [[Cruzeiro Esporte Clube|Cruzeiro]]
+|-
+|rowspan=5|1
+|align=left|{{flag|Ceará}} || [[Fortaleza Esporte Clube|Fortaleza]]
+|-
+|align=left|{{flag|Goiás}} || [[Atlético Clube Goianiense|Atlético Goianiense]]
+|-
+|align=left|{{flag|Mato Grosso}} || [[Cuiabá Esporte Clube|Cuiabá]]
+|-
+|align=left|{{flag|Paraná}} || [[Club Athletico Paranaense|Athletico Paranaense]]
+|-
+|align=left|{{flag|Santa Catarina}} || [[Criciúma Esporte Clube|Criciúma]]
+|}
+
+===Stadiums and locations===
+{| class="wikitable sortable" style="text-align: left;"
+|-
+! Team
+! Location
+! State
+! Stadium
+! Capacity
+|-
+|[[Club Athletico Paranaense|Athletico Paranaense]]
+|[[Curitiba]]
+|{{flag|Paraná}}
+|[[Arena da Baixada|Ligga Arena]]
+|align=center | 42,372
+|-
+|[[Atlético Clube Goianiense|Atlético Goianiense]]
+|[[Goiânia]]
+|{{flag|Goiás}}
+|[[Estádio Antônio Accioly|Antônio Accioly]]
+|align=center | 12,500
+|-
+|[[Clube Atlético Mineiro|Atlético Mineiro]]
+|[[Belo Horizonte]]
+|{{flag|Minas Gerais}}
+|[[Arena MRV]]
+|align=center | 46,000
+|-
+|[[Esporte Clube Bahia|Bahia]]
+|[[Salvador, Bahia|Salvador]]
+|{{flag|Bahia}}
+|[[Casa de Apostas Arena Fonte Nova]]
+|align=center | 50,000
+|-
+|[[Botafogo de Futebol e Regatas|Botafogo]]
+|[[Rio de Janeiro]]
+|{{flag|Rio de Janeiro}}
+|[[Estádio Olímpico Nilton Santos|Olímpico Nilton Santos]]
+|align=center | 46,931
+|-
+|[[Sport Club Corinthians Paulista|Corinthians]]
+|[[São Paulo]]
+|{{flag|São Paulo}}
+|[[Arena Corinthians|Neo Química Arena]]
+|align=center | 48,000
+|-
+|[[Criciúma Esporte Clube|Criciúma]]
+|[[Criciúma]]
+|{{flag|Santa Catarina}}
+|[[Estádio Heriberto Hülse|Heriberto Hülse]]
+|align=center | 19,300
+|-
+|[[Cruzeiro Esporte Clube|Cruzeiro]]
+|[[Belo Horizonte]]
+|{{flag|Minas Gerais}}
+|[[Mineirão]]
+|align=center | 61,846
+|-
+|[[Cuiabá Esporte Clube|Cuiabá]]
+|[[Cuiabá]]
+|{{flag|Mato Grosso}}
+|[[Arena Pantanal]]
+|align=center | 44,097
+|-
+|[[CR Flamengo|Flamengo]]
+| rowspan="2" |[[Rio de Janeiro]]
+| rowspan="2" |{{flag|Rio de Janeiro}}
+| rowspan="2" |[[Maracanã Stadium|Maracanã]]
+| rowspan="2" align="center" | 78,838
+|-
+|[[Fluminense FC|Fluminense]]
+|-
+|[[Fortaleza Esporte Clube|Fortaleza]]
+|[[Fortaleza]]
+|{{flag|Ceará}}
+|[[Castelão (Ceará)|Castelão]]
+|align=center | 63,903
+|-
+|[[Grêmio FBPA|Grêmio]]
+| rowspan="2" |[[Porto Alegre]]
+| rowspan="3" |{{flag|Rio Grande do Sul}}
+|[[Arena do Grêmio]]
+|align=center | 55,662
+|-
+|[[SC Internacional|Internacional]]
+|[[Estádio Beira-Rio|Beira-Rio]]
+|align=center | 50,128
+|-
+|[[Esporte Clube Juventude|Juventude]]
+|[[Caxias do Sul]]
+|[[Estádio Alfredo Jaconi|Alfredo Jaconi]]
+|align=center | 19,924
+|-
+|[[SE Palmeiras|Palmeiras]]
+|[[São Paulo]]
+| rowspan="3" |{{flag|São Paulo}}
+|[[Allianz Parque]] 
+|align=center | 43,713
+|-
+|[[Red Bull Bragantino]]
+|[[Bragança Paulista]]
+|[[Estádio Nabi Abi Chedid|Nabi Abi Chedid]]
+|align=center | 17,022
+|-
+|[[São Paulo FC|São Paulo]]
+|[[São Paulo]]
+|[[Estádio do Morumbi|MorumBIS]]
+|align=center | 67,428
+|-
+|[[CR Vasco da Gama|Vasco da Gama]]
+|[[Rio de Janeiro]]
+|{{flag|Rio de Janeiro}}
+|[[Estádio São Januário|São Januário]]
+|align=center | 21,880
+|-
+|[[Esporte Clube Vitória|Vitória]]
+|[[Salvador, Bahia|Salvador]]
+|{{flag|Bahia}}
+|[[Barradão]]
+|align=center | 30,793
+|}
+{{clear}}
+
+==Personnel and kits==
+{{commons|2024 Campeonato Brasileiro Série A kits}}
+{| class="wikitable sortable"
+|-
+! rowspan="1" |Team
+! rowspan="1" |Head coach
+! rowspan="1" |Captain
+! rowspan="1" |Kit manufacturer
+! rowspan="1" |Main sponsor
+! rowspan="1" |Other sponsors
+|-
+| Athletico Paranaense
+| {{flagicon|ARG}} [[Lucho González]]
+| {{flagicon|BRA}} [[Thiago Heleno]]
+| [[Umbro]]<ref>{{cite web | url= https://mantosdofutebol.com.br/2019/10/athletico-pr-anunciar-renovacao-umbro/ | title= Athletico-PR deve anunciar renovação com a Umbro | date= 17 October 2019 | access-date= 27 February 2020 | publisher= Mantos do Futebol |language=pt-BR}}</ref>
+| Esportes da Sorte
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Copacol
+* '''Back:''' Neodent, Banco Inter
+* '''Sleeves:''' ''None''
+* '''Shorts:''' ''None''
+* '''Socks:''' ''None''
+* '''Number:''' ''None''
+}}
+}}
+|-
+| Atlético Goianiense
+| {{flagicon|BRA}} [[Anderson Gomes (football manager)|Anderson Gomes]] (caretaker)
+| {{flagicon|BRA}} [[Ronaldo (footballer, born August 1996)|Ronaldo]]
+| Dragão Premium{{efn|name=CMK|Club manufactured kit}}
+| [[Blaze.com]]<ref>{{cite web|url=https://atleticogoianiense.com.br/blaze-bet-e-o-novo-patrocinador-master-do-dragao.html |title=Blaze.bet é o novo patrocinador master do Dragão |publisher=Atlético Clube Goianiense |language=pt-BR |date=5 January 2023}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Blaze.com
+* '''Back:''' [[Unimed (organization)|Unimed]]
+* '''Sleeves:''' Cristal Alimentos
+* '''Shorts:''' ''None''
+* '''Socks:''' ''None''
+* '''Number:''' ''None''
+}}
+}}
+|-
+| Atlético Mineiro
+| {{flagicon|BRA}} [[Lucas Gonçalves]] (caretaker)
+| {{flagicon|BRA}} [[Hulk (footballer)|Hulk]]
+| [[Adidas]]<ref>{{cite web | url= https://atletico.com.br/galo-e-adidas-anunciam-parceria/ | title= Galo e adidas anunciam parceria | date= 1 July 2022 | access-date= 15 July 2022 | publisher= Atlético Mineiro official website |language=pt-BR}}</ref>
+| Betano<ref>{{cite web | url= https://www.atletico.com.br/noticias/betano-e-a-nova-patrocinadora-master-do-atletico | title= BETANO é a nova patrocinadora máster do Atlético | date= 8 January 2021 | access-date= 20 August 2021 | publisher= Clube Atlético Mineiro | language= pt-BR | archive-url= https://web.archive.org/web/20210820144253/https://www.atletico.com.br/noticias/betano-e-a-nova-patrocinadora-master-do-atletico | archive-date= 20 August 2021 | url-status= dead}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' You Saúde, Multimarcas Consórcios, Vilma Alimentos
+* '''Back:''' [[Banco BMG|Galo BMG]], Supermercados BH
+* '''Sleeves:''' [[Gerdau]]
+* '''Shorts:''' Auto Truck, ABC da Construção
+* '''Socks:''' ''None''
+* '''Number:''' Mundiale
+}}
+}}
+|-
+| Bahia
+| {{flagicon|BRA}} [[Rogério Ceni]]
+| {{flagicon|BRA}} [[Éverton Ribeiro]]
+| Esquadrão{{efn|name=CMK}}
+| Esportes da Sorte<ref>{{cite web | url= https://ge.globo.com/ba/futebol/times/bahia/noticia/2023/01/10/bahia-acerta-contrato-de-tres-temporadas-com-novo-patrocinador-master.ghtml | title= Bahia acerta contrato de três temporadas com novo patrocinador master | date= 10 January 2023 | access-date= 10 January 2023 | publisher= ge.globo |language=pt-BR}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Dular Alimentos
+* '''Back:''' [[Unimed (organization)|Unimed]]
+* '''Sleeves:''' Canaã Alimentos
+* '''Shorts:''' ITS Brasil, [[Unimed (organization)|Unimed]], Faculdade Multivix
+* '''Socks:''' ''None''
+* '''Number:''' Acelen
+}}
+}}
+|-
+| Botafogo
+| {{flagicon|POR}} [[Artur Jorge (footballer, born 1972)|Artur Jorge]]
+| {{flagicon|BRA}} [[Marlon Freitas]]
+| [[Reebok]]<ref>{{cite web |url=https://www.botafogo.com.br/ler-noticia.php?cod=7226 |title=Botafogo + Reebok |date=10 April 2022 |publisher=Botafogo Site Oficial |language=pt-BR}}</ref>
+| [[Parimatch]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' ''None''
+* '''Sleeves:''' [[Centrum (multivitamin)|Centrum]]
+* '''Shorts:''' ''None''
+* '''Socks:''' LifeFit
+* '''Number:''' ''None''
+}}
+}}
+|-
+| Corinthians
+| {{flagicon|ARG}} [[Ramón Díaz]]
+| {{flagicon|BRA}} [[Fagner (footballer, born 1989)|Fagner]]
+| [[Nike, Inc.|Nike]]<ref>{{cite web | url= http://www.espn.com.br/blogs/varalespn/750060_corinthians-renova-com-a-nike-ate-2029-e-fatura-bolada-em-luvas | title= Corinthians renova com a Nike até 2029 e fatura 'bolada' em luvas | date= 13 December 2017 | access-date= 27 February 2020 | publisher= ESPN Brasil |language=pt-BR}}</ref>
+| Esportes da Sorte<ref>{{Cite web |title=Esportes da Sorte é o novo patrocinador máster do Corinthians |url=https://www.corinthians.com.br/noticias/esportes-da-sorte-e-o-novo-patrocinador-master-do-corinthians1 |date=25 July 2024 |access-date=16 August 2024 |website=corinthians.com.br |language=pt-br}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ALE Combustíveis, Foxlux
+* '''Back:''' EZZE Seguros
+* '''Sleeves:''' [[Banco BMG|Corinthians BMG]]
+* '''Shorts:''' UniCesumar
+* '''Socks:''' ''None''
+* '''Number:''' [[eFootball]]
+}}
+}}
+|-
+| Criciúma
+| {{flagicon|BRA}} [[Cláudio Tencati]]
+| {{flagicon|BRA}} [[Rodrigo (footballer, born 1987)|Rodrigo]]
+| Volt Sport
+| EstrelaBet
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Sicredi
+* '''Back:''' Rocha Alimentos, Cristalcopo
+* '''Sleeves:''' [[Universidade do Extremo Sul Catarinense]]
+* '''Shorts:''' EstrelaBet
+* '''Socks:''' ''None''
+* '''Number:''' [[Unimed (organization)|Unimed]]
+}}
+}}
+|-
+| Cruzeiro
+| {{flagicon|BRA}} [[Fernando Diniz]]
+| {{flagicon|ARG}} [[Lucas Romero]]
+| [[Adidas]]
+| [[Betfair]]<ref>{{cite web | url= https://ge.globo.com/futebol/times/cruzeiro/noticia/2023/01/28/cruzeiro-estreia-camisa-e-revela-novo-patrocinador-do-clube.ghtml | title= Com a presença de Ronaldo, Cruzeiro estreia camisa e revela novo patrocinador do clube | date= 28 January 2023 | access-date= 15 March 2023 | publisher= ge.globo |language=pt-BR}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Lavitan, BP Consórcio
+* '''Back:''' Vilma Alimentos, Supermercados BH
+* '''Sleeves:''' [[Surf (detergent)|Surf]]
+* '''Shorts:''' Faculdade Multivix
+* '''Socks:''' Kodilar Alimentos
+* '''Number:''' ''None''
+}}
+}}
+|-
+| Cuiabá
+| {{flagicon|BRA}} [[Bernardo Franco]]
+| {{flagicon|BRA}} [[Walter (footballer, born 1987)|Walter]]
+| [[Kappa (brand)|Kappa]]<ref>{{cite web|url=https://ge.globo.com/mt/futebol/times/cuiaba/noticia/2023/12/25/cuiaba-fecha-com-a-kappa-como-fornecedora-de-material-esportivo-a-partir-de-2024.ghtml|title=Cuiabá fecha com a Kappa como fornecedora de material esportivo a partir de 2024|trans-title=Cuiabá sign with Kappa as kit manufacturer starting from 2024|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=25 December 2023|accessdate=25 December 2023}}</ref>
+| Drebor
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Sicredi, Agro Amazônia
+* '''Back:''' Sicredi, [[Mato Grosso|Conheça Mato Grosso]]
+* '''Sleeves:''' ''None''
+* '''Shorts:''' [[Mato Grosso|Conheça Mato Grosso]]
+* '''Socks:''' ''None''
+* '''Number:''' ''None''
+}}
+}}
+|-
+| Flamengo
+| {{flagicon|BRA}} [[Filipe Luís]]
+| {{flagicon|BRA}} [[Gerson (footballer, born 1997)|Gerson]]
+| [[Adidas]]<ref>{{cite web | url= http://www.sambafoot.com/en/news/40523_flamengo_approve____150_million_adidas_kit_deal.html | title= Flamengo approve €150 million Adidas kit deal | date= 20 December 2012 | access-date= 27 February 2020 | publisher= sambafoot.com}}</ref>
+| PixBet<ref>{{Cite web |date=2024-02-01 |title=Pixbet é nova patrocinadora master do Flamengo - Flamengo |url=https://www.flamengo.com.br/noticias/institucional/pixbet-e-nova-patrocinadora-master-do-flamengo |access-date=2024-01-09 |website=www.flamengo.com.br |language=pt-br}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' [[Banco de Brasília]]
+* '''Back:''' [[Mercado Livre]], Assist Card
+* '''Sleeves:''' [[Kwai (app)|Kwai]]
+* '''Shorts:''' ABC da Construção
+* '''Socks:''' Zé Delivery
+* '''Number:''' ''None''
+}}
+}}
+|-
+| Fluminense
+| {{flagicon|BRA}} [[Mano Menezes]]
+| {{flagicon|BRA}} [[Thiago Silva]]
+| [[Umbro]]<ref>{{cite web | url= https://globoesporte.globo.com/futebol/times/fluminense/noticia/fluminense-anuncia-assinatura-de-contrato-com-a-umbro.ghtml | title= Fluminense anuncia assinatura de contrato com a Umbro por três anos | date= 12 December 2019 | access-date= 12 December 2019 | publisher= Globoesporte.com |language=pt-BR}}</ref>
+| Superbet<ref>{{Cite web |last=Esporte |first=Redação Máquina do |date=2024-04-01 |title=Superbet substituirá Betano como patrocinadora máster do Fluminense |url=https://maquinadoesporte.com.br/futebol/superbet-substituira-betano-como-patrocinadora-master-do-fluminense/ |access-date=2024-04-04 |website=Máquina do Esporte |language=pt-BR}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Leve Saúde, Frescatto, [[University of Vassouras|Univassouras]]
+* '''Back:''' [[Zé Delivery]]
+* '''Sleeves:''' Zinzane
+* '''Shorts:''' ABC da Construção
+* '''Socks:''' ''None''
+* '''Number:''' ''None''
+}}
+}}
+|-
+| Fortaleza
+| {{flagicon|ARG}} [[Juan Pablo Vojvoda]]
+| {{flagicon|BRA}} [[Tinga (footballer, born 1993)|Tinga]]
+| Volt Sport<ref>{{cite web |url=https://onefootball.com/fr/news/fortaleza-ec-vestira-volt-sport-em-2023-36663826 |title=Fortaleza EC vestirá Volt Sport em 2023 |trans-title=Fortaleza EC will wear Volt Sport in 2023 |date=25 January 2023 | access-date=29 January 2023 |publisher=Onefootball |language=pt-BR}}</ref>
+| Novibet<ref>{{cite web | url= https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2023/03/10/sem-valores-fortaleza-festeja-maior-patrocinio-da-historia-do-clube.ghtml | title= Fortaleza festeja maior patrocínio da história do clube; veja o valor | date= 10 March 2023 | access-date= 15 March 2023 | publisher= ge.globo |language=pt-BR}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Banco Inter, Zenir, Soccer Grass
+* '''Back:''' Brisanet, Soccer Grass, [[Unimed (organization)|Unimed Fortaleza]]
+* '''Sleeves:''' Novibet
+* '''Shorts:''' Novibet, Matrix Fitness, SP Combustíveis
+* '''Socks:''' ''None''
+* '''Number:''' Ftrade Brasil
+}}
+}}
+|-
+| Grêmio
+| {{flagicon|BRA}} [[Renato Gaúcho]]
+| {{flagicon|BRA}} [[Pedro Geromel]]
+| [[Umbro]]
+| [[Banrisul]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Esportes da Sorte
+* '''Back:''' [[Banrisul]], [[Unimed (organization)|Unimed]]
+* '''Sleeves:''' [[Banrisul|Vero Banrisul]]
+* '''Shorts:''' Esportes da Sorte
+* '''Socks:''' ''None''
+* '''Number:''' Marquespan
+}}
+}}
+|-
+| Internacional
+| {{flagicon|BRA}} [[Roger Machado (footballer)|Roger Machado]]
+| {{flagicon|BRA}} [[Alan Patrick (footballer, born 1991)|Alan Patrick]]
+| [[Adidas]]<ref>{{cite web | url= https://ge.globo.com/rs/futebol/times/internacional/noticia/inter-muda-formato-em-contrato-com-nova-fornecedora-veja-detalhes.ghtml | title= Inter muda formato em contrato com nova fornecedora; veja detalhes | date= 2 January 2020 | access-date= 10 December 2021 | publisher= ge |language=pt-BR}}</ref>
+|[[Banrisul]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' [[Banrisul]], EstrelaBet, [[Unimed (organization)|Unimed]]
+* '''Sleeves:''' [[Banrisul|Vero Banrisul]]
+* '''Shorts:''' ''None''
+* '''Socks:''' ''None''
+* '''Number:''' Marquespan
+}}
+}}
+|-
+| Juventude
+| {{flagicon|BRA}} [[Fábio Matias]]
+| {{flagicon|BRA}} [[Nenê (footballer, born 1981)|Nenê]]
+| 19treze{{efn|name=CMK}}
+| [[Stake.com]]<ref>{{Cite web |title=Esporte Clube Juventude - Site Oficial - Notícias |url=https://www.juventude.com.br/noticias/stake-e-a-nova-patrocinadora-master-do-esporte-clube-juventude |access-date=2024-01-09 |website=www.juventude.com.br |language=en}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Randon Corp
+* '''Back:''' RodOil, Humana Saúde
+* '''Sleeves:''' ''None''
+* '''Shorts:''' ''None''
+* '''Socks:''' ''None''
+* '''Number:''' ''None''
+}}
+}}
+|-
+| Palmeiras
+| {{flagicon|POR}} [[Abel Ferreira]]
+| {{flagicon|PAR}} [[Gustavo Gómez]]
+| [[Puma SE|Puma]]<ref>{{cite web | url= https://www.sportspro.com/news/palmeiras-puma-kit-deal/ | title= Palmeiras ink kit supply deal with Puma | date= 23 March 2018 | access-date= 27 February 2020 | publisher= SportsPro}}</ref>
+| Crefisa
+|{{collapsible list|{{smalldiv|
+* '''Front:''' [[Palmeiras|Avanti Palmeiras]], FAM Centro Universitário, Crefisa
+* '''Back:''' Crefisa, FAM Centro Universitário
+* '''Sleeves:''' Crefisa
+* '''Shorts:''' Crefisa
+* '''Socks:''' FAM Centro Universitário
+* '''Number:''' Crefisa
+}}
+}}
+|-
+| Red Bull Bragantino
+| {{flagicon|BRA}} [[Fernando Seabra]]
+| {{flagicon|BRA}} [[Cleiton (footballer, born 1997)|Cleiton]]
+| ''In-house{{efn|name=CMK}}''<ref>{{Cite web |title=Red Bull Bragantino lança uniforme autoral |url=https://www.poder360.com.br/poder-sportsmkt/red-bull-bragantino-lanca-uniforme-desenvolvido-de-forma-autoral/ |access-date=30 June 2024 |website=Poder360 |date=21 June 2024 |language=pt-br}}</ref>
+| [[Red Bull]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' [[Red Bull]], Asaas, [[Yanmar]]
+* '''Sleeves:''' Mrjack.bet
+* '''Shorts:''' ''None''
+* '''Socks:''' ''None''
+* '''Number:''' ''None''
+}}
+}}
+|-
+| São Paulo
+| {{flagicon|ARG}} [[Luis Zubeldía]]
+| {{flagicon|BRA}} [[Rafinha (footballer, born 1985)|Rafinha]]
+| [[New Balance]]<ref>{{cite web |last1=Costa |first1=Andre da Silva |title=São Paulo terá uniforme da New Balance a partir do Paulistão e jogará a Copinha com marca própria |url=https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-tera-uniforme-da-new-balance-a-partir-do-paulistao-e-jogara-a-copinha-com-marca-propria/ |website=Gazeta Esportiva |access-date=14 December 2023 |language=pt-BR |date=13 December 2023}}</ref>
+| Superbet<ref>{{Cite web |date=2023-12-19 |title=São Paulo fecha acordo com casa de apostas e receberá R$ 156 milhões em três anos |url=https://ge.globo.com/futebol/times/sao-paulo/noticia/2023/12/19/sao-paulo-fecha-acordo-com-casa-de-apostas-e-recebera-r-156-milhoes-em-tres-anos.ghtml |access-date=2024-04-04 |website=ge |language=pt-br}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Ademicon, Viva Sorte
+* '''Back:''' Superbet, Blue Plano de Saúde
+* '''Sleeves:''' ''None''
+* '''Shorts:''' ABC da Construção
+* '''Socks:''' ''None''
+* '''Number:''' [[eFootball]]
+}}
+}}
+|-
+| Vasco da Gama
+| {{flagicon|BRA}} [[Felipe (footballer, born 1977)|Felipe]] (caretaker)
+| {{flagicon|ARG}} [[Pablo Vegetti]]
+| [[Kappa (brand)|Kappa]]
+| [[Betfair]]<ref>{{Cite web |title=Vasco e Betfair fecham o maior patrocínio master da história do clube « Vasco da Gama |url=https://vasco.com.br/uncategorized/vasco-e-betfair-fecham-o-maior-patrocinio-master-da-historia-do-clube/ |access-date=2024-05-09 |language=pt-BR}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Viva Sorte
+* '''Back:''' [[Banco BMG|Vasco BMG]], [[Betfair]]
+* '''Sleeves:''' [[Zé Delivery]]
+* '''Shorts:''' Viva Sorte, Intermac Assistance
+* '''Socks:''' ''None''
+* '''Number:''' R10 Score
+}}
+}}
+|-
+| Vitória
+| {{flagicon|BRA}} [[Thiago Carpini]]
+| {{flagicon|BRA}} [[Wagner Leonardo]]
+| Volt Sport
+| Betsat<ref>{{cite web|url=https://ecvitoria.com/artigos/betsat--o-novo-patrocinador-mster-do-vitria-por-dois-anos/|title=Betsat é o novo patrocinador máter do Vitória por dois anos|trans-title=Betsat is Vitória´s new two-year sponsor|publisher=EC Vitória|language=pt-BR|date=11 January 2024|accessdate=11 January 2024}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Fatal Model, ITS Brasil, Acelen
+* '''Back:''' UniAgro
+* '''Sleeves:''' [[EC Vitória|Vitória Bank]]
+* '''Shorts:''' X-Pro Ice Zero e Whey, Acelen
+* '''Socks:''' UniBarter
+* '''Number:''' ''None''
+}}
+}}
+|}
+
+;Notes
+{{notelist}}
+
+===Coaching changes===
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing head coach
+!Manner of departure
+!Date of vacancy
+!Position in table
+!Incoming head coach
+!Date of appointment
+!Ref
+|-
+|Cruzeiro
+|{{flagicon|BRA}} [[Paulo Autuori]]
+|rowspan=2|End of caretaker spell
+|6 December 2023
+|rowspan=4|''Pre-season''
+|{{flagicon|ARG}} [[Nicolás Larcamón]]
+|20 December 2023
+|<ref>{{cite web|url=https://cruzeiro.com.br/noticias/nicolas-larcamon-e-o-novo-treinador-do-cruzeiro|title=Nicolás Larcamón é o novo treinador do Cruzeiro|trans-title=Nicolás Larcamón is the new head coach of Cruzeiro|publisher=Cruzeiro EC|language=pt-BR|date=20 December 2023|accessdate=20 December 2023}}</ref>
+|-
+|Athletico Paranaense
+|{{flagicon|BRA}} [[Wesley Carvalho]]
+|7 December 2023
+|{{flagicon|COL}} [[Juan Carlos Osorio]]
+|3 January 2024
+|<ref>{{cite web|url=https://www.umdoisesportes.com.br/athletico/wesley-carvalho-despede-comando-athletico/|title=Wesley Carvalho se despede do comando do Athletico; veja números|trans-title=Wesley Carvalho bids farewell from the command of Athletico; see the numbers|publisher=Um Dois Esportes|language=pt-BR|date=7 December 2023|accessdate=7 December 2023}}</ref><ref>{{cite web|url=https://www.athletico.com.br/noticia/juan-carlos-osorio-e-o-novo-treinador-do-athletico/|title=Juan Carlos Osorio é o novo treinador do Athletico|trans-title=Juan Carlos Osorio is the new head coach of Athletico|publisher=Club Athletico Paranaense|language=pt-BR|date=3 January 2024|accessdate=4 January 2024}}</ref>
+|-
+|São Paulo
+|{{flagicon|BRA}} [[Dorival Júnior]]
+|Signed by [[Brazil national football team|Brazil]]
+|7 January 2024
+|{{flagicon|BRA}} [[Thiago Carpini]]
+|11 January 2024
+|<ref>{{cite web|url=http://www.saopaulofc.net/noticias/noticias/spfc-/2024/1/7/nota-oficial|title=Nota oficial|trans-title=Official note|publisher=São Paulo FC|language=pt-BR|date=7 January 2024|accessdate=8 January 2024|archive-url=https://web.archive.org/web/20240126063947/http://www.saopaulofc.net/noticias/noticias/spfc-/2024/1/7/nota-oficial|archive-date=26 January 2024|url-status=dead}}</ref><ref name=Carpini_SPFC>{{cite web|url=http://www.saopaulofc.net/noticias/noticias/spfc-/2024/1/11/thiago-carpini-e-o-novo-tecnico-do-sao-paulo|title=Thiago Carpini é o novo técnico do São Paulo|trans-title=Thiago Carpini is the new head coach of São Paulo|publisher=São Paulo FC|language=pt-BR|date=11 January 2024|accessdate=12 January 2024|archive-url=https://web.archive.org/web/20240115034915/http://www.saopaulofc.net/noticias/noticias/spfc-/2024/1/11/thiago-carpini-e-o-novo-tecnico-do-sao-paulo|archive-date=15 January 2024|url-status=dead}}</ref>
+|-
+|Juventude
+|{{flagicon|BRA}} [[Thiago Carpini]]
+|Signed by São Paulo
+|11 January 2024
+|{{flagicon|BRA}} [[Roger Machado (footballer)|Roger Machado]]
+|12 January 2024
+|<ref name=Carpini_SPFC/><ref>{{cite web|url=https://ge.globo.com/rs/futebol/times/juventude/noticia/2024/01/12/juventude-acerta-com-roger-machado-para-substituir-thiago-carpini.ghtml|title=Juventude acerta com Roger Machado para substituir Thiago Carpini|trans-title=Juventude sign with Roger Machado to replace Thiago Carpini|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=12 January 2024|accessdate=12 January 2024}}</ref>
+|-
+|rowspan=2|Corinthians
+|{{flagicon|BRA}} [[Mano Menezes]]
+|rowspan=2|Sacked
+|5 February 2024
+|rowspan=8|''State leagues''
+|{{flagicon|BRA}} [[Thiago Kosloski]] (caretaker)
+|5 February 2024
+|<ref>{{cite web|url=https://www.corinthians.com.br/noticias/mano-menezes-deixa-o-cargo-de-tecnico-do-corinthians|title=Mano Menezes deixa o cargo de técnico do Corinthians|trans-title=Mano Menezes leaves the role of head coach of Corinthians|publisher=SC Corinthians Paulista|language=pt-BR|date=5 February 2024|accessdate=5 February 2024}}</ref>
+|-
+|{{flagicon|BRA}} [[Thiago Kosloski]] (caretaker)
+|9 February 2024
+|{{flagicon|POR}} [[António Oliveira (footballer, born 1982)|António Oliveira]]
+|9 February 2024
+|<ref>{{cite web|url=https://ge.globo.com/futebol/times/corinthians/noticia/2024/02/09/auxiliar-thiago-kosloski-deixa-o-corinthians-um-mes-apos-contratacao.ghtml|title=Auxiliar Thiago Kosloski é demitido do Corinthians um mês após contratação|trans-title=Assistant Thiago Kosloski is sacked from Corinthians one month after signing|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=9 February 2024|accessdate=9 February 2024}}</ref><ref name=GE_CUI>{{cite web|url=https://ge.globo.com/futebol/times/corinthians/noticia/2024/02/09/corinthians-paga-multa-e-cuiaba-libera-tecnico-antonio-oliveira.ghtml|title=Corinthians paga multa, e Cuiabá libera técnico António Oliveira|trans-title=Corinthians pay fee, and Cuiabá release head coach António Oliveira|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=9 February 2024|accessdate=9 February 2024}}</ref>
+|-
+|Cuiabá
+|{{flagicon|POR}} [[António Oliveira (footballer, born 1982)|António Oliveira]]
+|Signed by Corinthians
+|9 February 2024
+|{{flagicon|BRA}} [[Luiz Fernando Iubel]] (caretaker)
+|7 February 2024
+|<ref name=GE_CUI/><ref>{{cite web|url=https://ge.globo.com/mt/futebol/times/cuiaba/noticia/2024/02/07/antonio-oliveira-no-corinthians-auxiliar-assume-cuiaba-ja-nesta-rodada-do-estadual.ghtml|title=António Oliveira no Corinthians: auxiliar assume Cuiabá já nesta rodada do Estadual|trans-title=António Oliveira at Corinthians: assistant takes over Cuiabá already this round of the state league|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=7 February 2024|accessdate=9 February 2024}}</ref>
+|-
+|Botafogo
+|{{flagicon|BRA}} [[Tiago Nunes]]
+|rowspan=2|Sacked
+|22 February 2024
+|{{flagicon|BRA}} [[Fábio Matias]] (caretaker)
+|22 February 2024
+|<ref>{{cite web|url=https://www.botafogo.com.br/ler-noticia.php?cod=7832|title=Nota oficial|trans-title=Official note|publisher=Botafogo FR|language=pt-BR|date=22 February 2024|accessdate=22 February 2024}}</ref>
+|-
+|Athletico Paranaense
+|{{flagicon|COL}} [[Juan Carlos Osorio]]
+|3 March 2024
+|{{flagicon|BRA}} [[Cuca (footballer, born 1963)|Cuca]]
+|4 March 2024
+|<ref>{{cite web|url=https://www.athletico.com.br/noticia/mudancas-no-futebol-profissional-do-athletico-paranaense/|title=Mudanças no futebol profissional do Athletico Paranaense|trans-title=Changes in the professional football of Athletico Paranaense|publisher=Club Athletico Paranaense|language=pt-BR|date=3 March 2024|accessdate=4 March 2024}}</ref><ref>{{cite web|url=https://www.athletico.com.br/noticia/cuca-e-o-novo-treinador-do-athletico-paranaense/|title=Cuca é o novo treinador do Athletico Paranaense|trans-title=Cuca is the new head coach of Athletico Paranaense|publisher=Club Athletico Paranaense|language=pt-BR|date=4 March 2024|accessdate=4 March 2024}}</ref>
+|-
+|Atlético Mineiro
+|{{flagicon|BRA}} [[Luiz Felipe Scolari]]
+|Mutual agreement
+|20 March 2024
+|{{flagicon|ARG}} [[Gabriel Milito]]
+|24 March 2024
+|<ref>{{cite web|url=https://atletico.com.br/galo-informa-saida-de-felipao/|title=Galo informa saída de Felipão|trans-title=''Galo'' announce the departure of Felipão|publisher=Clube Atlético Mineiro|language=pt-BR|date=20 March 2024|accessdate=20 March 2024}}</ref><ref>{{cite web|url=https://atletico.com.br/gabriel-milito-e-o-novo-tecnico-do-galo/|title=Gabriel Milito é o novo técnico do Galo|trans-title=Gabriel Milito is the new head coach of ''Galo''|publisher=Clube Atlético Mineiro|language=pt-BR|date=24 March 2024|accessdate=24 March 2024}}</ref>
+|-
+|Botafogo
+|{{flagicon|BRA}} [[Fábio Matias]]
+|End of caretaker spell
+|3 April 2024
+|{{flagicon|POR}} [[Artur Jorge (footballer, born 1972)|Artur Jorge]]
+|3 April 2024
+|<ref>{{cite web|url=https://scbraga.pt/comunicado-artur-jorge/|title=Comunicado {{!}} Artur Jorge|trans-title=Announcement {{!}} Artur Jorge|publisher=SC Braga|language=pt|date=3 April 2024|accessdate=3 April 2024}}</ref>
+|-
+|Cruzeiro
+|{{flagicon|ARG}} [[Nicolás Larcamón]]
+|rowspan="3"|Sacked
+|8 April 2024
+|{{flagicon|BRA}} [[Fernando Seabra]]
+|9 April 2024
+|<ref>{{cite web|url=https://ge.globo.com/futebol/times/cruzeiro/noticia/2024/04/08/cruzeiro-demite-nicolas-larcamon.ghtml|title=Cruzeiro demite Nicolás Larcamón|trans-title=Cruzeiro sack Nicolás Larcamón|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=8 April 2024|accessdate=9 April 2024}}</ref><ref>{{cite web|url=https://cruzeiro.com.br/noticias/fernando-seabra-e-o-novo-tecnico-do-cruzeiro|title=Fernando Seabra é o novo técnico do Cruzeiro|trans-title=Fernando Seabra is the new head coach of Cruzeiro|publisher=Cruzeiro EC|language=pt-BR|date=9 April 2024|accessdate=9 April 2024}}</ref>
+|-
+|São Paulo
+|{{flagicon|BRA}} [[Thiago Carpini]]
+|18 April 2024
+|19th
+|{{flagicon|ARG}} [[Luis Zubeldía]]{{efn-lr|[[Milton Cruz]] was the caretaker head coach in the 3rd round match against Atlético Goianiense on 21 April.}}
+|20 April 2024
+|<ref>{{cite web|url=https://www.saopaulofc.net/comunicado-oficial/|title=Comunicado Oficial|trans-title=Official announcement|publisher=São Paulo FC|language=pt-BR|date=18 April 2024|accessdate=18 April 2024}}</ref><ref>{{cite web|url=https://www.saopaulofc.net/luis-zubeldia-e-o-novo-tecnico-do-sao-paulo/|title=Luis Zubeldía é o novo técnico do São Paulo|trans-title=Luis Zubeldía is the new head coach of São Paulo|publisher=São Paulo FC|language=pt-BR|date=20 April 2024|accessdate=20 April 2024}}</ref>
+|-
+|Vasco da Gama
+|{{flagicon|ARG}} [[Ramón Díaz]]
+|27 April 2024
+|16th
+|{{flagicon|BRA}} [[Rafael Paiva]] (caretaker)
+|27 April 2024
+|<ref>{{cite web|url=https://www.band.uol.com.br/esportes/ramon-diaz-e-demitido-do-vasco-16685180|title=Ramón Díaz é demitido do Vasco|trans-title=Ramón Díaz is sacked from Vasco|publisher=[[Rede Bandeirantes]]|language=pt-BR|date=27 April 2024|access-date=27 April 2024|archive-url=https://web.archive.org/web/20240427225123/https://www.band.uol.com.br/esportes/ramon-diaz-e-demitido-do-vasco-16685180|archive-date=27 April 2024|url-status=dead}}</ref>
+|-
+|Cuiabá
+|{{flagicon|BRA}} [[Luiz Fernando Iubel]]
+|Resigned
+|29 April 2024
+|20th
+|{{flagicon|POR}} [[Petit (Portuguese footballer)|Petit]]{{efn-lr|[[Ricardo Colbachini]] was the caretaker head coach in a [[2024 Copa do Brasil]] match against [[Goiás Esporte Clube|Goiás]] on 2 May.}}
+|1 May 2024
+|<ref>{{cite web|url=https://ge.globo.com/mt/futebol/times/cuiaba/noticia/2024/04/29/tecnico-interino-luiz-fernando-iubel-pede-demissao-e-deixa-o-cargo-de-auxiliar-fixo-do-cuiaba.ghtml|title=Técnico interino, Luiz Fernando Iubel pede demissão e deixa o cargo de auxiliar-fixo do Cuiabá|trans-title=Interim head coach, Luiz Fernando Iubel resigns and leaves role of fixed assistant coach of Cuiabá|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=29 April 2024|accessdate=30 April 2024}}</ref><ref>{{cite web|url=https://www.espn.com.br/futebol/brasileirao/artigo/_/id/13599444/cuiaba-surpreende-anuncia-portugues-ja-disputou-copa-do-mundo-jogador-ser-novo-tecnico|title=Cuiabá surpreende e anuncia português que já disputou Copa do Mundo como jogador para ser novo técnico|trans-title=Cuiabá surprise and announce Portuguese who already took part in World Cup as player to be the new manager|publisher=[[ESPN (Brazil)|ESPN Brazil]]|language=pt-BR|date=1 May 2024|access-date=2 May 2024}}</ref>
+|-
+|Vitória
+|{{flagicon|BRA}} [[Léo Condé]]
+|Sacked
+|14 May 2024
+| rowspan="2" |18th
+|{{flagicon|BRA}} [[Thiago Carpini]]
+|14 May 2024
+|<ref>{{cite web|url=https://ge.globo.com/ba/futebol/times/vitoria/noticia/2024/05/14/ainda-sem-vencer-no-brasileiro-vitoria-demite-o-tecnico-leo-conde.ghtml|title=Ainda sem vencer no Brasileiro, Vitória demite o técnico Léo Condé|trans-title=Still winless in the Brasileiro, Vitória sack head coach Léo Condé|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=14 May 2024|accessdate=14 May 2024}}</ref><ref>{{cite web|url=https://ge.globo.com/ba/futebol/times/vitoria/noticia/2024/05/14/apos-demitir-conde-vitoria-acerta-a-contratacao-de-thiago-carpini.ghtml|title=Após demitir Condé, Vitória anuncia contratação de Thiago Carpini|trans-title=After sacking Condé, Vitória announce the signing of Thiago Carpini|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=14 May 2024|accessdate=15 May 2024}}</ref>
+|-
+|rowspan=2|Vasco da Gama
+|{{flagicon|BRA}} [[Rafael Paiva]] (caretaker)
+|End of caretaker spell
+|21 May 2024
+|{{flagicon|POR}} [[Álvaro Pacheco]]
+|21 May 2024
+|<ref>{{cite web|url=https://ge.globo.com/futebol/times/vasco/noticia/2024/05/21/vasco-anuncia-contratacao-do-treinador-alvaro-pacheco.ghtml|title=Vasco anuncia contratação do treinador Álvaro Pacheco|trans-title=Vasco announce the signing of head coach Álvaro Pacheco|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=21 May 2024|accessdate=23 May 2024}}</ref>
+|-
+|{{flagicon|POR}} [[Álvaro Pacheco]]
+|rowspan="2"|Sacked
+|20 June 2024
+|17th
+|{{flagicon|BRA}} [[Rafael Paiva]] (caretaker)
+|20 June 2024
+|<ref>{{cite web|url=https://ge.globo.com/futebol/times/vasco/noticia/2024/06/20/alvaro-pacheco-e-demitido-do-vasco.ghtml|title=Álvaro Pacheco é demitido do Vasco|trans-title=Álvaro Pacheco is sacked from Vasco|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=20 June 2024|access-date=20 June 2024}}</ref>
+|-
+|Atlético Goianiense
+|{{flagicon|BRA}} [[Jair Ventura]]
+|21 June 2024
+|16th
+|{{flagicon|BRA}} [[Anderson Gomes (football manager)|Anderson Gomes]] (caretaker)
+|21 June 2024
+|<ref>{{cite web|url=https://ge.globo.com/go/futebol/times/atletico-go/noticia/2024/06/21/jair-ventura-nao-e-mais-tecnico-do-atletico-go.ghtml|title=Jair Ventura não é mais técnico do Atlético-GO|trans-title=Jair Ventura is no longer head coach of Atlético-GO|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=21 June 2024|accessdate=24 June 2024}}</ref>
+|-
+|Athletico Paranaense
+|{{flagicon|BRA}} [[Cuca (footballer, born 1963)|Cuca]]
+|Resigned
+|rowspan="2"|24 June 2024
+|5th
+|{{flagicon|BRA}} [[Juca (footballer, born 1979)|Juca]] (caretaker)
+|rowspan="2"|24 June 2024
+|<ref>{{cite web|url=https://www.athletico.com.br/noticia/cuca-deixa-o-comando-tecnico-do-athletico/|title=Cuca deixa o comando técnico do Athletico|trans-title=Cuca leaves the technical command of Athletico|publisher=Club Athletico Paranaense|language=pt-BR|date=24 June 2024|accessdate=24 June 2024}}</ref>
+|-
+|rowspan="2"|Fluminense
+|{{flagicon|BRA}} [[Fernando Diniz]]
+|Sacked
+|rowspan="2"|20th
+|{{flagicon|BRA}} [[Marcão (footballer, born 1972)|Marcão]] (caretaker)
+|<ref>{{cite web|url=https://ge.globo.com/futebol/times/fluminense/noticia/2024/06/24/apos-reuniao-fernando-diniz-nao-e-mais-o-tecnico-do-fluminense.ghtml|title=Fernando Diniz é demitido e está fora do Fluminense|trans-title=Fernando Diniz is sacked and is out of Fluminense|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=24 June 2024|accessdate=24 June 2024}}</ref>
+|-
+|{{flagicon|BRA}} [[Marcão (footballer, born 1972)|Marcão]]
+|End of caretaker spell
+|1 July 2024
+|{{flagicon|BRA}} [[Mano Menezes]]
+|1 July 2024
+|<ref>{{cite web|url=https://www.fluminense.com.br/noticia/mano-menezes-e-o-novo-tecnico-do-fluminense|title=Mano Menezes é o novo técnico do Fluminense|trans-title=Mano Menezes is the new head coach of Fluminense|publisher=Fluminense FC|language=pt-BR|date=1 July 2024|accessdate=2 July 2024}}</ref>
+|-
+|Corinthians
+|{{flagicon|POR}} [[António Oliveira (footballer, born 1982)|António Oliveira]]
+|Sacked
+|2 July 2024
+|19th
+|{{flagicon|BRA}} [[Raphael Laruccia]] (caretaker)
+|2 July 2024
+|<ref>{{cite web|url=https://www.corinthians.com.br/noticias/corinthians-informa-antonio-oliveira|title=Corinthians informa: António Oliveira|trans-title=Corinthians inform: António Oliveira|publisher=SC Corinthians Paulista|language=pt-BR|date=2 July 2024|accessdate=3 July 2024}}</ref>
+|-
+|Atlético Goianiense
+|{{flagicon|BRA}} [[Anderson Gomes (football manager)|Anderson Gomes]]
+|rowspan="3"|End of caretaker spell
+|4 July 2024
+|17th
+|{{flagicon|BRA}} [[Vagner Mancini]]
+|4 July 2024
+|<ref>{{cite web|url=https://ge.globo.com/go/futebol/times/atletico-go/noticia/2024/07/04/atletico-go-contrata-o-tecnico-vagner-mancini.ghtml|title=Atlético-GO contrata o técnico Vagner Mancini|trans-title=Atlético-GO sign head coach Vagner Mancini|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=4 July 2024|accessdate=4 July 2024}}</ref>
+|-
+|Athletico Paranaense
+|{{flagicon|BRA}} [[Juca (footballer, born 1979)|Juca]]
+|rowspan="3"|10 July 2024
+|7th
+|{{flagicon|URU}} [[Martín Varini]]
+|9 July 2024
+|<ref>{{cite web|url=https://www.athletico.com.br/noticia/martin-varini-e-o-novo-tecnico-do-athletico-paranaense/|title=Martín Varini é o novo técnico do Athletico Paranaense|trans-title=Martín Varini is the new head coach of Athletico Paranaense|publisher=Club Athletico Paranaense|language=pt-BR|date=9 July 2024|accessdate=10 July 2024}}</ref>
+|-
+|Corinthians
+|{{flagicon|BRA}} [[Raphael Laruccia]]
+|17th
+|{{flagicon|ARG}} [[Ramón Díaz]]
+|rowspan="2"|10 July 2024
+|<ref>{{cite web|url=https://www.corinthians.com.br/noticias/ramon-diaz-e-o-novo-treinador-do-corinthians|title=Ramón Díaz é o novo treinador do Corinthians|trans-title=Ramón Díaz is the new head coach of Corinthians|publisher=SC Corinthians Paulista|language=pt-BR|date=10 July 2024|accessdate=10 July 2024}}</ref>
+|-
+|Internacional
+|{{flagicon|ARG}} [[Eduardo Coudet]]
+|Sacked
+|11th
+|{{flagicon|BRA}} [[Pablo de Toledo Fernandez|Pablo Fernandez]] (caretaker)
+|<ref>{{cite web|url=https://ge.globo.com/rs/futebol/times/internacional/noticia/2024/07/10/eduardo-coudet-deixa-o-comando-do-inter-apos-derrota.ghtml|title=Inter demite técnico Eduardo Coudet após derrota|trans-title=''Inter'' sack head coach Eduardo Coudet after defeat|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=10 July 2024|access-date=11 July 2024}}</ref>
+|-
+|Juventude
+|{{flagicon|BRA}} [[Roger Machado (footballer)|Roger Machado]]
+|Resigned
+|17 July 2024
+|12th
+|{{flagicon|BRA}} [[Jair Ventura]]
+|17 July 2014
+|<ref>{{cite web|url=https://juventude.com.br/noticias/roger-machado-deixa-o-comando-tecnico-do-juventude-1|title=Roger Machado deixa o comando técnico do Juventude|trans-title=Roger Machado leaves the technical command of Juventude|publisher=EC Juventude|language=pt-BR|date=17 July 2024|accessdate=17 July 2024}}</ref><ref>{{cite web|url=https://www.juventude.com.br/noticias/juventude-anuncia-jair-ventura-como-treinador|title=Juventude anuncia Jair Ventura como treinador|trans-title=Juventude announce Jair Ventura as head coach|publisher=EC Juventude|language=pt-BR|date=17 July 2024|accessdate=17 July 2024}}</ref>
+|-
+|Internacional
+|{{flagicon|BRA}} [[Pablo de Toledo Fernandez|Pablo Fernandez]]
+|End of caretaker spell
+|18 July 2024
+|13th
+|{{flagicon|BRA}} [[Roger Machado (footballer)|Roger Machado]]
+|18 July 2024
+|<ref>{{cite web|url=https://internacional.com.br/noticias/roger-machado-e-o-novo-tecnico-do-inter|title=Roger Machado é o novo técnico do Inter|trans-title=Roger Machado is the new head coach of Inter|publisher=SC Internacional|language=pt-BR|date=18 July 2024|accessdate=18 July 2024}}</ref>
+|-
+|Atlético Goianiense
+|{{flagicon|BRA}} [[Vagner Mancini]]
+|Sacked
+|4 August 2024
+|20th
+|{{flagicon|BRA}} [[Umberto Louzer]]
+|5 August 2024
+|<ref>{{cite web|url=https://ge.globo.com/go/futebol/noticia/2024/08/04/atletico-go-demite-o-tecnico-vagner-mancini-e-encaminha-contratacao-de-umberto-louzer.ghtml|title=Atlético-GO demite o técnico Vagner Mancini e encaminha contratação de Umberto Louzer|trans-title=Atlético-GO sack head coach Vagner Mancini and set the signing of Umberto Louzer|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=4 August 2024|accessdate=5 August 2024}}</ref><ref>{{cite web|url=https://ge.globo.com/go/futebol/times/atletico-go/noticia/2024/08/05/atletico-go-oficializa-contratacao-do-tecnico-umberto-louzer.ghtml|title=Atlético-GO oficializa contratação do técnico Umberto Louzer|trans-title=Atlético-GO turn official the signing of head coach Umberto Louzer|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=5 August 2024|accessdate=5 August 2024}}</ref>
+|-
+|Cuiabá
+|{{flagicon|POR}} [[Petit (Portuguese footballer)|Petit]]
+|Resigned
+|27 August 2024
+|19th
+|{{flagicon|BRA}} [[Bernardo Franco]]
+|28 August 2024
+|<ref>{{cite web|url=https://ge.globo.com/mt/futebol/times/cuiaba/noticia/2024/08/27/petit-pede-demissao-e-nao-e-mais-tecnico-do-cuiaba.ghtml|title=Petit pede demissão e não é mais técnico do Cuiabá|trans-title=Petit resigns and is no longer head coach of Cuiabá|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=27 August 2024|accessdate=28 August 2024}}</ref><ref>{{cite web|url=http://cuiabaesporteclube.com.br/bernardo-franco-assume-o-comando-tecnico-do-cuiaba/|title=Bernardo Franco assume o comando técnico do Cuiabá|trans-title=Bernardo Franco takes over the technical command of Cuiabá|publisher=Cuiabá EC|language=pt-BR|date=28 August 2024|accessdate=28 August 2024}}</ref>
+|-
+|Cruzeiro
+|{{flagicon|BRA}} [[Fernando Seabra]]
+|rowspan="5"|Sacked
+|rowspan="2"|23 September 2024
+|7th
+|{{flagicon|BRA}} [[Fernando Diniz]]
+|23 September 2024
+|<ref>{{cite web|url=https://ge.globo.com/futebol/times/cruzeiro/noticia/2024/09/23/cruzeiro-demite-fernando-seabra.ghtml|title=Cruzeiro demite Fernando Seabra|trans-title=Cruzeiro sack Fernando Seabra|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=23 September 2024|accessdate=24 September 2024}}</ref><ref>{{cite web|url=https://www.cruzeiro.com.br/noticias/cruzeiro-anuncia-a-contratacao-de-seu-novo-tecnico-fernando-diniz|title=Cruzeiro anuncia a contratação de seu novo técnico, Fernando Diniz|trans-title=Cruzeiro announce the signing of their new head coach, Fernando Diniz|publisher=Cruzeiro EC|language=pt-BR|date=23 September 2024|accessdate=24 September 2024}}</ref>
+|-
+|Athletico Paranaense
+|{{flagicon|URU}} [[Martín Varini]]
+|13th
+|{{flagicon|ARG}} [[Lucho González]]
+|24 September 2024
+|<ref>{{cite web|url=https://www.athletico.com.br/noticia/martin-varini-nao-e-mais-o-tecnico-do-athletico-paranaense/|title=Martín Varini não é mais o técnico do Athletico Paranaense|trans-title=Martín Varini is no longer head coach of Athletico Paranaense|publisher=Club Athletico Paranaense|language=pt-BR|date=23 September 2024|accessdate=24 September 2024}}</ref><ref>{{cite web|url=https://www.athletico.com.br/noticia/lucho-gonzalez-e-o-novo-treinador-do-athletico-paranaense/|title=Lucho González é o novo treinador do Athletico Paranaense|trans-title=Lucho González is the new head coach of Athletico Paranaense|publisher=Club Athletico Paranaense|language=pt-BR|date=24 September 2024|accessdate=24 September 2024}}</ref>
+|-
+|Flamengo
+|{{flagicon|BRA}} [[Tite (football manager)|Tite]]
+|30 September 2024
+|4th
+|{{flagicon|BRA}} [[Filipe Luís]]
+|30 September 2024
+|<ref>{{cite web|url=https://oglobo.globo.com/esportes/futebol/flamengo/noticia/2024/09/30/flamengo-demite-tecnico-tite-apos-vitoria-contra-athletico.ghtml|title=Flamengo demite técnico Tite após vitória contra Athletico|trans-title=Flamengo sack head coach Tite after win over Athletico|publisher=[[O Globo]]|language=pt-BR|date=30 September 2024|accessdate=30 September 2024}}</ref>
+|-
+|Juventude
+|{{flagicon|BRA}} [[Jair Ventura]]
+|26 October 2024
+|17th
+|{{flagicon|BRA}} [[Fábio Matias]]
+|27 October 2024
+|<ref>{{cite web|url=https://ge.globo.com/rs/futebol/times/juventude/noticia/2024/10/26/juventude-demite-jair-ventura-apos-derrota-para-o-flamengo.ghtml|title=Juventude demite Jair Ventura após derrota para o Flamengo|trans-title=Juventude sack Jair Ventura after defeat to Flamengo|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=26 October 2024|accessdate=28 October 2024}}</ref><ref>{{cite web|url=https://ge.globo.com/rs/futebol/times/juventude/noticia/2024/10/27/juventude-anuncia-tecnico-ex-botafogo-e-coritiba.ghtml|title=Juventude anuncia técnico Fábio Matias, ex-Botafogo e Coritiba|trans-title=Juventude announce head coach Fábio Matias, formerly of Botafogo and Coritiba|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=27 October 2024|accessdate=28 October 2024}}</ref>
+|-
+|Red Bull Bragantino
+|{{flagicon|POR}} [[Pedro Caixinha]]
+|27 October 2024
+|16th
+|{{flagicon|BRA}} [[Fernando Seabra]]
+|31 October 2024
+|<ref>{{cite web|url=https://www.redbullbragantino.com.br/noticia/nota-oficial-27-10-2024|title=Pedro Caixinha não é mais técnico do Red Bull Bragantino|trans-title=Pedro Caixinha is no longer head coach of Red Bull Bragantino|publisher=Red Bull Bragantino|language=pt-BR|date=27 October 2024|accessdate=28 October 2024}}</ref><ref>{{cite web|url=https://www.redbullbragantino.com.br/noticia/sob-novo-comando-31-10-2024|title=Fernando Seabra assume o comando técnico do Red Bull Bragantino|trans-title=Fernando Seabra takes over the technical command of Red Bull Bragantino|publisher=Red Bull Bragantino|language=pt-BR|date=31 October 2024|accessdate=1 November 2024}}</ref>
+|-
+|Atlético Goianiense
+|{{flagicon|BRA}} [[Umberto Louzer]]
+|Resigned
+|29 October 2024
+|20th
+|{{flagicon|BRA}} [[Anderson Gomes (football manager)|Anderson Gomes]] (caretaker){{efn-lr|name=E|Caretaker until the end of the season.}}
+|29 October 2024
+|<ref>{{cite web|url=https://ge.globo.com/go/futebol/times/atletico-go/noticia/2024/10/29/umberto-louzer-pede-demissao-e-deixa-o-comando-do-atletico-go.ghtml|title=Umberto Louzer pede demissão e deixa o comando do Atlético-GO|trans-title=Umberto Louzer resigns and leaves the command of Atlético-GO|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=29 October 2024|accessdate=29 October 2024}}</ref>
+|-
+|Vasco da Gama
+|{{flagicon|BRA}} [[Rafael Paiva]]
+|rowspan="2"|Sacked
+|24 November 2024
+|11th
+|{{flagicon|BRA}} [[Felipe (footballer, born 1977)|Felipe]] (caretaker){{efn-lr|name=E}}
+|24 November 2024
+|<ref>{{cite web|url=https://ge.globo.com/futebol/times/vasco/noticia/2024/11/24/rafael-paiva-nao-e-mais-o-treinador-do-vasco.ghtml|title=Rafael Paiva é demitido do Vasco|trans-title=Rafael Paiva is sacked from Vasco|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=24 November 2024|accessdate=24 November 2024}}</ref><ref>{{cite web|url=https://ge.globo.com/futebol/times/vasco/noticia/2024/11/24/felipe-sera-o-treinador-do-vasco-nas-tres-rodadas-finais-do-brasileirao.ghtml|title=Felipe será o treinador do Vasco nas três rodadas finais do Brasileirão|trans-title=Felipe will be the head coach of Vasco in the final three rounds of the ''Brasileirão''|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=24 November 2024|accessdate=25 November 2024}}</ref>
+|-
+|Atlético Mineiro
+|{{flagicon|ARG}} [[Gabriel Milito]]
+|4 December 2024
+|14th
+|{{flagicon|BRA}} [[Lucas Gonçalves]] (caretaker)
+|5 December 2024
+|<ref>{{cite web|url=https://atletico.com.br/__trashed-9/|title=Galo informa saída do técnico Gabriel Milito|trans-title=''Galo'' infor the departure of head coach Gabriel Milito|publisher=Clube Atlético Mineiro|language=pt-BR|date=4 December 2024|accessdate=5 December 2024}}</ref>
+|}
+;Notes
+{{notelist-lr}}
+
+==Foreign players==
+The clubs can have a maximum of nine foreign players in their Campeonato Brasileiro squads per match, but there is no limit of foreigners in the clubs' squads.
+
+* Players marked in '''bold''' indicate they are registered during mid-season transfer window.
+
+{| class="wikitable sortable" style="font-size: 80%"
+|-
+! style="width:8%"| Club
+! style="width:7.5%"| Player 1
+! style="width:7.5%"| Player 2
+! style="width:7.5%"| Player 3
+! style="width:7.5%"| Player 4
+! style="width:7.5%"| Player 5
+! style="width:7.5%"| Player 6
+! style="width:7.5%"| Player 7
+! style="width:7.5%"| Player 8
+! style="width:7.5%"| Player 9
+! style="width:7.5%"| Player 10
+! style="width:7.5%"| Player 11
+|-
+| Athletico Paranaense
+| {{flagicon|ARG}} [[Tomás Cuello]]
+| {{flagicon|ARG}} [[Lucas Di Yorio]]
+| {{flagicon|ARG}} [[Lucas Esquivel]]
+| {{flagicon|ARG}} [[Leonardo Godoy]]
+| {{flagicon|ARG}} [[Bruno Zapelli]]
+| {{flagicon|PAR}} [[Mateo Gamarra]]
+| {{flagicon|URU}} [[Agustín Canobbio]]
+| {{flagicon|URU}} [[Gonzalo Mastriani]]
+|
+|
+|
+|-
+| Atlético Goianiense
+| {{flagicon|CHI}} [[Ángelo Araos]]
+| {{flagicon|COL}} [[Yeferson Rodallega]]
+| {{flagicon|CRC}} '''[[Joel Campbell]]'''
+| {{flagicon|URU}} [[Alejo Cruz]]
+| {{flagicon|URU}} '''[[Gonzalo Freitas]]'''
+| {{flagicon|URU}} '''[[Rafael Haller]]'''
+| {{flagicon|URU}} [[Emiliano Rodríguez (footballer)|Emiliano Rodríguez]]
+| {{flagicon|VEN}} '''[[Jan Carlos Hurtado]]'''
+| {{flagicon|VEN}} '''[[Matías Lacava]]'''
+|
+|
+|-
+| Atlético Mineiro
+| {{flagicon|ARG}} [[Rodrigo Battaglia]]
+| {{flagicon|ARG}} [[Renzo Saravia]]
+| {{flagicon|ARG}} '''[[Fausto Vera]]'''
+| {{flagicon|ARG}} [[Matías Zaracho]]
+| {{flagicon|CHI}} [[Eduardo Vargas]]
+| {{flagicon|COL}} [[Brahian Palacios]]
+| {{flagicon|ECU}} [[Alan Franco (footballer, born 1998)|Alan Franco]]
+| {{flagicon|PAR}} '''[[Júnior Alonso]]'''
+| {{flagicon|URU}} [[Mauricio Lemos]]
+|
+|
+|-
+| Bahia
+| {{flagicon|ARG}} [[Víctor Cuesta]]
+| {{flagicon|COL}} [[Santiago Arias]]
+| {{flagicon|URU}} [[Nicolás Acevedo]]
+| {{flagicon|URU}} [[Carlos de Pena]]
+| {{flagicon|URU}} '''[[Luciano Rodríguez]]'''
+|
+|
+|
+|
+|
+|
+|-
+| Botafogo
+| {{flagicon|ANG}} [[Bastos (footballer, born 1991)|Bastos]]
+| {{flagicon|ARG}} '''[[Thiago Almada]]'''
+| {{flagicon|ARG}} [[Alexander Barboza]]
+| {{flagicon|PAR}} [[Gatito Fernández]]
+| {{flagicon|PAR}} [[Óscar Romero (footballer)|Óscar Romero]]
+| {{flagicon|URU}} [[Mateo Ponte]]
+| {{flagicon|VEN}} [[Jefferson Savarino]]
+|
+|
+|
+|
+|-
+| Corinthians
+| {{flagicon|ARG}} [[Rodrigo Garro]]
+| {{flagicon|ECU}} [[Diego Palacios]]
+| {{flagicon|ECU}} [[Félix Torres (footballer, born 1997)|Félix Torres]]
+| {{flagicon|NED}} '''[[Memphis Depay]]'''
+| {{flagicon|PAR}} [[Ángel Romero (footballer)|Ángel Romero]]
+| {{flagicon|PER}} '''[[André Carrillo]]'''
+| {{flagicon|ESP}} '''[[Héctor Hernández (footballer, born 1995)|Héctor Hernández]]'''
+| {{flagicon|VEN}} '''[[José Andrés Martínez]]'''
+|
+|
+|
+|-
+| Criciúma
+| {{flagicon|COD}} [[Yannick Bolasie]]
+| {{flagicon|PER}} [[Miguel Trauco]]
+| {{flagicon|POR}} [[Tobias Figueiredo]]
+| {{flagicon|VEN}} [[Wilker Ángel]]
+|
+|
+|
+|
+|
+|
+|
+|-
+| Cruzeiro 
+| {{flagicon|ARG}} [[Álvaro Barreal]]
+| {{flagicon|ARG}} '''[[Lautaro Díaz]]'''
+| {{flagicon|ARG}} [[Juan Dinenno]]
+| {{flagicon|ARG}} [[Lucas Romero]]
+| {{flagicon|ARG}} [[Lucas Villalba]] 
+| {{flagicon|PAR}} '''[[Fabrizio Peralta]]'''
+|
+|
+|
+|
+|
+|-
+| Cuiabá
+| {{flagicon|PAR}} [[Isidro Pitta]]
+|
+|
+|
+|
+|
+| 
+| 
+|
+|
+|
+|-
+| Flamengo
+| {{flagicon|ARG}} '''[[Carlos Alcaraz (footballer)|Carlos Alcaraz]]'''
+| {{flagicon|ARG}} [[Agustín Rossi (footballer)|Agustín Rossi]]
+| {{flagicon|CHI}} [[Erick Pulgar]]
+| {{flagicon|ECU}} '''[[Gonzalo Plata]]'''
+| {{flagicon|NGA}} [[Shola Ogundana]]
+| {{flagicon|URU}} [[Giorgian de Arrascaeta]]
+| {{flagicon|URU}} [[Nicolás de la Cruz]]
+| {{flagicon|URU}} [[Guillermo Varela]]
+| {{flagicon|URU}} [[Matías Viña]]
+|
+|
+|-
+| Fluminense
+| {{flagicon|ARG}} [[Germán Cano]]
+| {{flagicon|COL}} [[Jhon Arias (footballer)|Jhon Arias]]
+| {{flagicon|COL}} '''[[Gabriel Fuentes]]'''
+| {{flagicon|COL}} [[Jan Lucumí]]
+| {{flagicon|COL}} '''[[Kevin Serna]]'''
+| {{flagicon|URU}} '''[[Facundo Bernal]]'''
+| {{flagicon|URU}} [[David Terans]]
+|
+|
+|
+|
+|-
+| Fortaleza
+| {{flagicon|ARG}} [[Emanuel Brítez]]
+| {{flagicon|ARG}} [[Tomás Cardona]]
+| {{flagicon|ARG}} [[Juan Martín Lucero]]
+| {{flagicon|ARG}} [[Imanol Machuca]]
+| {{flagicon|ARG}} '''[[Eros Mancuso]]'''
+| {{flagicon|ARG}} [[Emmanuel Martínez (footballer, born 1994)|Emmanuel Martínez]]
+| {{flagicon|ARG}} [[Tomás Pochettino]]
+| {{flagicon|CHI}} [[Benjamín Kuscevic]]
+| {{flagicon|VEN}} [[Kervin Andrade]]
+|
+|
+|-
+| Grêmio
+| {{flagicon|ARG}} [[Franco Cristaldo]]
+| {{flagicon|ARG}} [[Walter Kannemann]]
+| {{flagicon|ARG}} [[Agustín Marchesín]]
+| {{flagicon|ARG}} [[Cristian Pavón]]
+| {{flagicon|CHI}} '''[[Alexander Aravena]]'''
+| {{flagicon|COL}} '''[[Miguel Monsalve]]'''
+| {{flagicon|DEN}} '''[[Martin Braithwaite]]'''
+| {{flagicon|PAR}} [[Mathías Villasanti]]
+| {{flagicon|URU}} '''[[Matías Arezo]]'''
+| {{flagicon|VEN}} [[Yeferson Soteldo]]
+|
+|-
+| Internacional
+| {{flagicon|ARG}} '''[[Braian Aguirre]]'''
+| {{flagicon|ARG}} [[Lucas Alario]]
+| {{flagicon|ARG}} [[Alexandro Bernabei]]
+| {{flagicon|ARG}} [[Gabriel Mercado]]
+| {{flagicon|COL}} [[Rafael Santos Borré]]
+| {{flagicon|ECU}} [[Enner Valencia]]
+| {{flagicon|URU}} [[Sergio Rochet]]
+| {{flagicon|URU}} '''[[Agustín Rogel]]'''
+|
+|
+|
+|-
+| Juventude
+| {{flagicon|ARG}} [[Tomi Montefiori]]
+| {{flagicon|ECU}} '''[[Ronie Carrillo]]'''
+| 
+| 
+|
+|
+| 
+|
+|
+|
+|
+|-
+| Palmeiras
+| {{flagicon|ARG}} '''[[Agustín Giay]]'''
+| {{flagicon|ARG}} [[José Manuel López (footballer)|José Manuel López]]
+| {{flagicon|ARG}} [[Aníbal Moreno]]
+| {{flagicon|COL}} [[Richard Ríos]]
+| {{flagicon|PAR}} [[Gustavo Gómez]]
+| {{flagicon|URU}} [[Joaquín Piquerez]]
+|
+|
+|
+|
+|
+|-
+| Red Bull Bragantino
+| {{flagicon|ANG}} '''[[Ivan Cavaleiro]]'''
+| {{flagicon|COL}} '''[[Kelvin Flórez]]'''
+| {{flagicon|COL}} [[Henry Mosquera]]
+| {{flagicon|COL}} '''[[Sergio Palacios]]'''
+| {{flagicon|ECU}} [[José Hurtado (footballer)|José Hurtado]]
+| {{flagicon|URU}} [[Thiago Borbas]]
+| 
+|
+|
+|
+|
+|-
+| São Paulo
+| {{flagicon|ARG}} [[Jonathan Calleri]]
+| {{flagicon|ARG}} [[Alan Franco (footballer, born 1996)|Alan Franco]]
+| {{flagicon|ARG}} [[Giuliano Galoppo]]
+| {{flagicon|ARG}} '''[[Santiago Longo]]'''
+| {{flagicon|COL}} '''[[Luis Manuel Orejuela]]'''
+| {{flagicon|ECU}} [[Robert Arboleda]]
+| {{flagicon|ECU}} '''[[Jhegson Méndez]]'''
+| {{flagicon|NIR}} '''[[Jamal Lewis (footballer)|Jamal Lewis]]'''
+| {{flagicon|PAR}} [[Damián Bobadilla]]
+| {{flagicon|URU}} [[Michel Araújo]]
+| {{flagicon|VEN}} [[Nahuel Ferraresi]]
+|-
+| Vasco da Gama
+| {{flagicon|ARG}} [[Juan Sforza]]
+| {{flagicon|ARG}} [[Pablo Vegetti]]
+| {{flagicon|CHI}} [[Pablo Galdames (footballer, born 1996)|Pablo Galdames]]
+| {{flagicon|CHI}} '''[[Jean Meneses]]'''
+| {{flagicon|COL}} '''[[Emerson Rodríguez (footballer)|Emerson Rodríguez]]'''
+| {{flagicon|FRA}} [[Dimitri Payet]]
+| {{flagicon|PAR}} [[Robert Rojas]]
+| {{flagicon|SUI}} '''[[Maxime Dominguez]]'''
+| {{flagicon|URU}} [[José Luis Rodríguez (footballer, born 1997)|Puma Rodríguez]]
+|
+|
+|-
+| Vitória
+| {{flagicon|PAR}} [[Raúl Cáceres]]
+|
+|
+|
+|
+|
+| 
+| 
+| 
+|
+|
+|}
+
+=== Players holding Brazilian dual nationality ===
+They do not take foreign slot.
+
+{{Div col|colwidth=20em}}
+* {{flagicon|BUL}} [[Cicinho (footballer, born 1988)|Cicinho]] (Bahia)
+* {{flagicon|ESP}} [[Diego Costa]] (Grêmio)
+* {{flagicon|BEL}} [[Wanderson (footballer, born 7 October 1994)|Wanderson]] (Internacional)
+* {{flagicon|POR}} [[João Moreira (footballer, born 2004)|João Moreira]] (São Paulo)
+{{div col end}}
+
+==Standings==
+===League table===
+<onlyinclude>{{#invoke:Sports table|main|style=WDL
+|update=complete
+|source=[https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2024 CBF]
+|show_limit=5
+
+<!--Update team positions here-->
+|team_order=BOT, PAL, FLA, FOR, INT, SPA, COR, BAH, CRU, VAS, VIT, CAM, FLU, GRE, JUV, RBB, CAP, CRI, ACG, CUI
+
+<!--Team definitions (wikilinks in table)-->
+|name_CAP=[[Club Athletico Paranaense|Athletico Paranaense]]
+|name_ACG=[[Atlético Clube Goianiense|Atlético Goianiense]]
+|name_CAM=[[Clube Atlético Mineiro|Atlético Mineiro]]
+|name_BAH=[[Esporte Clube Bahia|Bahia]]
+|name_BOT=[[Botafogo de Futebol e Regatas|Botafogo]]
+|name_COR=[[Sport Club Corinthians Paulista|Corinthians]]
+|name_CRI=[[Criciúma Esporte Clube|Criciúma]]
+|name_CRU=[[Cruzeiro Esporte Clube|Cruzeiro]]
+|name_CUI=[[Cuiabá Esporte Clube|Cuiabá]]
+|name_FLA=[[CR Flamengo|Flamengo]]
+|name_FLU=[[Fluminense FC|Fluminense]]
+|name_FOR=[[Fortaleza Esporte Clube|Fortaleza]]
+|name_GRE=[[Grêmio FBPA|Grêmio]]
+|name_INT=[[SC Internacional|Internacional]]
+|name_JUV=[[Esporte Clube Juventude|Juventude]]
+|name_PAL=[[SE Palmeiras|Palmeiras]]
+|name_RBB=[[Red Bull Bragantino]]
+|name_SPA=[[São Paulo FC|São Paulo]]
+|name_VAS=[[CR Vasco da Gama|Vasco da Gama]]
+|name_VIT=[[Esporte Clube Vitória|Vitória]]
+
+<!--Update team qualifications here (defined below)-->
+|result1=LIBG |result2=LIBG |result3=LIBG |result4=LIBG |result5=LIBG |result6=LIBG |result7=LIB2 |result8=LIB2
+|result9=CSA |result10=CSA |result11=CSA |result12=CSA |result13=CSA |result14=CSA
+|result17=REL |result18=REL |result19=REL |result20=REL
+
+<!--Notes here-->
+
+<!--Update team results here and then (if needed positions above). Don't forget to update the date above (update parameter)-->
+|win_CAP=11|draw_CAP=9 |loss_CAP=18|gf_CAP=40|ga_CAP=46|status_CAP=R
+|win_ACG=7 |draw_ACG=9 |loss_ACG=22|gf_ACG=29|ga_ACG=58|status_ACG=R
+|win_CAM=11|draw_CAM=14|loss_CAM=13|gf_CAM=47|ga_CAM=54
+|win_BAH=15|draw_BAH=8 |loss_BAH=15|gf_BAH=49|ga_BAH=49
+|win_BOT=23|draw_BOT=10|loss_BOT=5 |gf_BOT=59|ga_BOT=29|status_BOT=C
+|win_COR=15|draw_COR=11|loss_COR=12|gf_COR=54|ga_COR=45
+|win_CRI=9 |draw_CRI=11|loss_CRI=18|gf_CRI=42|ga_CRI=61|status_CRI=R
+|win_CRU=14|draw_CRU=10|loss_CRU=14|gf_CRU=43|ga_CRU=41
+|win_CUI=6 |draw_CUI=12|loss_CUI=20|gf_CUI=29|ga_CUI=49|status_CUI=R
+|win_FLA=20|draw_FLA=10|loss_FLA=8 |gf_FLA=61|ga_FLA=42
+|win_FLU=12|draw_FLU=10|loss_FLU=16|gf_FLU=33|ga_FLU=39
+|win_FOR=19|draw_FOR=11|loss_FOR=8 |gf_FOR=53|ga_FOR=39
+|win_GRE=12|draw_GRE=9 |loss_GRE=17|gf_GRE=44|ga_GRE=50
+|win_INT=18|draw_INT=11|loss_INT=9 |gf_INT=53|ga_INT=36
+|win_JUV=11|draw_JUV=12|loss_JUV=15|gf_JUV=48|ga_JUV=59
+|win_PAL=22|draw_PAL=7 |loss_PAL=9 |gf_PAL=60|ga_PAL=33
+|win_RBB=10|draw_RBB=14|loss_RBB=14|gf_RBB=44|ga_RBB=48
+|win_SPA=17|draw_SPA=8 |loss_SPA=13|gf_SPA=53|ga_SPA=43
+|win_VAS=14|draw_VAS=8 |loss_VAS=16|gf_VAS=43|ga_VAS=56
+|win_VIT=13|draw_VIT=8 |loss_VIT=17|gf_VIT=45|ga_VIT=52
+
+<!---Competition rules-->
+|class_rules=1) points; 2) wins; 3) goal difference; 4) goals scored; 5) head-to-head results (only between two teams); 6) fewest red cards; 7) fewest yellow cards; 8) drawing of lots.<ref>{{cite web|url=https://conteudo.cbf.com.br/cdn/202403/20240317094857_834.pdf |title=Regulamento Específico da Competição Brasileiro Série A 2024 |publisher=CBF |language=Portuguese |date=16 March 2024}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_LIBG=green1 |text_LIBG=Qualification for [[2025 Copa Libertadores#Group stage|Copa Libertadores group stage]]
+<!--|col_LIB-CB=green1 |text_LIB-CB=Qualification for [[2025 Copa Libertadores#Group stage|Copa Libertadores group stage]]-->
+|col_LIB2=green2 |text_LIB2={{nowrap|Qualification for [[2025 Copa Libertadores#Second stage|Copa Libertadores second stage]]}}
+|col_CSA=blue1 |text_CSA=Qualification for [[2025 Copa Sudamericana#Group stage|Copa Sudamericana group stage]]
+|col_REL=red1 |text_REL=Relegation to [[2025 Campeonato Brasileiro Série B|Campeonato Brasileiro Série B]]
+|status_text_X=Assured of Copa Sudamericana, but may still qualify for Copa Libertadores
+|note_res_LIBG<!-- -CB-->=Botafogo and Flamengo qualified for the Copa Libertadores group stage by winning the [[2024 Copa Libertadores]] and the [[2024 Copa do Brasil]], respectively.
+}}</onlyinclude>
+
+== Results ==
+{{#invoke:Sports results|main
+|update=complete
+|source=[https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2024 CBF]
+|matches_style=FBR
+|team1=CAP |team2=ACG |team3=CAM |team4=BAH |team5=BOT |team6=COR |team7=CRI |team8=CRU |team9=CUI |team10=FLA |team11=FLU |team12=FOR |team13=GRE |team14=INT |team15=JUV |team16=PAL |team17=RBB |team18=SPA |team19=VAS |team20=VIT
+
+|name_CAP={{nowrap|[[Club Athletico Paranaense|Athletico Paranaense]]}}
+|name_ACG=[[Atlético Clube Goianiense|Atlético Goianiense]]
+|name_CAM=[[Clube Atlético Mineiro|Atlético Mineiro]]
+|name_BAH=[[Esporte Clube Bahia|Bahia]]
+|name_BOT=[[Botafogo de Futebol e Regatas|Botafogo]]
+|name_COR=[[Sport Club Corinthians Paulista|Corinthians]]
+|name_CRI=[[Criciúma Esporte Clube|Criciúma]]
+|name_CRU=[[Cruzeiro Esporte Clube|Cruzeiro]]
+|name_CUI=[[Cuiabá Esporte Clube|Cuiabá]]
+|name_FLA=[[CR Flamengo|Flamengo]]
+|name_FLU=[[Fluminense FC|Fluminense]]
+|name_FOR=[[Fortaleza Esporte Clube|Fortaleza]]
+|name_GRE=[[Grêmio FBPA|Grêmio]]
+|name_INT=[[SC Internacional|Internacional]]
+|name_JUV=[[Esporte Clube Juventude|Juventude]]
+|name_PAL=[[SE Palmeiras|Palmeiras]]
+|name_RBB=[[Red Bull Bragantino]]
+|name_SPA=[[São Paulo FC|São Paulo]]
+|name_VAS=[[CR Vasco da Gama|Vasco da Gama]]
+|name_VIT=[[Esporte Clube Vitória|Vitória]]
+
+|match_CAP_ACG=2–0
+|match_CAP_CAM=1–0
+|match_CAP_BAH=1–3
+|match_CAP_BOT=0–1
+|match_CAP_COR=1–1
+|match_CAP_CRI=3–1
+|match_CAP_CRU=3–0
+|match_CAP_CUI=4–0
+|match_CAP_FLA=1–1
+|match_CAP_FLU=1–1
+|match_CAP_FOR=1–1
+|match_CAP_GRE=0–2
+|match_CAP_INT=1–0
+|match_CAP_JUV=1–2
+|match_CAP_PAL=0–2
+|match_CAP_RBB=1–2
+|match_CAP_SPA=1–2
+|match_CAP_VAS=1–0
+|match_CAP_VIT=1–2
+
+|match_ACG_CAP=1–2
+|match_ACG_CAM=1–0
+|match_ACG_BAH=1–1
+|match_ACG_BOT=1–4
+|match_ACG_COR=2–2
+|match_ACG_CRI=1–2
+|match_ACG_CRU=0–1
+|match_ACG_CUI=0–0
+|match_ACG_FLA=1–2
+|match_ACG_FLU=1–0
+|match_ACG_FOR=3–1
+|match_ACG_GRE=1–1
+|match_ACG_INT=1–0
+|match_ACG_JUV=2–1
+|match_ACG_PAL=0–1
+|match_ACG_RBB=0–0
+|match_ACG_SPA=0–3
+|match_ACG_VAS=0–1
+|match_ACG_VIT=0–2
+
+|match_CAM_CAP=1–0
+|match_CAM_ACG=1–1
+|match_CAM_BAH=1–1
+|match_CAM_BOT=0–0
+|match_CAM_COR=2–1
+|match_CAM_CRI=1–1
+|match_CAM_CRU=[[Clássico Mineiro|3–0]]
+|match_CAM_CUI=1–1
+|match_CAM_FLA=[[Clube de Regatas do Flamengo–Clube Atlético Mineiro rivalry|2–4]]
+|match_CAM_FLU=0–2
+|match_CAM_FOR=1–1
+|match_CAM_GRE=2–1
+|match_CAM_INT=1–3
+|match_CAM_JUV=2–3
+|match_CAM_PAL=0–4
+|match_CAM_RBB=3–0
+|match_CAM_SPA=2–1
+|match_CAM_VAS=2–0
+|match_CAM_VIT=2–2
+
+|match_BAH_CAP=1–1
+|match_BAH_ACG=2–0
+|match_BAH_CAM=3–0
+|match_BAH_BOT=0–0
+|match_BAH_COR=0–1
+|match_BAH_CRI=1–0
+|match_BAH_CRU=4–1
+|match_BAH_CUI=1–2
+|match_BAH_FLA=0–2
+|match_BAH_FLU=2–1
+|match_BAH_FOR=1–0
+|match_BAH_GRE=1–0
+|match_BAH_INT=1–1
+|match_BAH_JUV=2–0
+|match_BAH_PAL=1–2
+|match_BAH_RBB=1–0
+|match_BAH_SPA=0–3
+|match_BAH_VAS=2–1
+|match_BAH_VIT=2–0
+
+|match_BOT_CAP=1–1
+|match_BOT_ACG=1–0
+|match_BOT_CAM=3–0
+|match_BOT_BAH=1–2
+|match_BOT_COR=2–1
+|match_BOT_CRI=1–1
+|match_BOT_CRU=0–3
+|match_BOT_CUI=0–0
+|match_BOT_FLA=4–1
+|match_BOT_FLU=1–0
+|match_BOT_FOR=2–0
+|match_BOT_GRE=0–0
+|match_BOT_INT=1–0
+|match_BOT_JUV=5–1
+|match_BOT_PAL=1–0
+|match_BOT_RBB=2–1
+|match_BOT_SPA=2–1
+|match_BOT_VAS=3–0
+|match_BOT_VIT=1–1
+
+|match_COR_CAP=5–2
+|match_COR_ACG=3–0
+|match_COR_CAM=0–0
+|match_COR_BAH=3–0
+|match_COR_BOT=0–1
+|match_COR_CRI=2–1
+|match_COR_CRU=2–1
+|match_COR_CUI=1–1
+|match_COR_FLA=2–1
+|match_COR_FLU=3–0
+|match_COR_FOR=0–0
+|match_COR_GRE=2–2
+|match_COR_INT=2–2
+|match_COR_JUV=1–1
+|match_COR_PAL=[[Paulista Derby|2–0]]
+|match_COR_RBB=1–1
+|match_COR_SPA=[[Clássico Majestoso|2–2]]
+|match_COR_VAS=3–1
+|match_COR_VIT=3–2
+
+|match_CRI_CAP=0–0
+|match_CRI_ACG=2–0
+|match_CRI_CAM=2–1
+|match_CRI_BAH=2–2
+|match_CRI_BOT=2–1
+|match_CRI_COR=2–4
+|match_CRI_CRU=1–0
+|match_CRI_CUI=2–5
+|match_CRI_FLA=0–3
+|match_CRI_FLU=1–1
+|match_CRI_FOR=1–1
+|match_CRI_GRE=0–1
+|match_CRI_INT=1–1
+|match_CRI_JUV=1–1
+|match_CRI_PAL=1–2
+|match_CRI_RBB=1–0
+|match_CRI_SPA=1–1
+|match_CRI_VAS=2–2
+|match_CRI_VIT=0–1
+
+|match_CRU_CAP=2–0
+|match_CRU_ACG=3–1
+|match_CRU_CAM=[[Clássico Mineiro|0–0]]
+|match_CRU_BAH=1–1
+|match_CRU_BOT=3–2
+|match_CRU_COR=3–0
+|match_CRU_CRI=2–1
+|match_CRU_CUI=2–1
+|match_CRU_FLA=0–1
+|match_CRU_FLU=2–0
+|match_CRU_FOR=1–2
+|match_CRU_GRE=1–1
+|match_CRU_INT=0–0
+|match_CRU_JUV=2–0
+|match_CRU_PAL=1–2
+|match_CRU_RBB=2–1
+|match_CRU_SPA=0–1
+|match_CRU_VAS=1–1
+|match_CRU_VIT=3–1
+
+|match_CUI_CAP=1–2
+|match_CUI_ACG=0–0
+|match_CUI_CAM=0–3
+|match_CUI_BAH=1–2
+|match_CUI_BOT=1–2
+|match_CUI_COR=0–1
+|match_CUI_CRI=2–1
+|match_CUI_CRU=0–0
+|match_CUI_FLA=1–2
+|match_CUI_FLU=0–1
+|match_CUI_FOR=5–0
+|match_CUI_GRE=1–3
+|match_CUI_INT=0–1
+|match_CUI_JUV=0–0
+|match_CUI_PAL=0–2
+|match_CUI_RBB=1–1
+|match_CUI_SPA=2–0
+|match_CUI_VAS=1–2
+|match_CUI_VIT=0–0
+
+|match_FLA_CAP=1–0
+|match_FLA_ACG=2–0
+|match_FLA_CAM=[[Clube de Regatas do Flamengo–Clube Atlético Mineiro rivalry|0–0]]
+|match_FLA_BAH=2–1
+|match_FLA_BOT=0–2
+|match_FLA_COR=2–0
+|match_FLA_CRI=2–1
+|match_FLA_CRU=2–1
+|match_FLA_CUI=1–1
+|match_FLA_FLU=[[Fla–Flu|0–2]]
+|match_FLA_FOR=1–2
+|match_FLA_GRE=2–1
+|match_FLA_INT=3–2
+|match_FLA_JUV=4–2
+|match_FLA_PAL=1–1
+|match_FLA_RBB=2–1
+|match_FLA_SPA=2–1
+|match_FLA_VAS=[[Clássico dos Milhões|1–1]]
+|match_FLA_VIT=2–2
+
+|match_FLU_CAP=1–0
+|match_FLU_ACG=1–2
+|match_FLU_CAM=2–2
+|match_FLU_BAH=1–0
+|match_FLU_BOT=0–1
+|match_FLU_COR=0–0
+|match_FLU_CRI=0–0
+|match_FLU_CRU=1–0
+|match_FLU_CUI=1–0
+|match_FLU_FLA=[[Fla–Flu|0–1]]
+|match_FLU_FOR=2–2
+|match_FLU_GRE=2–2
+|match_FLU_INT=1–1
+|match_FLU_JUV=1–1
+|match_FLU_PAL=1–0
+|match_FLU_RBB=2–2
+|match_FLU_SPA=2–0
+|match_FLU_VAS=2–1
+|match_FLU_VIT=0–1
+
+|match_FOR_CAP=1–0
+|match_FOR_ACG=3–1
+|match_FOR_CAM=1–1
+|match_FOR_BAH=4–1
+|match_FOR_BOT=1–1
+|match_FOR_COR=1–0
+|match_FOR_CRI=1–0
+|match_FOR_CRU=1–1
+|match_FOR_CUI=1–0
+|match_FOR_FLA=0–0
+|match_FOR_FLU=1–0
+|match_FOR_GRE=1–0
+|match_FOR_INT=3–0
+|match_FOR_JUV=2–1
+|match_FOR_PAL=3–0
+|match_FOR_RBB=1–1
+|match_FOR_SPA=1–0
+|match_FOR_VAS=3–0
+|match_FOR_VIT=3–1
+
+|match_GRE_CAP=2–0
+|match_GRE_ACG=3–1
+|match_GRE_CAM=2–3
+|match_GRE_BAH=0–2
+|match_GRE_BOT=1–2
+|match_GRE_COR=0–3
+|match_GRE_CRI=1–2
+|match_GRE_CRU=0–2
+|match_GRE_CUI=1–0
+|match_GRE_FLA=3–2
+|match_GRE_FLU=1–0
+|match_GRE_FOR=3–1
+|match_GRE_INT=[[Grenal|0–1]]
+|match_GRE_JUV=2–2
+|match_GRE_PAL=2–2
+|match_GRE_RBB=0–2
+|match_GRE_SPA=2–1
+|match_GRE_VAS=1–0
+|match_GRE_VIT=2–0
+
+|match_INT_CAP=2–2
+|match_INT_ACG=1–1
+|match_INT_CAM=1–2
+|match_INT_BAH=2–1
+|match_INT_BOT=0–1
+|match_INT_COR=1–0
+|match_INT_CRI=2–0
+|match_INT_CRU=1–0
+|match_INT_CUI=3–0
+|match_INT_FLA=1–1
+|match_INT_FLU=2–0
+|match_INT_FOR=2–1
+|match_INT_GRE=[[Grenal|1–0]]
+|match_INT_JUV=2–1
+|match_INT_PAL=1–1
+|match_INT_RBB=4–1
+|match_INT_SPA=0–0
+|match_INT_VAS=1–2
+|match_INT_VIT=3–1
+
+|match_JUV_CAP=1–1
+|match_JUV_ACG=1–0
+|match_JUV_CAM=1–1
+|match_JUV_BAH=2–1
+|match_JUV_BOT=3–2
+|match_JUV_COR=2–0
+|match_JUV_CRI=1–2
+|match_JUV_CRU=0–1
+|match_JUV_CUI=1–1
+|match_JUV_FLA=2–1
+|match_JUV_FLU=2–1
+|match_JUV_FOR=0–3
+|match_JUV_GRE=3–0
+|match_JUV_INT=1–3
+|match_JUV_PAL=3–5
+|match_JUV_RBB=1–1
+|match_JUV_SPA=0–0
+|match_JUV_VAS=2–0
+|match_JUV_VIT=1–1
+
+|match_PAL_CAP=0–2
+|match_PAL_ACG=3–1
+|match_PAL_CAM=2–1
+|match_PAL_BAH=2–0
+|match_PAL_BOT=1–3
+|match_PAL_COR=[[Paulista Derby|2–0]]
+|match_PAL_CRI=5–0
+|match_PAL_CRU=2–0
+|match_PAL_CUI=5–0
+|match_PAL_FLA=0–0
+|match_PAL_FLU=0–1
+|match_PAL_FOR=2–2
+|match_PAL_GRE=1–0
+|match_PAL_INT=0–1
+|match_PAL_JUV=3–1
+|match_PAL_RBB=2–1
+|match_PAL_SPA=[[Choque-Rei|2–1]]
+|match_PAL_VAS=2–0
+|match_PAL_VIT=0–2
+
+|match_RBB_CAP=1–0
+|match_RBB_ACG=3–1
+|match_RBB_CAM=1–2
+|match_RBB_BAH=2–1
+|match_RBB_BOT=0–1
+|match_RBB_COR=1–0
+|match_RBB_CRI=5–1
+|match_RBB_CRU=1–1
+|match_RBB_CUI=0–0
+|match_RBB_FLA=1–1
+|match_RBB_FLU=0–1
+|match_RBB_FOR=1–2
+|match_RBB_GRE=2–2
+|match_RBB_INT=2–2
+|match_RBB_JUV=2–1
+|match_RBB_PAL=0–0
+|match_RBB_SPA=1–1
+|match_RBB_VAS=2–1
+|match_RBB_VIT=2–1
+
+|match_SPA_CAP=2–1
+|match_SPA_ACG=1–0
+|match_SPA_CAM=2–2
+|match_SPA_BAH=3–1
+|match_SPA_BOT=2–2
+|match_SPA_COR=[[Clássico Majestoso|3–1]]
+|match_SPA_CRI=2–1
+|match_SPA_CRU=2–0
+|match_SPA_CUI=0–1
+|match_SPA_FLA=1–0
+|match_SPA_FLU=2–1
+|match_SPA_FOR=1–2
+|match_SPA_GRE=1–0
+|match_SPA_INT=1–3
+|match_SPA_JUV=1–2
+|match_SPA_PAL=[[Choque-Rei|0–0]]
+|match_SPA_RBB=2–0
+|match_SPA_VAS=3–0
+|match_SPA_VIT=2–1
+
+|match_VAS_CAP=2–1
+|match_VAS_ACG=2–2
+|match_VAS_CAM=2–0
+|match_VAS_BAH=3–2
+|match_VAS_BOT=1–1
+|match_VAS_COR=2–0
+|match_VAS_CRI=0–4
+|match_VAS_CRU=0–0
+|match_VAS_CUI=1–0
+|match_VAS_FLA=[[Clássico dos Milhões|1–6]]
+|match_VAS_FLU=2–0
+|match_VAS_FOR=2–0
+|match_VAS_GRE=2–1
+|match_VAS_INT=0–1
+|match_VAS_JUV=1–1
+|match_VAS_PAL=0–1
+|match_VAS_RBB=2–2
+|match_VAS_SPA=4–1
+|match_VAS_VIT=2–1
+
+|match_VIT_CAP=0–1
+|match_VIT_ACG=0–2
+|match_VIT_CAM=4–2
+|match_VIT_BAH=2–2
+|match_VIT_BOT=0–1
+|match_VIT_COR=1–2
+|match_VIT_CRI=2–1
+|match_VIT_CRU=2–2
+|match_VIT_CUI=1–0
+|match_VIT_FLA=1–2
+|match_VIT_FLU=2–1
+|match_VIT_FOR=2–0
+|match_VIT_GRE=1–1
+|match_VIT_INT=2–1
+|match_VIT_JUV=1–0
+|match_VIT_PAL=0–1
+|match_VIT_RBB=1–0
+|match_VIT_SPA=1–3
+|match_VIT_VAS=0–1
+}}
+
+==Season statistics==
+===Top scorers===
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Goals
+|-
+|rowspan="2"|1
+| align="left" |{{flagicon|BRA}} [[Yuri Alberto]]
+| align="left" |Corinthians
+|rowspan="2"|'''15'''
+|-
+| align="left" |{{flagicon|BRA}} [[Alerrandro]]
+| align="left" |Vitória
+|-
+|3
+| align="left" |{{flagicon|BRA}} [[Estêvão Willian|Estêvão]]
+| align="left" |Palmeiras
+|'''13'''
+|-
+|4
+| align="left" |{{flagicon|ARG}} [[Pablo Vegetti]]
+| align="left" |Vasco da Gama
+|'''12'''
+|-
+|rowspan="4"|5
+| align="left" |{{flagicon|BRA}} [[Pedro (footballer, born 1997)|Pedro]]
+| align="left" |Flamengo
+|rowspan="4"|'''11'''
+|-
+| align="left" |{{flagicon|BRA}} [[Wesley (footballer, born 1999)|Wesley]]
+| align="left" |Internacional
+|-
+| align="left" |{{flagicon|BRA}} [[Raphael Veiga]]
+| align="left" |Palmeiras
+|-
+| align="left" |{{flagicon|BRA}} [[Luciano (footballer, born 1993)|Luciano]]
+| align="left" |São Paulo
+|-
+|rowspan="4"|9
+| align="left" |{{flagicon|BRA}} [[Hulk (footballer)|Hulk]]
+| align="left" |Atlético Mineiro
+|rowspan="4"|'''10'''
+|-
+| align="left" |{{flagicon|ARG}} [[Rodrigo Garro]]
+| align="left" |Corinthians
+|-
+| align="left" |{{flagicon|ARG}} [[José Manuel López (footballer)|José Manuel López]]
+| align="left" |Palmeiras
+|-
+| align="left" |{{flagicon|BRA}} [[Lucas Moura]]
+| align="left" |São Paulo
+|}
+<small>Source: [https://www.soccerway.com/brazil/serie-a-2024/standings/ Soccerway]</small>
+
+===Top assists===
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Assists
+|-
+|1
+| align="left" |{{flagicon|ARG}} [[Rodrigo Garro]]
+| align="left" |Corinthians
+|'''10'''
+|-
+|2
+| align="left" |{{flagicon|BRA}} [[Estêvão Willian|Estêvão]]
+| align="left" |Palmeiras
+|'''9'''
+|-
+|rowspan="3"|3
+| align="left" |{{flagicon|VEN|football}} [[Jefferson Savarino]]
+| align="left" |Botafogo
+|rowspan="3"|'''7'''
+|-
+| align="left" |{{flagicon|BRA}} [[Matheus Pereira (footballer, born 1996)|Matheus Pereira]]
+| align="left" |Cruzeiro
+|-
+| align="left" |{{flagicon|BRA}} [[Paulo Henrique Ganso|Ganso]]
+| align="left" |Fluminense
+|-
+|rowspan="6"|6
+| align="left" |{{flagicon|BRA}} [[Cauly]]
+| align="left" |Bahia
+|rowspan="6"|'''6'''
+|-
+| align="left" |{{flagicon|BRA}} [[Jean Lucas (footballer, born 1998)|Jean Lucas]]
+| align="left" |Bahia
+|-
+| align="left" |{{flagicon|BRA}} [[Gerson (footballer, born 1997)|Gerson]]
+| align="left" |Flamengo
+|-
+| align="left" |{{flagicon|BRA}} [[João Lucas (footballer, born 1998)|João Lucas]]
+| align="left" |Juventude
+|-
+| align="left" |{{flagicon|ARG}} [[Tomás Pochettino]]
+| align="left" |Fortaleza
+|-
+| align="left" |{{flagicon|BRA}} [[Lucas Moura]]
+| align="left" |São Paulo
+|}
+<small>Source: [https://www.soccerway.com/brazil/serie-a-2024/standings/ Soccerway]</small>
+
+===Clean sheets===
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Clean<br />sheets
+|-
+|rowspan="2"|1
+| align="left" |{{flagicon|BRA}} [[John (footballer)|John]]
+| align="left" |Botafogo
+|rowspan="2"|'''16'''
+|-
+| align="left" |{{flagicon|BRA}} [[Weverton (footballer, born 1987)|Weverton]]
+| align="left" |Palmeiras
+|-
+|rowspan="2"|3
+| align="left" |{{flagicon|BRA}} [[Fábio (footballer, born 1980)|Fábio]]
+| align="left" |Fluminense
+|rowspan="2"|'''13'''
+|-
+| align="left" |{{flagicon|BRA}} [[João Ricardo (footballer, born 1988)|João Ricardo]]
+| align="left" |Fortaleza
+|-
+|rowspan="2"|5
+| align="left" |{{flagicon|BRA}} [[Marcos Felipe]]
+| align="left" |Bahia
+|rowspan="2"|'''9'''
+|-
+| align="left" |{{flagicon|BRA}} [[Walter (footballer, born 1987)|Walter]]
+| align="left" |Cuiabá
+|-
+|rowspan="6"|7
+| align="left" |{{flagicon|BRA}} [[Everson (footballer, born 1990)|Everson]]
+| align="left" |Atlético Mineiro
+|rowspan="6"|'''8'''
+|-
+| align="left" |{{flagicon|ARG}} [[Agustín Rossi (footballer)|Agustín Rossi]]
+| align="left" |Flamengo
+|-
+| align="left" |{{flagicon|URU}} [[Sergio Rochet]]
+| align="left" |Internacional
+|-
+| align="left" |{{flagicon|BRA}} [[Rafael (footballer, born 1989)|Rafael]]
+| align="left" |São Paulo
+|-
+| align="left" |{{flagicon|BRA}} [[Léo Jardim]]
+| align="left" |Vasco da Gama
+|-
+| align="left" |{{flagicon|BRA}} [[Lucas Arcanjo]]
+| align="left" |Vitória
+|}
+<small>Source: [https://fbref.com/en/comps/24/keepers/Serie-A-Stats#all_stats_keeper FBref.com]</small>
+
+==Awards==
+===Monthly awards===
+{| class="wikitable"
+|-
+!rowspan="2"|Month
+!colspan="2"|Player of the month
+!rowspan="2"|Ref.
+|-
+!Player
+!Club
+|-
+|April
+| {{flagicon|BRA}} [[Gustavo Scarpa]]
+|Atlético Mineiro
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/p/C7B51s1gLbX/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA== |title=Forte, vingador e #CraqueBetano do mês de abril! Scarpa deu um show nos gramados do #CampeonatoDoBrasileiro e foi eleito o jogador do primeiro mês da minha disputa! Diferenciado, né, @atletico?! 🐔 |website=Brasileirão Instagram |date=16 May 2024 |language=pt-br}}</ref>
+|-
+|May
+| {{flagicon|URU}} [[Nicolás de la Cruz]]
+|Flamengo
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/p/C8H_xmJPW8o/?utm_source=ig_web_copy_link |title=Craque do @flamengo e do @brasileirao! De La Cruz foi eleito o #CraqueBetano do mês de maio do #CampeonatoDoBrasileiro! ⚽️ |website=Brasileirão Instagram |date=12 June 2024 |language=pt-br}}</ref>
+|-
+|June
+| {{flagicon|BRA}} [[Pedro (footballer, born 1997)|Pedro]]
+|Flamengo
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/p/C9fUewdR33e/?utm_source=ig_web_copy_link |title=Reverência para o #CraqueBetano do mês de Junho! O artilheiro do @flamengo e da minha disputa! É o 9️⃣ bolado, né, Pedro?! ⚽️ |website=Brasileirão Instagram |date=16 June 2024 |language=pt-br}}</ref>
+|-
+|July
+| {{flagicon|BRA}} [[Pedro (footballer, born 1997)|Pedro]]
+|Flamengo
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/p/C-vXmc0vZsB/?utm_source=ig_web_copy_link |title=Artilheiro do Flamengo e do Brasileirão. Decisivo a todo momento! Pedro foi eleito o #CraqueBetano do mês de julho. ⚽️ |website=Brasileirão Instagram |date=16 July 2024 |language=pt-br}}</ref>
+|-
+|August
+| {{flagicon|BRA}} [[Luiz Henrique (footballer, born 2001)|Luiz Henrique]]
+|Botafogo
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/p/DAHN2Lwvvph/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA== |title=O cara do @botafogo! 🔥 O #CraqueBetano de agosto é do meu líder! Luiz Henrique brilhou em mais um mês e foi escolhido o melhor jogador! Parabéns! |website=Brasileirão Instagram |date=19 September 2024 |language=pt-br}}</ref>
+|-
+|September
+| {{flagicon|BRA}} [[Alan Patrick (footballer, born 1991)|Alan Patrick]]
+|Internacional
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/p/DA_KnCfv2U5/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA== |title=Nota 🔟! O craque do @scinternacional foi eleito o #JogadorBetanoDoMês de setembro no @brasileirao! Brilhando, @aptrick! |website=Brasileirão Instagram |date=11 October 2024 |language=pt-br}}</ref>
+|-
+|October
+| {{flagicon|BRA}} [[Gerson (footballer, born 1997)|Gerson]]
+|Flamengo
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/p/DCZk4Ujv8U8/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA== |title=O Jogador do mês de outubro. O craque @betano_brasil. O capitão do @flamengo! Que momento, Gerson! |website=Brasileirão Instagram |date=15 November 2024 |language=pt-br}}</ref>
+|-
+|}
+
+{| class="wikitable"
+|-
+!rowspan="2"|Month
+!colspan="2"|Goalkeeper of the month
+!rowspan="2"|Ref.
+|-
+!Player
+!Club
+|-
+|April
+| {{flagicon|BRA}} [[Bento (footballer)|Bento]]
+|Athletico Paranaense
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/p/C7CKs12gefE/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA== |title=O paredão do @athleticoparanaense tá demais! Bento brilhou no início da minha disputa e foi eleito o #GoleiroBetano do mês de abril. Passa nada, hein, Furacão?! 🌪️ |website=Brasileirão Instagram |date=16 May 2024 |language=pt-br}}</ref>
+|-
+|May
+| {{flagicon|BRA}} [[Bento (footballer)|Bento]]
+|Athletico Paranaense
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/p/C8IRg3bPpQU/?utm_source=ig_web_copy_link |title=Um furacão no gol! Bento foi eleito o goleiro @betano_brasil do mês de maio! É o paredão do @athleticoparanaense! 🧤 |website=Brasileirão Instagram |date=12 June 2024 |language=pt-br}}</ref>
+|-
+|June
+| {{flagicon|BRA}} [[Weverton (footballer, born 1987)|Weverton]]
+|Palmeiras
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/p/C9faNfzRmmG/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA== |title=Paredão Alviverde! Passa nada pelo #GoleiroBetano do mês de junho! Um show de defesas e segurança do goleirão do Palmeiras! 🧤 |website=Brasileirão Instagram |date=16 June 2024 |language=pt-br}}</ref>
+|-
+|July
+| {{flagicon|BRA}} [[João Ricardo (footballer, born 1988)|João Ricardo]]
+|Fortaleza
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/p/C-vKNAyxuVd/?utm_source=ig_web_copy_link |title=O paredão do Laion! João Ricardo foi eleito o #GoleiroBetano do mês de julho! Passa nada, segurança pura para o @fortalezaec! 🧤 |website=Brasileirão Instagram |date=16 July 2024 |language=pt-br}}</ref>
+|-
+|August
+| {{flagicon|BRA}} [[Hugo Souza]]
+|Corinthians
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/p/DAHGygePQ50/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA== |title=O paredão do @corinthians! Hugo Souza brilhou pelo Timão e foi eleito o #GoleiroBetano do mês de agosto! Passa nada! 🧤 |website=Brasileirão Instagram |date=19 September 2024 |language=pt-br}}</ref>
+|-
+|September
+| {{flagicon|BRA}} [[Weverton (footballer, born 1987)|Weverton]]
+|Palmeiras
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/p/DBoaHGNx73l/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA== |title=Troféu entregue para o Goleiro do mês de setembro do @brasileirao! O paredão do @palmeiras! 🧤 |website=Brasileirão Instagram |date=27 October 2024 |language=pt-br}}</ref>
+|-
+|October
+| {{flagicon|BRA}} [[Hugo Souza]]
+|Corinthians
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/p/DCZe6oxvNK4/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA== |title=O Goleiro @betano_brasil do mês de outubro! Paredão do Timão! Gigante Hugo Souza! 🧤 |website=Brasileirão Instagram |date=15 November 2024 |language=pt-br}}</ref>
+|-
+|}
+
+{| class="wikitable"
+|-
+!rowspan="2"|Month
+!colspan="2"|Young Player of the month
+!rowspan="2"|Ref.
+|-
+!Player
+!Club
+|-
+|April
+|{{flagicon|URU}} [[Mateo Ponte]]
+|Botafogo
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/reel/C6y_WZrRVqc/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA== |title=A joia do Fogão! Mateo Ponte ganhou o primeiro troféu Vale Investir da @binancebrasil em 2024! O atleta foi o eleito como destaque de abril! Incendeiaaaaa! 🔥 |website=Brasileirão Instagram |date=11 May 2024 |language=pt-br}}</ref>
+|-
+|May
+|{{flagicon|BRA}} [[Alisson Santana]]
+|Atlético Mineiro
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/reel/C79oazkxjq0/?utm_source=ig_web_copy_link |title=E o craque Vale Investir do mês de maio é do Galo! Alisson foi o eleito de vocês, torcedores! 🐔 |website=Brasileirão Instagram |date=9 June 2024 |language=pt-br}}</ref>
+|-
+|June
+|{{flagicon|BRA}} [[Kaiki Bruno]]
+|Cruzeiro
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/reel/C9Z7dWSRN0s/?utm_source=ig_web_copy_link |title=Chegou a hora de conhecer o Craque Vale Investir @binancebrasil do mês de junho! Tirou onda, Kaiki! 🦊 |website=Brasileirão Instagram |date=14 June 2024 |language=pt-br}}</ref>
+|-
+|July
+|{{flagicon|BRA}} [[Mateus Carvalho]]
+|Vasco da Gama
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/reel/C_DcR9VRQYR/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA== |title=Aquela resenha com o #CraqueValeInvestir do mês de julho no #BrasileirãoBetano com a @binancebrasil! 💢 |website=Brasileirão Instagram |date=24 August 2024 |language=pt-br}}</ref>
+|-
+|August
+|{{flagicon|BRA}} [[Estêvão Willian|Estêvão]]
+|Palmeiras
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/reel/C_n4RrVRQSs/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA== |title=A joia do Verdão! @estevaowilian_ foi eleito o craque Vale Investir @binancebrasil do mês de agosto! |website=Brasileirão Instagram |date=7 September 2024 |language=pt-br}}</ref>
+|-
+|September
+|{{flagicon|BRA}} [[Igor Jesus (footballer, born 2001)|Igor Jesus]]
+|Botafogo
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/reel/DAq4gt1PJ0_/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA== |title=RUFEM OS TAMBORES! 🥁🥁🥁 Você votou e a hora de conhecer o jogador revelação do mês de setembro chegou! E o vencedor do Prêmio Vale Investir de setembro da @binancebrasil é Igor Jesus 🏆 |website=Brasileirão Instagram |date=3 October 2024 |language=pt-br}}</ref>
+|-
+|October
+|{{flagicon|BRA}} [[Luiz Henrique (footballer, born 2001)|Luiz Henrique]]
+|Botafogo
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/p/DCHS6cRRPfl/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA== |title=O Pantera do @botafogo recebendo mais um troféu pra coleção! É o Craque Vale Investir @binancebrasil do mês de outubro do @brasileirao! 🙅🏿‍♂️ |website=Brasileirão Instagram |date=9 November 2024 |language=pt-br}}</ref>
+|-
+|}<!--
+
+{| class="wikitable"
+|-
+!rowspan="2"|Month
+!colspan="2"|Head Coach of the month
+!rowspan="2"|Ref.
+|-
+!Coach
+!Club
+|-
+|April
+|{{flagicon|BRA}} 
+|
+| align="center"|
+|-
+|}-->
+
+===Season awards===
+{| class="wikitable" style="text-align:center"
+|-
+! colspan="8" | [[Prêmio Craque do Brasileirão#Team of the Year|Série A Team of the Year]]<ref>{{cite web|url=https://ge.globo.com/futebol/brasileirao-serie-a/noticia/2024/12/08/selecao-do-brasileirao-2024-com-dominio-do-botafogo-veja-premiados.ghtml |title=Seleção do Brasileirão 2024: com domínio do Botafogo, veja premiados |website=GloboEsporte |date=8 December 2024 |language=pt}}</ref>
+|-
+!Goalkeeper
+| colspan="7" | {{flagicon|BRA}} [[John (footballer)|John]] (Botafogo)
+|-
+!Defenders
+| colspan="3" | {{flagicon|BRA}} [[Wesley França]] (Flamengo)
+| colspan="2" | {{flagicon|ARG}} [[Alexander Barboza]] (Botafogo)
+| {{flagicon|ANG}} [[Bastos (footballer, born 1991)|Bastos]] (Botafogo)
+| {{flagicon|ARG}} [[Alexandro Bernabei]] (Internacional)
+|-
+!Midfielders
+| colspan="3" | {{flagicon|ARG}} [[Rodrigo Garro]] (Corinthians)
+| {{flagicon|BRA}} [[Gerson (footballer, born 1997)|Gerson]] (Flamengo)
+| colspan="2" |{{flagicon|BRA}} [[Marlon Freitas]] (Botafogo)
+| {{flagicon|BRA}} [[Alan Patrick (footballer, born 1991)|Alan Patrick]] (Internacional)
+|-
+!Forwards
+| colspan="5" | {{flagicon|BRA}} '''[[Luiz Henrique (footballer, born 2001)|Luiz Henrique]]''' (Botafogo)
+| colspan="2" | {{flagicon|BRA}} [[Estêvão Willian|Estêvão]] (Palmeiras)
+|}
+Player marked '''bold''' won the "Best Player of the season award".
+
+==Attendances==
+{{row counter|{| class{{=}}"wikitable sortable"
+!#!!Club!!Average attendance<ref>[https://www.worldfootball.net/competition/co112/se66971/attendance/ worldfootball.net]</ref>
+|-
+| style{{=}}"text-align:center;"| _row_count || [[CR Flamengo|Flamengo]] || 54,337
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Sport Club Corinthians Paulista|Corinthians]] || 43,612
+|-
+| style{{=}}"text-align:center;"| _row_count || [[São Paulo FC|São Paulo]] || 39,966
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Esporte Clube Bahia|Bahia]] || 36,202
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Fluminense FC|Fluminense]] || 34,502
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Fortaleza Esporte Clube|Fortaleza]] || 31,934
+|-
+| style{{=}}"text-align:center;"| _row_count || [[SE Palmeiras|Palmeiras]] || 31,558
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Cruzeiro Esporte Clube|Cruzeiro]] || 31,389
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Club Athletico Paranaense|Athletico Paranaense]] || 30,581
+|-
+| style{{=}}"text-align:center;"| _row_count || [[SC Internacional|Internacional]] || 29,301
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Botafogo de Futebol e Regatas|Botafogo]] || 28,604
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Clube Atlético Mineiro|Atlético Mineiro]] || 27,662
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Esporte Clube Vitória|Vitória]] || 23,273
+|-
+| style{{=}}"text-align:center;"| _row_count || [[CR Vasco da Gama|Vasco da Gama]] || 20,969
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Grêmio FBPA|Grêmio]] || 20,381
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Criciúma Esporte Clube|Criciúma]] || 14,651
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Esporte Clube Juventude|Juventude]] || 8,692
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Atlético Clube Goianiense|Atlético Goianiense]] || 8,616
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Cuiabá Esporte Clube|Cuiabá]] || 7,536
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Red Bull Bragantino]] || 6,020
+|-
+|} }}
+
+==References==
+{{Reflist}}
+
+{{Campeonato Brasileiro Série A}}
+{{2024 in Brazilian football}}
+{{2024 in South American football (CONMEBOL)}}
+
+{{DEFAULTSORT:2024 Campeonato Brasileiro Serie A}}
+[[Category:2024 in Brazilian football]]
+[[Category:2024 in South American football leagues|Brazil]]
+[[Category:Campeonato Brasileiro Série A seasons]]
+[[Category:2024 in Brazilian football leagues|1]]

@@ -1,0 +1,1560 @@
+{{Short description|Football competition held in Brazil}}
+{{Infobox football league season
+| competition = [[Campeonato Brasileiro Série B]]
+| season = [[2026 in Brazilian football|2026]]
+| dates = {{nowrap|21 March – 28 November}}
+| winners = [[Grêmio Novorizontino|Novorizontino]] {{small|(1st title)}}
+| promoted = [[Fortaleza Esporte Clube|Fortaleza]]<br>[[Esporte Clube Juventude|Juventude]]<br>[[Grêmio Novorizontino|Novorizontino]]<br>[[Vila Nova Futebol Clube|Vila Nova]]
+| relegated = [[América Futebol Clube (MG)|América Mineiro]]<br>[[Avaí FC|Avaí]]<br>[[Londrina Esporte Clube|Londrina]]<br>[[Associação Atlética Ponte Preta|Ponte Preta]]
+| matches = 384
+| total goals = 899
+| league topscorer = 
+| biggest home win = {{nowrap|[[Vila Nova Futebol Clube|Vila Nova]] 6–0 [[Associação Atlética Ponte Preta|Ponte Preta]]}}<br>{{small|R23, 19 August}}<br>[[Londrina Esporte Clube|Londrina]] 6–0 [[Associação Atlética Ponte Preta|Ponte Preta]]<br>{{small|R28, 15 September}}
+| biggest away win = 
+| highest scoring = 
+| longest wins = 6 games<br>[[Criciúma Esporte Clube|Criciúma]]
+| longest unbeaten = 17 games<br>[[Fortaleza Esporte Clube|Fortaleza]]
+| longest winless = 22 games<br>[[Associação Atlética Ponte Preta|Ponte Preta]]
+| longest losses = 8 games<br>[[Associação Atlética Ponte Preta|Ponte Preta]]
+| highest attendance = 
+| lowest attendance = 
+| attendance = 
+| average attendance = 
+| prevseason = [[2025 Campeonato Brasileiro Série B|2025]]
+| nextseason = [[2027 Campeonato Brasileiro Série B|2027]]
+}}
+
+The '''2026 [[Campeonato Brasileiro Série B]]''' was a football competition held in Brazil, equivalent to the second division. The competition began on 21 March and ended on 28 November.<ref>{{cite web|url=https://www.cnnbrasil.com.br/esportes/futebol/veja-todas-as-datas-do-novo-calendario-do-futebol-brasileiro-em-2026/|title=Veja todas as datas do novo calendário do futebol brasileiro em 2026|trans-title=Check out all dates of the new calendar of Brazilian football in 2026|publisher=[[CNN Brasil]]|language=pt-BR|date=4 October 2025|accessdate=26 November 2025}}</ref>
+
+Twenty teams competed in the tournament, twelve returning from the [[2025 Campeonato Brasileiro Série B|2025]] season, four promoted from the [[2025 Campeonato Brasileiro Série C]] ([[Londrina Esporte Clube|Londrina]], [[Clube Náutico Capibaribe|Náutico]], [[Associação Atlética Ponte Preta|Ponte Preta]] and [[São Bernardo Futebol Clube|São Bernardo]]),<ref>{{cite web|url=https://ge.globo.com/pe/futebol/brasileirao-serie-c/noticia/2025/10/11/serie-c-quatro-clubes-conquistam-acesso-para-a-serie-b-2026.ghtml|title=Série C: quatro clubes conquistam acesso para a Série B 2026|trans-title=Série C: four clubs achieve promotion to the 2026 Série B|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=11 October 2025|accessdate=26 November 2025}}</ref> and four relegated from the [[2025 Campeonato Brasileiro Série A]] ([[Esporte Clube Juventude|Juventude]], [[Sport Club do Recife|Sport]], [[Fortaleza Esporte Clube|Fortaleza]], and [[Ceará Sporting Club|Ceará]]).
+
+==Teams==
+Twenty teams competed in the league – twelve teams from the previous season, as well as four teams promoted from the [[2025 Campeonato Brasileiro Série C|Série C]], and four teams relegated from the [[2025 Campeonato Brasileiro Série A|Série A]].
+
+{{Location map+ |Brazil |width=535|float=right |caption=Location of teams in '''2026 Série B''' |places=
+{{location map~ |Brazil |lat=-19.908583 |long=-43.917882 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''{{nowrap|[[América Futebol Clube (MG)|América Mineiro]]}}'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-21.127544 |long=-44.243462 |label=<div style="font-size:80%;position:relative;right:0px;bottom:0px">'''[[Athletic Club (MG)|Athletic]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-16.670006 |long=-49.284378 |label=<div style="font-size:80%;position:relative;left:1px;top:1px">'''{{nowrap|[[Atlético Clube Goianiense|Atlético Goianiense]]}}'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-27.6665386 |long=-48.5338405 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Avaí FC|Avaí]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-21.2021264 |long=-47.7901447 |label=<div style="font-size:80%;position:relative;left:4px;bottom:4px">'''[[Botafogo Futebol Clube (SP)|Botafogo-SP]]'''</div> |position=left |mark=Arrows 12x12 se.svg}}
+{{location map~ |Brazil |lat=-3.807278 |long=-38.5246218 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Ceará Sporting Club|Ceará]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-9.6706219 |long=-35.7618023 |label=<div style="font-size:80%;position:relative;right:1px;top:0px">'''[[Clube de Regatas Brasil|CRB]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-28.6845169 |long=-49.3676877 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Criciúma Esporte Clube|Criciúma]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-15.6040194 |long=-56.1216245 |label=<div style="font-size:80%;position:relative;left:1px;top:1px">'''[[Cuiabá Esporte Clube|Cuiabá]]'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-3.807278 |long=-38.5246218 |label=<div style="font-size:80%;position:relative;left:2px;top:1px">'''[[Fortaleza Esporte Clube|Fortaleza]]'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-16.7103308 |long=-49.2611809 |label=<div style="font-size:80%;position:relative;left:0px;bottom:16px">'''[[Goiás Esporte Clube|Goiás]]'''</div> |position=bottom |mark=Arrows 12x12 n.svg}}
+{{location map~ |Brazil |lat=-29.1624 |long=-51.1762|label=<div style="font-size:80%;position:relative;left:0px;bottom:16px">'''[[Esporte Clube Juventude|Juventude]]'''</div>|position=bottom |mark=Arrows 12x12 n.svg}}
+{{location map~ |Brazil |lat=-23.2823595 |long=-51.1649186 |label=<div style="font-size:80%;position:relative;left:3px;bottom:4px">'''[[Londrina Esporte Clube|Londrina]]'''</div> |position=left |mark=Arrows 12x12 se.svg}}
+{{location map~ |Brazil |lat=-8.0405575 |long=-34.8990065 |label=<div style="font-size:80%;position:relative;left:2px;top:0px">'''[[Clube Náutico Capibaribe|Náutico]]'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-21.4675943 |long=-49.2338761 |label=<div style="font-size:80%;position:relative;left:3px;top:5px">'''[[Grêmio Novorizontino|Novorizontino]]'''</div> |position=left |mark=Arrows 12x12 ne.svg}}
+{{location map~ |Brazil |lat=-25.1160561 |long=-50.1566541 |label=<div style="font-size:80%;position:relative;left:4px;bottom:4px">{{nowrap|'''[[Operário Ferroviário Esporte Clube|Operário Ferroviário]]'''}}</div> |position=left |mark=Arrows 12x12 se.svg}}
+{{location map~ |Brazil |lat=-22.9131183 |long=-47.0530183 |label=<div style="font-size:80%;position:relative;right:0px;top:0px">'''[[Associação Atlética Ponte Preta|Ponte Preta]]'''</div> |position=right|mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-23.7038523 |long=-46.5442450 |label=<div style="font-size:80%;position:relative;right:0px;bottom:-2px">'''[[São Bernardo Futebol Clube|São Bernardo]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-8.050000 |long=-34.900002 |label=<div style="font-size:80%;position:relative;right:1px;top:2px">'''[[Sport Club do Recife|Sport]]'''</div> |position=right|mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-16.672774 |long=-49.237484 |label=<div style="font-size:80%;position:relative;right:4px;bottom:4px">'''[[Vila Nova Futebol Clube|Vila Nova]]'''</div> |position=right|mark=Arrows 12x12 sw.svg}}
+}}
+{{col-begin|width=auto}}
+{{col-break}}
+{| class="wikitable"
+! align="center" |Pos.
+! width="300" |Relegated from [[2025 Campeonato Brasileiro Série A|2025 Série A]]
+|- style="background: #FF8888;"
+|17th
+|'''[[Ceará Sporting Club|Ceará]]'''
+|- style="background: #FF8888;" 
+|18th
+|'''[[Fortaleza Esporte Clube|Fortaleza]]'''
+|- style="background: #FF8888;" 
+|19th
+|'''[[Esporte Clube Juventude|Juventude]]'''
+|- style="background: #FF8888;"
+|20th
+|'''[[Sport Club do Recife|Sport]]'''
+|- style="background: #FF8888;"
+|}
+{{col-break}}
+{| class="wikitable"
+! align="center" |Pos.
+! width="300" |Promoted from [[2025 Campeonato Brasileiro Série C|2025 Série C]]
+|- style="background: #ACE1AF;"
+|1st
+|'''[[Associação Atlética Ponte Preta|Ponte Preta]]'''
+|- style="background: #ACE1AF;"
+|2nd
+|'''[[Londrina Esporte Clube|Londrina]]'''
+|- style="background: #ACE1AF;"
+|3rd
+|'''[[Clube Náutico Capibaribe|Náutico]]'''
+|- style="background: #ACE1AF;"
+|4th
+|'''[[São Bernardo Futebol Clube|São Bernardo]]'''
+|}
+{{col-end}}
+
+===Number of teams by state===
+{| class="wikitable" style="text-align:center"
+|-
+! Number<br>of teams
+! [[States of Brazil|State]]
+! Team(s)
+|-
+|4
+|align=left|{{flag|São Paulo}} || [[Botafogo Futebol Clube (SP)|Botafogo-SP]], [[Grêmio Novorizontino|Novorizontino]], [[Associação Atlética Ponte Preta|Ponte Preta]] and [[São Bernardo Futebol Clube|São Bernardo]]
+|-
+|3
+|align=left|{{flag|Goiás}} || [[Atlético Clube Goianiense|Atlético Goianiense]], [[Goiás Esporte Clube|Goiás]] and [[Vila Nova Futebol Clube|Vila Nova]]
+|-
+|rowspan=5|2
+|align=left|{{flag|Ceará}} || [[Ceará Sporting Club|Ceará]] and [[Fortaleza Esporte Clube|Fortaleza]]
+|-
+|align=left|{{flag|Minas Gerais}} || [[América Futebol Clube (MG)|América Mineiro]] and [[Athletic Club (MG)|Athletic]]
+|-
+|align=left|{{flag|Paraná}} || [[Londrina Esporte Clube|Londrina]] and [[Operário Ferroviário Esporte Clube|Operário Ferroviário]]
+|-
+|align=left|{{flag|Pernambuco}} || [[Clube Náutico Capibaribe|Náutico]] and [[Sport Club do Recife|Sport]]
+|-
+|align=left|{{flag|Santa Catarina}} || [[Avaí FC|Avaí]] and [[Criciúma Esporte Clube|Criciúma]]
+|-
+|rowspan=3|1
+|align=left|{{flag|Alagoas}} || [[Clube de Regatas Brasil|CRB]]
+|-
+|align=left|{{flag|Mato Grosso}} || [[Cuiabá Esporte Clube|Cuiabá]]
+|-
+|align=left|{{flag|Rio Grande do Sul}}||[[Esporte Clube Juventude|Juventude]]
+|}
+{{clear}}
+
+===Stadiums and locations===
+{| class="wikitable sortable" |
+! Team
+! Home city
+! State
+! Stadium
+! Capacity
+|-
+| [[América Futebol Clube (MG)|América Mineiro]]
+| [[Belo Horizonte]]
+|rowspan=2| {{flag|Minas Gerais}}
+| [[Arena Independência]]
+| align=center | 23,018
+|-
+| [[Athletic Club (MG)|Athletic]]
+| [[São João del-Rei]]
+| [[Estádio Joaquim Portugal|Arena Sicredi]]
+| align=center | 6,000
+|-
+| [[Atlético Clube Goianiense|Atlético Goianiense]]
+| [[Goiânia]]
+| {{flag|Goiás}}
+| [[Estádio Antônio Accioly|Antônio Accioly]]
+| align=center | 12,500
+|-
+| [[Avaí FC|Avaí]]
+| [[Florianópolis]]
+| {{flag|Santa Catarina}}
+| [[Estádio da Ressacada|Ressacada]]
+| align=center | 17,826
+|-
+| [[Botafogo Futebol Clube (SP)|Botafogo-SP]]
+| [[Ribeirão Preto]]
+| {{flag|São Paulo}}
+| [[Estádio Santa Cruz|Santa Cruz]]
+| align=center | 29,292
+|-
+| [[Ceará Sporting Club|Ceará]]
+| [[Fortaleza]]
+| {{flag|Ceará}}
+| [[Castelão (Ceará)|Castelão]]
+| align=center | 57,876
+|-
+| [[Clube de Regatas Brasil|CRB]]
+| [[Maceió]]
+| {{flag|Alagoas}}
+| [[Estádio Rei Pelé|Rei Pelé]]
+| align=center | 17,126
+|-
+| [[Criciúma Esporte Clube|Criciúma]]
+| [[Criciúma]]
+| {{flag|Santa Catarina}}
+| [[Estádio Heriberto Hülse|Heriberto Hülse]]
+| align=center | 19,225
+|-
+| [[Cuiabá Esporte Clube|Cuiabá]]
+| [[Cuiabá]]
+| {{flag|Mato Grosso}}
+| [[Arena Pantanal]]
+| align=center | 44,000
+|-
+| [[Fortaleza Esporte Clube|Fortaleza]]
+| [[Fortaleza]]
+| {{flag|Ceará}}
+| [[Castelão (Ceará)|Castelão]]
+| align=center | 57,876
+|-
+| [[Goiás Esporte Clube|Goiás]]
+| [[Goiânia]]
+| {{flag|Goiás}}
+| [[Estádio da Serrinha]]
+| align=center | 14,450
+|-
+| [[Esporte Clube Juventude|Juventude]]
+| [[Caxias do Sul]]
+| {{flag|Rio Grande do Sul}}
+| [[Estádio Alfredo Jaconi|Alfredo Jaconi]]
+| align=center | 19,924
+|-
+| [[Londrina Esporte Clube|Londrina]]
+| [[Londrina]]
+| {{flag|Paraná}}
+| [[Estádio do Café]]
+| align=center | 31,000
+|-
+| [[Clube Náutico Capibaribe|Náutico]] 
+| [[Recife]]
+| {{flag|Pernambuco}}
+| [[Estádio dos Aflitos|Aflitos]]
+| align=center | 22,856
+|-
+| [[Grêmio Novorizontino|Novorizontino]]
+| [[Novo Horizonte, São Paulo|Novo Horizonte]]
+| {{flag|São Paulo}}
+| [[Estádio Doutor Jorge Ismael de Biasi|Doutor Jorge Ismael de Biasi]]
+| align=center | 16,000
+|-
+| [[Operário Ferroviário Esporte Clube|Operário Ferroviário]] 
+| [[Ponta Grossa]]
+| {{flag|Paraná}}
+| [[Estádio Germano Krüger|Germano Krüger]]
+| align=center | 10,632
+|-
+| [[Associação Atlética Ponte Preta|Ponte Preta]]
+| [[Campinas]]
+| rowspan=2|{{flag|São Paulo}}
+| [[Estádio Moisés Lucarelli|Moisés Lucarelli]]
+| align=center | 19,728
+|-
+| [[São Bernardo Futebol Clube|São Bernardo]]
+| [[São Bernardo do Campo]]
+| [[Estádio 1º de Maio (São Bernardo do Campo)|1º de Maio]]
+| align=center | 15,159
+|-
+| [[Sport Club do Recife|Sport]]
+| [[Recife]]
+| {{flag|Pernambuco}}
+| [[Estádio Ilha do Retiro|Ilha do Retiro]]
+| align=center |32,983
+|-
+| [[Vila Nova Futebol Clube|Vila Nova]]
+| [[Goiânia]]
+| {{flag|Goiás}}
+| [[Estádio Onésio Brasileiro Alvarenga|Onésio Brasileiro Alvarenga]]
+| align=center | 6,500
+|}
+
+==Personnel and kits==
+On 25 September 2026, the Brazilian government announced a provisional measure banning online sportsbooks from operating in Brazil.<ref>{{cite web|url=https://www.jusbrasil.com.br/legislacao/7404475977/medida-provisoria-1394-26 |title=MEDIDA PROVISÓRIA Nº 1.394, DE 25 DE SETEMBRO DE 2026 |publisher=Jusbrasil |date=25 September 2026 |language=pt}}</ref> As a result, several Série B football teams terminated their agreements with sportsbooks and, consequently, were left without main sponsors on their uniforms. The teams that had agreements with online sportsbooks were: América Mineiro (Betbra), Athletic (Betnacional), Atlético Goianiense (Blaze), Avaí (1pra1.Bet), Ceará (Esportes da Sorte), CRB (Bolsa de Aposta), Criciúma (Bolsa de Aposta), Goiás (Viva Sorte Bet), Náutico (Esportes da Sorte), Sport (Betnacional), and Vila Nova (Bet dá Sorte).<ref>{{cite web|title=Futebol: 32 times das séries A, B e C são patrocinados por bets; governo anuncia proibição |url=https://agenciadenoticias.uniceub.br/esportes/futebol-32-times-das-series-a-b-e-c-sao-patrocinados-por-bets-governo-anuncia-proibicao/ |publisher=Agência de Notícias CEUB |date=25 September 2026 |language=pt}}</ref>
+
+{|class="wikitable sortable"|
+!Team
+!Head coach
+!Captain
+!Kit manufacturer
+!Kit main sponsor
+!Other sponsors
+|-
+|América Mineiro
+|{{flagicon|BRA}} [[Moacir Júnior]]
+|{{flagicon|BRA}} [[Willian (footballer, born 1986)|Willian Bigode]]<!--[[Alê (footballer, born 1990)|Alê]]-->
+|Volt Sport
+|''None''
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Oficial Sport, Hospital na Residência, Bizz Internet, North Tecnologia
+* '''Back:''' Direcional, Proativa
+* '''Sleeves:''' Supermercados BH
+* '''Shorts:''' New Four, UniCesumar
+* '''Socks:''' ''None''
+* '''Number:''' ''None''
+}}
+}}
+|-
+|Athletic
+|{{flagicon|BRA}} [[Alex (footballer, born 1977)|Alex]]
+|{{flagicon|BRA}} [[Zeca (footballer, born 1994)|Zeca]]
+|Kick Ball
+|[[Athletic Club (MG)|Esquadrão 1909]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Conect@, Topps, MM Aluguel de Carros, Croques, Multimarcas Consórcios, Grupo Ascenário
+* '''Back:''' [[São João del Rei|Visite São João del Rei]]
+* '''Sleeves:''' Sicredi, Construtora Conde de Aguiar
+* '''Shorts:''' Café Soberano, Dark Wolf Nutrition, Salgados Maxter Gourmet
+* '''Socks:''' Soccer Grass
+* '''Number:''' ''None''
+}}
+}}
+|-
+|Atlético Goianiense
+|{{flagicon|BRA}} [[Roger (footballer, born 1985)|Roger Silva]]
+|{{flagicon|BRA}} [[Gustavo Coutinho]]
+|Dragão Premium{{efn|name=CMK|Club manufactured kit}}
+|IPM
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' [[Unimed (organization)|Unimed]], Câmara Municipal de Goiânia, Prefeitura de Goiânia, Governo de Goiás
+* '''Sleeves:''' Cristal Alimentos
+* '''Shorts:''' ''None''
+* '''Socks:''' ''None''
+* '''Number:''' LinQ Telecom
+}}
+}}
+|-
+|Avaí
+|{{flagicon|BRA}} [[Marquinhos (footballer, born 1981)|Marquinhos]] (caretaker)
+|{{flagicon|BRA}} [[Zé Ricardo (footballer, born 1996)|Zé Ricardo]]
+|Volt Sport
+|Ringgo
+|{{collapsible list|{{smalldiv|
+* '''Front:''' WOA
+* '''Back:''' Grupo Dimas, Legacy Comex
+* '''Sleeves:''' Liderança
+* '''Shorts:''' UniCesumar
+* '''Socks:''' ''None''
+* '''Number:''' ''None''
+}}
+}}
+|-
+|Botafogo-SP
+|{{flagicon|BRA}} [[Cláudio Tencati]]
+|{{flagicon|BRA}} [[Patrick Brey]]
+|Volt Sport
+|''None''
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Nicnet, Quintal Shopping dos Pisos
+* '''Back:''' ''None''
+* '''Sleeves:''' Sermed Saúde
+* '''Shorts:''' ''None''
+* '''Socks:''' ''None''
+* '''Number:''' ''None''
+}}
+}}
+|-
+|Ceará
+|{{flagicon|BRA}} [[Anderson Batatais]] (caretaker)
+|{{flagicon|BRA}} [[Luiz Otávio (footballer, born 1988)|Luiz Otávio]]
+|[[Diadora]]
+|''None''
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Banco Genial, Mercadão São Luiz
+* '''Back:''' Hidracor, [[Unimed (organization)|Unimed]]
+* '''Sleeves:''' Prefeitura de Fortaleza, Governo do Estado do Ceará
+* '''Shorts:''' Normatel Home Center
+* '''Socks:''' ''None''
+* '''Number:''' Voke
+}}
+}}
+|-
+|CRB
+|{{flagicon|BRA}} [[Fábio Matias]]
+|{{flagicon|BRA}} [[Fábio Alemão]]
+|Regatas{{efn|name=CMK}}
+|''None''
+|{{collapsible list|{{smalldiv|
+* '''Front:''' GWM Cycosa, Lojas Guido
+* '''Back:''' Suporte Saúde, Coringa, [[Alagoas|Governo de Alagoas]], [[Maceió|Prefeitura de Maceió]], GWM Cycosa
+* '''Sleeves:''' ''None''
+* '''Shorts:''' Telesil, UniCesumar, Prevencor, Cooperativa Pindorama, Alagoas Energia
+* '''Socks:''' ''None''
+* '''Number:''' QualiCoco
+}}
+}}
+|-
+|Criciúma
+|{{flagicon|BRA}} [[Umberto Louzer]]
+|{{flagicon|BRA}} [[Rodrigo (footballer, born 1987)|Rodrigo]]
+|Volt Sport
+|Hipper Freios
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Alfamaq Equipamentos, GWM Tozzo, Sicredi
+* '''Back:''' Cristalcopo, Brametal, Budny Tratores
+* '''Sleeves:''' Anjo Tintas
+* '''Shorts:''' Embrasil, Baldissera Empreendimentos
+* '''Socks:''' ''None''
+* '''Number:''' [[Unimed (organization)|Unimed]]
+}}
+}}
+|-
+|Cuiabá
+|{{flagicon|BRA}} [[Eduardo Barros]]
+|{{flagicon|BRA}} [[Raul (footballer, born 1996)|Raul]]
+|[[Kappa (brand)|Kappa]]
+|[[Cuiabá Esporte Clube|Dourado]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Sicredi, Agro Amazônia
+* '''Back:''' Sicredi, Conheça Mato Grosso
+* '''Sleeves:''' ''None''
+* '''Shorts:''' Conheça Mato Grosso
+* '''Socks:''' ''None''
+* '''Number:''' ''None''
+}}
+}}
+|-
+|Fortaleza
+|{{flagicon|ARG}} [[Juan Pablo Vojvoda]]
+|{{flagicon|BRA}} [[Lucas Sasha]]
+|Volt Sport
+|Santana Textiles
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Mercadão São Luiz, Banco Inter, Governo do Estado do Ceará
+* '''Back:''' Ingresse, [[Unimed (organization)|Unimed]]
+* '''Sleeves:''' Prefeitura de Fortaleza, [[Fortaleza Esporte Clube|Fechados Até o Fim]]
+* '''Shorts:''' Normatel Home Center, UniCesumar, Hantec Markets
+* '''Socks:''' Consórcio Tradição
+* '''Number:''' Ftrade Brasil
+}}
+}}
+|-
+|Goiás
+|{{flagicon|BRA}} [[Mozart (footballer)|Mozart]]
+|{{flagicon|BRA}} [[Tadeu (footballer, born 1992)|Tadeu]]
+|[[Diadora]]
+|''None''
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Viva Sorte, Câmara Municipal de Goiânia, Prefeitura de Goiânia, Governo de Goiás
+* '''Back:''' Italac, ADGM Sports,[[Unimed (organization)|Unimed]]
+* '''Sleeves:''' Cristal Alimentos
+* '''Shorts:''' ''None''
+* '''Socks:''' Vedacil
+* '''Number:''' ''None''
+}}
+}}
+|-
+|Juventude
+|{{flagicon|BRA}} [[Maurício Barbieri]]
+|{{flagicon|BRA}} [[Alan Ruschel]]
+|19treze{{efn|name=CMK}}
+|''None''
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' RodOil, Humana Saúde
+* '''Sleeves:''' ''None''
+* '''Shorts:''' UniCesumar
+* '''Socks:''' ''None''
+* '''Number:''' ''None''
+}}
+}}
+|-
+|Londrina
+|{{flagicon|BRA}} [[Hugo Emanuel Barros Chacon|Hugo Chacon]] (caretaker)
+|{{flagicon|BRA}} [[Wallace (footballer, born 1987)|Wallace]]
+|[[Athleta (association football brand)|Athleta]]
+|''None''
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Sicoob Ouro Verde, Rolemar
+* '''Back:''' Costa Rica Malhas, Pado, [[Unimed (organization)|Unimed]]
+* '''Sleeves:''' Super Muffato
+* '''Shorts:''' UniCesumar, Clinoage
+* '''Socks:''' ''None''
+* '''Number:''' ''None''
+}}
+}}
+|-
+|Náutico
+|{{flagicon|BRA}} [[Bruno Pivetti]]
+|{{flagicon|BRA}} [[Jean Carlos (footballer, born 1992)|Jean Carlos]]
+|[[Reebok]]<ref>{{Cite web |last=Esporte |first=Redação Máquina do |date=2026-04-23 |title=Reebok garante visibilidade na Série B e lançará nova camisa do Náutico na próxima semana |url=https://maquinadoesporte.com.br/futebol/reebok-garante-visibilidade-na-serie-b-e-lanca-nova-camisa-do-nautico-dia-29/ |access-date=2026-05-25 |website=Máquina do Esporte |language=pt-BR}}</ref>
+|''None''
+|{{collapsible list|{{smalldiv|
+* '''Front:''' TopField, Super Cimed
+* '''Back:''' Prefeitura do Recife 
+* '''Sleeves:''' Real Hospital Português
+* '''Shorts:''' Lideri Telecom, Dragão
+* '''Socks:''' Ovos São Luis
+* '''Number:''' ''None''
+}}
+}}
+|-
+|Novorizontino
+|{{flagicon|BRA}} [[Enderson Moreira]]
+|{{flagicon|BRA}} [[Robson (footballer, born 1991)|Robson]]<!--[[Eduardo Brock]]-->
+|Physicus
+|[[StoneX Group Inc.|StoneX]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Açúcar Santa Isabel, Grupo ENG, Fass Agro
+* '''Back:''' Maturatta Friboi, Physicus, DS Tecnologia Automotiva
+* '''Sleeves:''' Kodilar Alimentos
+* '''Shorts:''' Guaraná Poty
+* '''Socks:''' Kodilar Alimentos
+* '''Number:''' Oquei Telecom
+}}
+}}
+|-
+|Operário Ferroviário
+|{{flagicon|BRA}} [[Alberto Valentim]]
+|{{flagicon|BRA}} [[Gabriel Boschilia]]
+|Karilu
+|Espaço Smart
+|{{collapsible list|{{smalldiv|
+* '''Front:''' GMAD, [[Philips]] Áudio e Vídeo
+* '''Back:''' Sicredi, Proadec, [[Makita]]
+* '''Sleeves:''' Águia Sistemas, Guararapes, Embrasil, [[Aiwa]], [[Midea Group]]
+* '''Shorts:''' Keima Um Lojão, FatalFans, Rendicolla
+* '''Socks:''' FatalFans
+* '''Number:''' Espaço Smart
+}}
+}}
+|-
+|Ponte Preta
+|{{flagicon|BRA}} [[Gilson Kleina]]
+|{{flagicon|BRA}} [[Élvis (footballer, born 1990)|Élvis]]
+|[[Diadora]]
+|Crear Empreendimentos
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Única Saúde, Pavinc, Melo Brasio Holding
+* '''Back:''' Day Pharma
+* '''Sleeves:''' ''None''
+* '''Shorts:''' Única Saúde, Guaraná Poty
+* '''Socks:''' ''None''
+* '''Number:''' ''None''
+}}
+}}
+|-
+|São Bernardo
+|{{flagicon|BRA}} [[Vinícius Bergantin]]
+|{{flagicon|BRA}} [[Foguinho (footballer, born 1992)|Foguinho]]
+|Junpe
+|Magnum SCD
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Amao Nutrition
+* '''Back:''' Champion Relógios
+* '''Sleeves:''' ''None''
+* '''Shorts:''' Magnum SCD
+* '''Socks:''' ''None''
+* '''Number:''' ''None''
+}}
+}}
+|-
+|Sport
+|{{flagicon|ARG}} [[Mariano Soso]]
+|{{flagicon|BRA}} [[Marcelo Benevenuto]]
+|[[Kappa (brand)|Kappa]]
+|Moura Dubeux
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Mood
+* '''Back:''' UniCesumar, Zé Delivery, BaladAPP
+* '''Sleeves:''' ''None''
+* '''Shorts:''' Real Hospital Português
+* '''Socks:''' ''None''
+* '''Number:''' ''None''
+}}
+}}
+|-
+|Vila Nova
+|{{flagicon|BRA}} [[Guto Ferreira]]
+|{{flagicon|BRA}} [[Marquinhos Gabriel]]<!--[[João Vieira (footballer, born 1997)|João Vieira]]-->
+|Volt Sport
+|BYD Saga
+|{{collapsible list|{{smalldiv|
+* '''Front:'''  Cash Cash, Ingresso SA, Tintas Luztol, Câmara Municipal de Goiânia, Prefeitura de Goiânia, AUVP, Governo de Goiás
+* '''Back:''' BCJ, Oficial Sport, [[Unimed (organization)|Unimed]]
+* '''Sleeves:''' Cristal Alimentos, Milky Moo, Fokus
+* '''Shorts:''' UniCesumar, Grupo F8, Fórmula Distribuidora
+* '''Socks:''' ''None''
+* '''Number:''' FatalFans
+}}
+}}
+|}
+;Notes
+{{notelist}}
+
+===Coaching changes===
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing head coach
+!Manner of departure
+!Date of vacancy
+!Position in table
+!Incoming head coach
+!Date of appointment
+!Ref
+|-
+|Botafogo-SP
+|{{flagicon|BRA}} [[Ivan Izzo]]
+|End of caretaker spell
+|23 November 2025
+|rowspan="8"|''Pre-season''
+|{{flagicon|BRA}} [[Cláudio Tencati]]
+|24 November 2025
+|<ref>{{cite web|url=https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2025/11/24/botafogo-sp-anuncia-claudio-tencati-um-dia-apos-confirmar-permanencia-na-serie-b.ghtml|title=Botafogo-SP anuncia Cláudio Tencati um dia após confirmar permanência na Série B|trans-title=Botafogo-SP announce Cláudio Tencati one day after confirming permanence in the Série B|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=24 November 2025|accessdate=26 November 2025}}</ref>
+|-
+|Avaí
+|{{flagicon|BRA}} [[Vinícius Bergantin]]
+|rowspan="2"|End of contract
+|28 November 2025
+|{{flagicon|BRA}} [[Cauan de Almeida]]
+|2 December 2025
+|<ref>{{cite web|url=https://ge.globo.com/sc/futebol/times/avai/noticia/2025/11/28/bergantin-recebe-proposta-para-trabalhar-com-tite-na-europa-e-nao-fica-no-avai.ghtml|title=Bergantin recebe proposta para trabalhar com Tite e não fica no Avaí|trans-title=Bergantin receives an offer to work with Tite and does not stay at Avaí|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=28 November 2025|accessdate=2 December 2025}}</ref><ref>{{cite web|url=https://ge.globo.com/sc/futebol/times/avai/noticia/2025/12/02/avai-encaminha-a-contratacao-do-tecnico-cauan-de-almeida-ex-portuguesa.ghtml|title=Avaí anuncia a contratação do técnico Cauan de Almeida, ex-Portuguesa|trans-title=Avaí announce the signing of head coach Cauan de Almeida, formerly of Portuguesa|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=2 December 2025|accessdate=3 December 2025}}</ref>
+|-
+|Juventude
+|{{flagicon|BRA}} [[Thiago Carpini]]
+|rowspan="2"|7 December 2025
+|{{flagicon|BRA}} [[Maurício Barbieri]]
+|11 December 2025
+|<ref>{{cite web|url=https://ge.globo.com/rs/futebol/times/juventude/noticia/2025/12/04/carpini-anuncia-saida-do-juventude-ao-fim-do-brasileirao.ghtml|title=Carpini anuncia saída do Juventude ao fim do Brasileirão|trans-title=Carpini announces departure from Juventude at the end of the ''Brasileirão''|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=4 December 2025|accessdate=6 December 2025}}</ref><ref>{{cite web|url=https://ge.globo.com/rs/futebol/times/juventude/noticia/2025/12/11/juventude-anuncia-o-tecnico-mauricio-barbieri.ghtml|title=Juventude anuncia o técnico Maurício Barbieri|trans-title=Juventude announce the head coach Maurício Barbieri|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=11 December 2025|accessdate=12 December 2025}}</ref>
+|-
+|Sport
+|{{flagicon|BRA}} [[César Lucena]]
+|End of caretaker spell
+|{{flagicon|BRA}} [[Roger (footballer, born 1985)|Roger Silva]]
+|21 December 2025
+|<ref name=Roger>{{cite web|url=https://ge.globo.com/pe/futebol/noticia/2025/12/22/sport-acerta-a-contratacao-do-tecnico-roger-silva-ex-londrina.ghtml|title=Sport acerta a contratação do técnico Roger Silva, ex-Londrina|trans-title=Sport sign head coach Roger Silva, formerly of Londrina|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=21 December 2025|accessdate=22 December 2025}}</ref>
+|-
+|Goiás
+|{{flagicon|BRA}} [[Fábio Carille]]
+|Mutual agreement
+|8 December 2025
+|{{flagicon|BRA}} [[Daniel Paulista]]
+|9 December 2025
+|<ref>{{cite web|url=https://ge.globo.com/go/futebol/times/goias/noticia/2025/12/08/goias-oficializa-saida-do-tecnico-fabio-carille.ghtml|title=Goiás oficializa saída do técnico Fábio Carille|trans-title=Goiás turn official the departure of head coach Fábio Carille|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=8 December 2025|accessdate=12 December 2025}}</ref><ref>{{cite web|url=https://ge.globo.com/go/futebol/times/goias/noticia/2025/12/09/goias-anuncia-contratacao-do-tecnico-daniel-paulista.ghtml|title=Goiás anuncia contratação do técnico Daniel Paulista|trans-title=Goiás announce the signing of head coach Daniel Paulista|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=9 December 2025|accessdate=12 December 2025}}</ref>
+|-
+|Ceará
+|{{flagicon|BRA}} [[Léo Condé]]
+|rowspan="2"|End of contract
+|10 December 2025
+|{{flagicon|BRA}} [[Mozart (footballer)|Mozart]]
+|12 December 2025
+|<ref>{{cite web|url=https://ge.globo.com/ce/futebol/times/ceara/noticia/2025/12/10/leo-conde-deixa-o-ceara-apos-rebaixamento-para-serie-b.ghtml|title=Léo Condé deixa o Ceará após rebaixamento para Série B|trans-title=Léo Condé leaves Ceará after relegation to the Série B|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=10 December 2025|accessdate=11 December 2025}}</ref><ref>{{cite web|url=https://www.cearasc.com/noticia/mozart-e-o-novo-treinador-do-ceara-e-comandara-o-t|title=Mozart é o novo treinador do Ceará e comandará o Time do Povo em 2026|trans-title=Mozart is the new head coach of Ceará and will be in charge of the ''Time do Povo'' in 2026|publisher=Ceará SC|language=pt-BR|date=12 December 2025|accessdate=14 December 2025}}</ref>
+|-
+|Fortaleza
+|{{flagicon|ARG}} [[Martín Palermo]]
+|11 December 2025
+|{{flagicon|BRA}} [[Thiago Carpini]]
+|11 December 2025
+|<ref>{{cite web|url=https://fortaleza1918.com.br/obrigado-martin-palermo/|title=Obrigado, Martín Palermo!|trans-title=Thank you, Martín Palermo!|publisher=Fortaleza EC|language=pt-BR|date=11 December 2025|accessdate=11 December 2025}}</ref><ref>{{cite web|url=https://fortaleza1918.com.br/thiago-carpini-e-o-novo-tecnico-do-fortaleza/|title=Thiago Carpini é o novo técnico do Fortaleza|trans-title=Thiago Carpini is the new head coach of Fortaleza|publisher=Fortaleza EC|language=pt-BR|date=11 December 2025|accessdate=11 December 2025}}</ref>
+|-
+|Londrina
+|{{flagicon|BRA}} [[Roger (footballer, born 1985)|Roger Silva]]
+|Signed by Sport
+|21 December 2025
+|{{flagicon|BRA}} [[Allan Aal]]
+|30 December 2025
+|<ref name=Roger/><ref>{{cite web|url=https://www.londrinaesporteclube.com.br/noticia/2025/12/30/allan-aal-e-o-novo-treinador-do-tubarao|title=Allan Aal é o novo treinador do Tubarão|trans-title=Allan Aal is the new head coach of the ''Tubarão''|publisher=Londrina EC|language=pt-BR|date=30 December 2025|accessdate=31 December 2025}}</ref>
+|-
+|Operário Ferroviário
+|{{flagicon|BRA}} [[Alex (footballer, born 1977)|Alex]]
+|Sacked
+|18 January 2026
+|rowspan="5"|''State leagues''
+|{{flagicon|BRA}} [[Luizinho Lopes]]{{efn-lr|[[Schumacher (footballer)|Schumacher]] was the caretaker head coach in a [[Campeonato Paranaense]] match against [[FC Cascavel]] on 21 January.}}
+|20 January 2026
+|<ref>{{cite web|url=https://ge.globo.com/pr/futebol/times/operario-pr/noticia/2026/01/18/operario-pr-demite-tecnico-alex-apos-nova-derrota-no-paranaense.ghtml|title=Operário-PR demite técnico Alex após nova derrota no Paranaense|trans-title=Operário-PR sack head coach Alex after new defeat in the Paranaense|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=18 January 2026|accessdate=19 January 2026}}</ref><ref>{{cite web|url=https://operarioferroviario.com.br/luizinho-lopes-e-o-novo-treinador-do-elenco-profissional-do-fantasma/|title=Luizinho Lopes é o novo treinador do elenco profissional do Fantasma|trans-title=Luizinho Lopes is the new head coach of the first team of ''Fantasma''|publisher=Operário Ferroviário EC|language=pt-BR|date=20 January 2026|accessdate=21 January 2026}}</ref>
+|-
+|Ponte Preta
+|{{flagicon|BRA}} [[Marcelo Fernandes]]
+|rowspan="2"|Mutual agreement
+|15 February 2026
+|{{flagicon|BRA}} [[Rodrigo Santana (footballer)|Rodrigo Santana]]
+|22 February 2026
+|<ref>{{cite web|url=https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/02/15/marcelo-fernandes-anuncia-saida-da-ponte-preta-levarei-o-clube-no-coracao.ghtml|title=Marcelo Fernandes anuncia saída da Ponte Preta: "Levarei o clube no coração"|trans-title=Marcelo Fernandes announces departure from Ponte Preta: "I will carry the club in my heart"|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=15 February 2026|accessdate=18 February 2026}}</ref><ref>{{cite web|url=https://ge.globo.com/sp/campinas-e-regiao/futebol/noticia/2026/02/22/rodrigo-santana-fecha-para-ser-o-novo-tecnico-da-ponte-e-se-despede-do-volta-redonda.ghtml|title=Rodrigo Santana fecha para ser o novo técnico da Ponte e se despede do Volta Redonda|trans-title=Rodrigo Santana agrees to become the new head coach of Ponte and bids farewell from Volta Redonda|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=22 February 2026|accessdate=23 February 2026}}</ref>
+|-
+|Athletic
+|{{flagicon|POR}} [[Rui Duarte (footballer, born 1978)|Rui Duarte]]
+|17 February 2026
+|{{flagicon|BRA}} [[Alex (footballer, born 1977)|Alex]]
+|21 February 2026
+|<ref>{{cite web|url=https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/times/athletic-club/noticia/2026/02/17/rui-duarte-nao-e-mais-tecnico-do-athletic.ghtml|title=Rui Duarte não é mais técnico do Athletic|trans-title=Rui Duarte is no longer the head coach of Athletic|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=17 February 2026|accessdate=18 February 2026}}</ref><ref>{{cite web|url=https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/noticia/2026/02/21/athletic-anuncia-alex-como-novo-tecnico.ghtml|title=Athletic anuncia Alex como novo técnico|trans-title=Athletic announce Alex as new head coach|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=21 February 2026|accessdate=23 February 2026}}</ref>
+|-
+|Atlético Goianiense
+|{{flagicon|BRA}} [[Rafael Lacerda]]
+|rowspan="2"|Sacked
+|7 March 2026
+|{{flagicon|BRA}} [[Eduardo Souza (football manager)|Eduardo Souza]]
+|10 March 2026
+|<ref>{{cite web|url=https://ge.globo.com/go/futebol/times/atletico-go/noticia/2026/03/07/atletico-go-demite-lacerda-apos-perder-jogo-de-ida-da-final-para-o-goias.ghtml|title=Atlético-GO demite Lacerda após perder jogo de ida da final para o Goiás|trans-title=Atlético-GO sack Lacerda after losing the first leg of the finals to Goiás|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=7 March 2026|accessdate=11 March 2026}}</ref><ref>{{cite web|url=https://ge.globo.com/sc/futebol/times/barra-sc/noticia/2026/03/10/barra-se-despede-de-eduardo-souza-tecnico-campeao-da-serie-d-e-catarinense.ghtml|title=Barra se despede de Eduardo Souza, técnico campeão da Série D e Catarinense|trans-title=Barra bid farewell from Eduardo Souza, head coach champion of the Série D and the Catarinense|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=10 March 2026|accessdate=11 March 2026}}</ref>
+|-
+|rowspan="2"|Vila Nova
+|{{flagicon|BRA}} [[Umberto Louzer]]
+|18 March 2026
+|{{flagicon|BRA}} [[Ariel Mamede]] (caretaker)
+|18 March 2026
+|<ref>{{cite web|url=https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/03/18/vila-nova-demite-umberto-louzer-apos-eliminacao-na-copa-do-brasil.ghtml|title=Vila Nova demite Umberto Louzer após eliminação na Copa do Brasil|trans-title=Vila Nova sack Umberto Louzer after elimination in the Copa do Brasil|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=18 March 2026|accessdate=20 March 2026}}</ref>
+|-
+|{{flagicon|BRA}} [[Ariel Mamede]] (caretaker)
+|End of caretaker spell
+|22 March 2026
+|9th
+|{{flagicon|BRA}} [[Guto Ferreira]]
+|22 March 2026
+|<ref>{{cite web|url=https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/03/22/vila-nova-acerta-a-contratacao-do-tecnico-guto-ferreira.ghtml|title=Vila Nova anuncia a contratação do técnico Guto Ferreira|trans-title=Vila Nova announce the signing of head coach Guto Ferreira|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=22 March 2026|accessdate=23 March 2026}}</ref>
+|-
+|Sport
+|{{flagicon|BRA}} [[Roger (footballer, born 1985)|Roger Silva]]
+|rowspan="3"|Sacked
+|23 March 2026
+|13th
+|{{flagicon|BRA}} [[Márcio Goiano]]{{efn-lr|Originally as caretaker head coach, appointed on a permanent basis on 16 April 2026.<ref>{{cite web|url=https://ge.globo.com/pe/futebol/times/sport/noticia/2026/04/16/sport-decide-efetivar-marcio-goiano.ghtml|title=Sport efetiva Márcio Goiano como técnico|trans-title=Sport permanently appoint Márcio Goiano as head coach|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=16 April 2026|accessdate=19 April 2026}}</ref>}}
+|23 March 2026
+|<ref>{{cite web|url=https://ge.globo.com/pe/futebol/times/sport/noticia/2026/03/23/roger-silva-e-demitido-do-sport.ghtml|title=Técnico Roger Silva é demitido do Sport|trans-title=Head coach Roger Silva is sacked from Sport|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=23 March 2026|accessdate=24 March 2026}}</ref><ref>{{cite web|url=https://jc.uol.com.br/blog-do-torcedor/sport/2026/03/23/apos-saida-de-roger-sport-aposta-em-confianca-no-elenco-para-comecar-bem-na-copa-do-nordeste.html|title=Após saída de Roger, Sport aposta em confiança no elenco para começar bem na Copa do Nordeste|trans-title=After Roger's departure, Sport bet on trust in the squad to start the Copa do Nordeste on a high|publisher=JC|language=pt-BR|date=23 March 2026|accessdate=24 March 2026}}</ref>
+|-
+|América Mineiro
+|{{flagicon|BRA}} [[Alberto Valentim]]
+|12 April 2026
+|rowspan="3"|19th
+|{{flagicon|BRA}} [[Roger (footballer, born 1985)|Roger Silva]]
+|13 April 2026
+|<ref>{{cite web|url=https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/brasileirao-serie-b/noticia/2026/04/12/america-mg-demite-alberto-valentim-apos-derrota-para-o-novorizontino.ghtml|title=América-MG demite Alberto Valentim após derrota para o Novorizontino|trans-title=América-MG sack Alberto Valentim after defeat to Novorizontino|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=12 April 2026|accessdate=13 April 2026}}</ref><ref>{{cite web|url=https://ge.globo.com/futebol/times/america-mg/noticia/2026/04/13/america-mg-anuncia-roger-silva-ex-sport.ghtml|title=América-MG anuncia Roger Silva, ex-Sport|trans-title=América-MG announce Roger Silva, formerly of Sport|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=13 April 2026|accessdate=14 April 2026}}</ref>
+|-
+|Londrina
+|{{flagicon|BRA}} [[Allan Aal]]
+|4 May 2026
+|{{flagicon|BRA}} [[Rogério Micale]]
+|8 May 2026
+|<ref>{{cite web|url=https://ge.globo.com/pr/futebol/times/londrina/noticia/2026/05/04/londrina-anuncia-a-saida-do-tecnico-allan-aal.ghtml|title=Londrina anuncia a saída do técnico Allan Aal|trans-title=Londrina announce the departure of head coach Allan Aal|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=4 May 2026|accessdate=8 May 2026}}</ref><ref>{{cite web|url=https://ge.globo.com/pr/futebol/times/londrina/noticia/2026/05/08/londrina-anuncia-rogerio-micale-para-o-comando-tecnico-na-serie-b.ghtml|title=Londrina anuncia o campeão olímpico Rogério Micale como novo técnico|trans-title=Londrina announce the Olympic champion Rogério Micale as new head coach|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=8 May 2026|accessdate=8 May 2026}}</ref>
+|-
+|Ponte Preta
+|{{flagicon|BRA}} [[Rodrigo Santana (footballer)|Rodrigo Santana]]
+|Resigned
+|26 May 2026
+|{{flagicon|BRA}} [[Édson Boaro]] (caretaker)
+|28 May 2026
+|<ref>{{cite web|url=https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/05/26/sem-oficializar-saida-de-rodrigo-santana-ponte-inicia-busca-por-novo-tecnico-veja-nomes.ghtml|title=Ponte anuncia saída de Rodrigo Santana e inicia busca por novo técnico; veja nomes|trans-title=Ponte announce departure of Rodrigo Santana and start searching for new head coach; see names|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=26 May 2026|accessdate=29 May 2026}}</ref>
+|-
+|América Mineiro
+|{{flagicon|BRA}} [[Roger (footballer, born 1985)|Roger Silva]]
+|Mutual agreement
+|29 May 2026
+|20th
+|{{flagicon|BRA}} [[Umberto Louzer]]
+|31 May 2026
+|<ref>{{cite web|url=https://ge.globo.com/futebol/times/america-mg/noticia/2026/05/30/america-mg-anuncia-saida-do-tecnico-roger-silva.ghtml|title=América-MG anuncia saída do técnico Roger Silva|trans-title=América-MG announce the departure of head coach Roger Silva|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=30 May 2026|accessdate=7 June 2026}}</ref><ref>{{cite web|url=https://ge.globo.com/futebol/times/america-mg/noticia/2026/05/31/america-mg-anuncia-contratacao-do-tecnico-umberto-louzer-para-a-vaga-de-roger-silva.ghtml|title=América-MG anuncia a contratação do técnico Umberto Louzer para a vaga de Roger Silva|trans-title=América-MG announce the signing of head coach Umberto Louzer for Roger Silva's place|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=31 May 2026|accessdate=7 June 2026}}</ref>
+|-
+|Ceará
+|{{flagicon|BRA}} [[Mozart (footballer)|Mozart]]
+|Sacked
+|31 May 2026
+|13th
+|{{flagicon|BRA}} [[Anderson Batatais]] (caretaker)
+|5 June 2026
+|<ref>{{cite web|url=https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/05/31/mozart-deixa-o-comando-do-ceara-apos-derrota-para-operario.ghtml|title=Mozart deixa o comando do Ceará após derrota para Operário-PR|trans-title=Mozart leaves the command of Ceará after defeat to Operário-PR|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=31 May 2026|accessdate=7 June 2026}}</ref><ref>{{cite web|url=https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/06/05/ceara-mantem-busca-por-novo-treinador-cinco-dias-apos-demissao-de-mozart.ghtml|title=Ceará mantém busca por novo treinador cinco dias após demissão de Mozart|trans-title=Ceará keep the search for new head coach five days after Mozart's dismissal|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=5 June 2026|accessdate=7 June 2026}}</ref>
+|-
+|Ponte Preta
+|{{flagicon|BRA}} [[Édson Boaro]]
+|End of caretaker spell
+|11 June 2026
+|19th
+|{{flagicon|BRA}} [[Márcio Zanardi]]
+|11 June 2026
+|<ref>{{cite web|url=https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/06/11/ponte-preta-anuncia-marcio-zanardi-como-novo-tecnico.ghtml|title=Ponte Preta anuncia Márcio Zanardi como novo técnico|trans-title=Ponte Preta announce Márcio Zanardi as new head coach|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=11 June 2026|accessdate=11 June 2026}}</ref>
+|-
+|Atlético Goianiense
+|{{flagicon|BRA}} [[Eduardo Souza (football manager)|Eduardo Souza]]
+|Mutual agreement
+|14 June 2026
+|rowspan="2"|12th
+|{{flagicon|BRA}} [[Renan (footballer, born January 1985)|Renan Brito]] (caretaker)
+|16 June 2026
+|<ref>{{cite web|url=https://ge.globo.com/go/futebol/times/atletico-go/noticia/2026/06/14/eduardo-souza-deixa-o-atletico-go-apos-empate-com-o-crb-pela-serie-b.ghtml|title=Eduardo Souza deixa o Atlético-GO após empate com o CRB|trans-title=Eduardo Souza leaves Atlético-GO after draw with CRB|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=14 June 2026|accessdate=15 June 2026}}</ref><ref>{{cite web|url=https://ge.globo.com/go/futebol/times/atletico-go/noticia/2026/06/16/sem-pressa-para-contratar-atletico-go-tera-renan-como-tecnico-contra-o-sport.ghtml|title=Sem pressa para contratar, Atlético-GO terá Renan como técnico contra o Sport|trans-title=In no rush to sign anyone, Atlético-GO will have Renan as head coach against Sport|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=16 June 2026|accessdate=17 June 2026}}</ref>
+|-
+|Goiás
+|{{flagicon|BRA}} [[Daniel Paulista]]
+|Sacked
+|24 June 2026
+|{{flagicon|BRA}} [[Mozart (footballer)|Mozart]]
+|rowspan="2"|25 June 2026
+|<ref>{{cite web|url=https://ge.globo.com/go/futebol/times/goias/noticia/2026/06/24/daniel-paulista-deixa-o-comando-do-goias-apos-sequencia-sem-vitorias-na-serie-b.ghtml|title=Daniel Paulista deixa o comando do Goiás após sequência sem vitórias na Série B|trans-title=Daniel Paulista leaves the command of Goiás after winless run in the Série B|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=24 June 2026|accessdate=26 June 2026}}</ref><ref>{{cite web|url=https://ge.globo.com/go/futebol/times/goias/noticia/2026/06/25/goias-anuncia-a-contratacao-do-tecnico-mozart-ex-ceara.ghtml|title=Goiás anuncia a contratação do técnico Mozart, ex-Ceará|trans-title=Goiás announce the signing of head coach Mozart, formerly of Ceará|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=25 June 2026|accessdate=26 June 2026}}</ref>
+|-
+|Ceará
+|{{flagicon|BRA}} [[Anderson Batatais]]
+|End of caretaker spell
+|25 June 2026
+|14th
+|{{flagicon|BRA}} [[Daniel Paulista]]
+|<ref>{{cite web|url=https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/06/25/ceara-anuncia-treinador-daniel-paulista-ate-dezembro-de-2026.ghtml|title=Ceará anuncia treinador Daniel Paulista até dezembro de 2026|trans-title=Ceará announce head coach Daniel Paulista until December 2026|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=25 June 2026|accessdate=26 June 2026}}</ref>
+|-
+|Sport
+|{{flagicon|BRA}} [[Márcio Goiano]]
+|rowspan="3"|Sacked
+|29 June 2026
+|8th
+|{{flagicon|BRA}} [[Gilmar Dal Pozzo]]
+|30 June 2026
+|<ref>{{cite web|url=https://ge.globo.com/pe/futebol/times/sport/noticia/2026/06/29/sport-demite-tecnico-marcio-goiano.ghtml|title=Sport demite técnico Márcio Goiano|trans-title=Sport sack head coach Márcio Goiano|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=29 June 2026|accessdate=30 June 2026}}</ref><ref>{{cite web|url=https://sportrecife.com.br/futebol/gilmar-dal-pozzo-e-o-novo-tecnico-do-sport/|title=Gilmar Dal Pozzo é o novo técnico do Sport|trans-title=Gilmar Dal Pozzo is the new head coach of Sport|publisher=Sport Club do Recife|language=pt-BR|date=30 June 2026|accessdate=2 July 2026}}</ref>
+|-
+|CRB
+|{{flagicon|BRA}} [[Eduardo Barroca]]
+|4 July 2026
+|14th
+|{{flagicon|BRA}} [[Fábio Matias]]
+|5 July 2026
+|<ref>{{cite web|url=https://ge.globo.com/al/futebol/times/crb/noticia/2026/07/04/crb-anuncia-a-saida-do-tecnico-eduardo-barroca.ghtml|title=CRB anuncia a saída do técnico Eduardo Barroca|trans-title=CRB announce the departure of head coach Eduardo Barroca|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=4 July 2026|accessdate=7 July 2026}}</ref><ref>{{cite web|url=https://ge.globo.com/al/futebol/times/crb/noticia/2026/07/05/presidente-do-crb-anuncia-contratacao-do-tecnico-fabio-matias.ghtml|title=Presidente do CRB anuncia a contratação do técnico Fábio Matias, ex-Chapecoense e Botafogo|trans-title=CRB's president announces the signing of head coach Fábio Matias, formerly of Chapecoense and Botafogo|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=5 July 2026|accessdate=7 July 2026}}</ref>
+|-
+|Avaí
+|{{flagicon|BRA}} [[Cauan de Almeida]]
+|6 July 2026
+|18th
+|{{flagicon|BRA}} [[Allan Aal]]
+|9 July 2026
+|<ref>{{cite web|url=https://ge.globo.com/sc/futebol/times/avai/noticia/2026/07/06/avai-demite-tecnico-cauan-de-almeida-apos-derrota-na-serie-b.ghtml|title=Avaí demite técnico Cauan de Almeida após derrota na Série B|trans-title=Avaí sack head coach Cauan de Almeida after defeat in the Série B|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=6 July 2026|accessdate=7 July 2026}}</ref><ref>{{cite web|url=https://ge.globo.com/sc/futebol/times/avai/noticia/2026/07/09/avai-anuncia-a-contratacao-do-tecnico-allan-aal.ghtml|title=Avaí anuncia a contratação do técnico Allan Aal|trans-title=Avaí announce the signing of head coach Allan Aal|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=9 July 2026|accessdate=11 July 2026}}</ref>
+|-
+|Atlético Goianiense
+|{{flagicon|BRA}} [[Renan (footballer, born January 1985)|Renan Brito]]
+|End of caretaker spell
+|7 July 2026
+|13th
+|{{flagicon|BRA}} [[Roger (footballer, born 1985)|Roger Silva]]
+|7 July 2026
+|<ref>{{cite web|url=https://ge.globo.com/go/futebol/times/atletico-go/noticia/2026/07/07/atletico-go-contrata-o-tecnico-roger-silva-ex-sport-e-america-mg.ghtml|title=Atlético-GO contrata o técnico Roger Silva, ex-Sport e América-MG|trans-title=Atlético-GO sign the hed coach Roger Silva, formerly of Sport and América-MG|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=7 July 2026|accessdate=11 July 2026}}</ref>
+|-
+|rowspan="2"|Fortaleza
+|{{flagicon|BRA}} [[Thiago Carpini]]
+|Sacked
+|23 July 2026
+|5th
+|{{flagicon|BRA}} [[Reinan Kaique da Silva Santos|Reinan Santos]] (caretaker)
+|23 July 2026
+|<ref>{{cite web|url=https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/07/23/thiago-carpini-nao-e-mais-tecnico-do-fortaleza.ghtml|title=Thiago Carpini é demitido do Fortaleza e deixa o time no G-6 da Série B|trans-title=Thiago Carpini is sacked from Fortaleza and leaves the club into the Série B's ''G-6''|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=23 July 2026|accessdate=24 July 2026}}</ref><ref>{{cite web|url=https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/07/23/reinan-santos-comanda-fortaleza-de-forma-interina-com-demissao-de-carpini.ghtml|title=Reinan Santos comanda Fortaleza de forma interina com demissão de Carpini|trans-title=Reinan Santos is in charge of Fortaleza in an interim manner after Carpini's dismissal|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=23 July 2026|accessdate=24 July 2026}}</ref>
+|-
+|{{flagicon|BRA}} [[Reinan Kaique da Silva Santos|Reinan Santos]]
+|End of caretaker spell
+|24 July 2026
+|6th
+|{{flagicon|BRA}} [[Paulo Autuori]]
+|24 July 2026
+|<ref>{{cite web|url=https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/07/24/paulo-autuori-e-o-novo-tecnico-do-fortaleza-apos-demissao-de-carpini.ghtml|title=Paulo Autuori é o novo técnico do Fortaleza após demissão de Carpini|trans-title=Paulo Autuori is the new head coach of Fortaleza after Carpini's dismissal|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=24 July 2026|accessdate=28 July 2026}}</ref>
+|-
+|São Bernardo
+|{{flagicon|BRA}} [[Ricardo Catalá]]
+|Mutual consent
+|28 July 2026
+|12th
+|{{flagicon|BRA}} [[Vinícius Bergantin]]
+|30 July 2026
+|<ref>{{cite web|url=https://ge.globo.com/sp/futebol/times/sao-bernardo/noticia/2026/07/28/sao-bernardo-anuncia-saida-do-tecnico-ricardo-catala.ghtml|title=São Bernardo anuncia saída do técnico Ricardo Catalá|trans-title=São Bernardo announce departure of head coach Ricardo Catalá|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=28 July 2026|accessdate=9 August 2026}}</ref><ref>{{cite web|url=https://ge.globo.com/sp/futebol/times/sao-bernardo/noticia/2026/07/30/sao-bernardo-anuncia-vinicius-bergantin-como-novo-tecnico.ghtml|title=São Bernardo anuncia Vinícius Bergantin como novo técnico|trans-title=São Bernardo announce Vinícius Bergantin as new head coach|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=30 July 2026|accessdate=9 August 2026}}</ref>
+|-
+|América Mineiro
+|{{flagicon|BRA}} [[Umberto Louzer]]
+|Sacked
+|22 August 2026
+|19th
+|{{flagicon|BRA}} [[Douglas Leite]] (caretaker)
+|23 August 2026
+|<ref>{{cite web|url=https://www.terra.com.br/esportes/america-mg/america-mg-demite-umberto-louzer-em-meio-a-luta-contra-queda-na-serie-b,eb752b9d6c510e281208376b49ecbd49fjy0kbrh.html|title=América-MG demite Umberto Louzer em meio a luta contra queda na Série B|trans-title=América-MG sack Umberto Louzer amidst fight against relegation in the Série B|publisher=[[Terra (company)|Terra]]|language=pt-BR|date=22 August 2026|accessdate=26 August 2026}}</ref>
+|-
+|Ponte Preta
+|{{flagicon|BRA}} [[Márcio Zanardi]]
+|Resigned
+|26 August 2026
+|20th
+|{{flagicon|BRA}} [[Gilson Kleina]]
+|27 August 2026
+|<ref>{{cite web|url=https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/08/26/sem-elenco-e-sem-tecnico-zanardi-deixa-a-ponte-diante-de-paralisacao-do-time.ghtml|title=Sem elenco e sem técnico: Zanardi deixa a Ponte diante de paralisação do time|trans-title=No squad and no head coach: Zanardi leaves Ponte amidst strike of the team|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=26 August 2026|accessdate=28 August 2026}}</ref><ref>{{cite web|url=https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/08/27/gilson-kleina-aceita-desafio-para-ser-tecnico-da-ponte-pela-sexta-vez-na-carreira.ghtml|title=Gilson Kleina aceita desafio para ser técnico da Ponte pela sexta vez na carreira|trans-title=Gilson Kleina accepts challenge to become the head coach of Ponte for the sixth time in his career|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=27 August 2026|accessdate=28 August 2026}}</ref>
+|-
+|Sport
+|{{flagicon|BRA}} [[Gilmar Dal Pozzo]]
+|Sacked
+|6 September 2026
+|8th
+|{{flagicon|ARG}} [[Mariano Soso]]
+|8 September 2026
+|<ref>{{cite web|url=https://ge.globo.com/pe/futebol/times/sport/noticia/2026/09/06/sport-demite-tecnico-gilmar-dal-pozzo-apos-derrota-para-o-ceara.ghtml|title=Sport demite técnico Gilmar Dal Pozzo após derrota para o Ceará|trans-title=Sport sack head coach Gilmar Dal Pozzo after defeat to Ceará|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=6 September 2026|accessdate=9 September 2026}}</ref><ref>{{cite web|url=https://sportrecife.com.br/futebol/mariano-soso-assume-comando-tecnico-do-sport/|title=Mariano Soso assume comando técnico do Sport|trans-title=Mariano Soso takes over the technical command of Sport|publisher=Sport Club do Recife|language=pt-BR|date=8 September 2026|accessdate=9 September 2026}}</ref>
+|-
+|Criciúma
+|{{flagicon|BRA}} [[Eduardo Baptista]]
+|Signed by [[SC Internacional|Internacional]]
+|rowspan="2"|23 September 2026
+|6th
+|{{flagicon|BRA}} [[Umberto Louzer]]
+|23 September 2026
+|<ref>{{cite web|url=https://www.criciuma.com.br/noticias/o-clube/nota-oficial-44|title=Nota oficial|trans-title=Official note|publisher=Criciúma EC|language=pt-BR|date=23 September 2026|accessdate=23 September 2026}}</ref><ref>{{cite web|url=https://ge.globo.com/sc/futebol/times/criciuma/noticia/2026/09/23/criciuma-anuncia-a-contratacao-do-tecnico-umberto-louzer-por-emprestimo-ate-o-fim-da-serie-b.ghtml|title=Criciúma anuncia a contratação do técnico Umberto Louzer por empréstimo até o fim da Série B|trans-title=Criciúma announce the signing of head coach Umberto Louzer on loan until the end of the Série B|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=23 September 2026|accessdate=26 September 2026}}</ref>
+|-
+|Náutico
+|{{nowrap|{{flagicon|BRA}} [[Hélio dos Anjos]] &}} {{nowrap|{{flagicon|BRA}} [[Guilherme dos Anjos]]}}
+|rowspan="2"|Sacked
+|14th
+|{{flagicon|BRA}} [[Bruno Pivetti]]
+|25 September 2026
+|<ref>{{cite web|url=https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/09/23/helio-e-guilherme-dos-anjos-nao-sao-mais-tecnicos-do-nautico.ghtml|title=Hélio e Guilherme dos Anjos não são mais técnicos do Náutico|trans-title=Hélio and Guilherme dos Anjos are no longer head coaches of Náutico|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=23 September 2026|accessdate=26 September 2026}}</ref><ref>{{cite web|url=https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/09/25/nautico-oficializa-contratacao-de-bruno-pivetti-relembre-passagens-anteriores-do-treinador-pelo-clube.ghtml|title=Náutico oficializa contratação de Bruno Pivetti; relembre passagens anteriores do treinador pelo clube|trans-title=Náutico turn official signing of Bruno Pivetti; remember previous stints of the head coach at the club|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=25 September 2026|accessdate=26 September 2026}}</ref>
+|-
+|Avaí
+|{{flagicon|BRA}} [[Allan Aal]]
+|27 September 2026
+|17th
+|{{flagicon|BRA}} [[Marquinhos (footballer, born 1981)|Marquinhos]] (caretaker)
+|28 September 2026
+|<ref>{{cite web|url=https://ge.globo.com/sc/futebol/times/avai/noticia/2026/09/27/avai-demite-allan-aal-apos-derrota-para-o-criciuma.ghtml|title=Avaí demite o técnico Allan Aal após derrota para o Criciúma|trans-title=Avaí sack head coach Allan Aal after defeat to Criciúma|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=27 September 2026|accessdate=1 October 2026}}</ref><ref>{{cite web|url=https://www.futebolinterior.com.br/marquinhos-reassume-avai-interino/|title=Ex-Santos assume Avaí como interino na Série B|trans-title=Former Santos man takes over Avaí as an interim in the Série B|publisher=Futebol Interior|language=pt-BR|date=28 September 2026|accessdate=1 October 2026}}</ref>
+|-
+|América Mineiro
+|{{flagicon|BRA}} [[Douglas Leite]]
+|End of caretaker spell
+|6 October 2026
+|19th
+|{{flagicon|BRA}} [[Moacir Júnior]]{{efn-lr|[[João Victor Nunes Barros Bonfatti|João Victor Bonfatti]] was the caretaker head coach in the 32nd round match against Fortaleza on 7 October.}}
+|6 October 2026
+|<ref>{{cite web|url=https://ge.globo.com/futebol/times/america-mg/noticia/2026/10/06/america-mg-perde-interino-para-time-da-a2-do-paulista-e-moacir-junior-e-chamado-para-assumir-o-coelho.ghtml|title=América-MG perde interino para time da A2 do Paulista, e Moacir Júnior é chamado para assumir o Coelho|trans-title=América-MG lose interim to Paulista A2 team, and Moacir Júnior is called up to take over the ''Coelho''|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=6 October 2026|accessdate=7 October 2026}}</ref>
+|-
+|Operário Ferroviário
+|{{flagicon|BRA}} [[Luizinho Lopes]]
+|rowspan="3"|Sacked
+|7 October 2026
+|9th
+|{{flagicon|BRA}} [[Alberto Valentim]]
+|8 October 2026
+|<ref>{{cite web|url=https://ge.globo.com/pr/futebol/times/operario-pr/noticia/2026/10/07/operario-pr-demite-luizinho-lopes-apos-nova-derrota-na-reta-final-da-serie-b.ghtml|title=Operário-PR demite Luizinho Lopes após nova derrota na reta final da Série B|trans-title=Operário-PR sack Luizinho Lopes after new defeat in the final rounds of the Série B|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=7 October 2026|accessdate=12 October 2026}}</ref><ref>{{cite web|url=https://ge.globo.com/pr/blogs/blog-da-nadja/post/2026/10/08/operario-pr-acerta-com-tecnico-alberto-valentim-para-a-serie-b.ghtml|title=Operário-PR acerta com técnico Alberto Valentim para a Série B|trans-title=Operário-PR sign with head coach Alberto Valentim for the Série B|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=8 October 2026|accessdate=12 October 2026}}</ref>
+|-
+|Londrina
+|{{flagicon|BRA}} [[Rogério Micale]]
+|10 October 2026
+|18th
+|{{flagicon|BRA}} [[Hugo Emanuel Barros Chacon|Hugo Chacon]] (caretaker)
+|11 October 2026
+|<ref>{{cite web|url=https://ge.globo.com/pr/futebol/times/londrina/noticia/2026/10/10/londrina-anuncia-a-demissao-do-tecnico-rogerio-micale.ghtml|title=Londrina anuncia a demissão do técnico Rogério Micale|trans-title=Londrina announce the dismissal of head coach Rogério Micale|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=10 October 2026|accessdate=12 October 2026}}</ref>
+|-
+|Fortaleza
+|{{flagicon|BRA}} [[Paulo Autuori]]
+|rowspan="2"|8 November 2026
+|5th
+|{{flagicon|ARG}} [[Juan Pablo Vojvoda]]
+|10 November 2026
+|<ref>{{cite web|url=https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/11/08/paulo-autuori-e-demitido-do-fortaleza-apos-derrota-para-o-novorizontino-na-serie-b.ghtml|title=Paulo Autuori é demitido do Fortaleza após derrota para o Novorizontino na Série B|trans-title=Paulo Autuori is sacked from Fortaleza after defeat to Novorizontino in the Série B|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=8 November 2026|accessdate=9 November 2026}}</ref><ref>{{cite web|url=https://fortaleza1918.com.br/juan-pablo-vojvoda-esta-de-volta-ao-comando-tecnico-do-fortaleza/|title=Juan Pablo Vojvoda está de volta ao comando técnico do Fortaleza|trans-title=Juan Pablo Vojvoda is back to the technical command of Fortaleza|publisher=Fortaleza EC|language=pt-BR|date=10 November 2026|accessdate=12 November 2026}}</ref>
+|-
+|Ceará
+|{{flagicon|BRA}} [[Daniel Paulista]]
+|Resigned
+|16th
+|{{flagicon|BRA}} [[Anderson Batatais]] (caretaker)
+|9 November 2026
+|<ref>{{cite web|url=https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/11/08/daniel-paulista-entrega-o-cargo-no-ceara-apos-derrota-clube-oficializa-a-saida.ghtml|title=Daniel Paulista entrega o cargo no Ceará após derrota; clube oficializa a saída|trans-title=Daniel Paulista resigns at Ceará after defeat; club turn official his departure|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=8 November 2026|accessdate=9 November 2026}}</ref><ref>{{cite web|url=https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/alexandre-mota/cear%C3%A1-decide-por-anderson-batatais-e-alison-henry-como-interinos-em-decis%C3%A3o-com-crb-1.3804420|title=Ceará decide por Anderson Batatais e Alison Henry como interinos em decisão com CRB|trans-title=Ceará set Anderson Batatais and Alison Henry as interims in decisive match against CRB|publisher=[[Diário do Nordeste]]|language=pt-BR|date=9 November 2026|accessdate=10 November 2026}}</ref>
+|}
+;Notes
+{{notelist-lr}}
+
+==League table==
+<onlyinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2026 CBF]
+
+<!--Update team positions here-->
+<!--PLEASE KEEP IN ORDER TO MAKE UPDATING SIMPLER!-->
+|team1=NOV |team2=JUV |team3=VIL |team4=FOR |team5=CRI |team6=ACG |team7=CRB |team8=GOI |team9=SPO |team10=OPE |team11=SBE |team12=BSP |team13=ATH |team14=CUI |team15=NAU |team16=CEA |team17=AVA |team18=LON |team19=AME |team20=PON
+
+<!--Update team results here and then (if needed positions above). Don't forget to update the date above (update parameter)-->
+|update=complete
+|win_AME=8 |draw_AME=5 |loss_AME=25|gf_AME=27|ga_AME=57|status_AME=R
+|win_ATH=11|draw_ATH=15|loss_ATH=12|gf_ATH=46|ga_ATH=46
+|win_ACG=16|draw_ACG=13|loss_ACG=9 |gf_ACG=46|ga_ACG=35
+|win_AVA=12|draw_AVA=7 |loss_AVA=19|gf_AVA=37|ga_AVA=47|status_AVA=R
+|win_BSP=14|draw_BSP=9 |loss_BSP=15|gf_BSP=45|ga_BSP=41
+|win_CEA=11|draw_CEA=11|loss_CEA=16|gf_CEA=39|ga_CEA=48
+|win_CRB=17|draw_CRB=8 |loss_CRB=13|gf_CRB=58|ga_CRB=52
+|win_CRI=18|draw_CRI=8 |loss_CRI=12|gf_CRI=38|ga_CRI=32
+|win_CUI=11|draw_CUI=14|loss_CUI=13|gf_CUI=34|ga_CUI=33
+|win_FOR=17|draw_FOR=14|loss_FOR=7 |gf_FOR=45|ga_FOR=33|status_FOR=O,P
+|win_GOI=17|draw_GOI=7 |loss_GOI=14|gf_GOI=39|ga_GOI=44
+|win_JUV=20|draw_JUV=11|loss_JUV=7 |gf_JUV=51|ga_JUV=26|status_JUV=P
+|win_LON=9 |draw_LON=8 |loss_LON=21|gf_LON=47|ga_LON=59|status_LON=R
+|win_NAU=12|draw_NAU=10|loss_NAU=16|gf_NAU=41|ga_NAU=51
+|win_NOV=21|draw_NOV=10|loss_NOV=7 |gf_NOV=67|ga_NOV=32|status_NOV=CP
+|win_OPE=16|draw_OPE=9 |loss_OPE=13|gf_OPE=51|ga_OPE=50
+|win_PON=3 |draw_PON=6 |loss_PON=29|gf_PON=21|ga_PON=81|status_PON=R
+|win_SBE=14|draw_SBE=11|loss_SBE=13|gf_SBE=54|ga_SBE=44
+|win_SPO=15|draw_SPO=13|loss_SPO=10|gf_SPO=53|ga_SPO=42
+|win_VIL=19|draw_VIL=9 |loss_VIL=10|gf_VIL=53|ga_VIL=39|status_VIL=O,P
+
+<!--Team definitions (wikilinks in table)-->
+|name_AME=[[América Futebol Clube (MG)|América Mineiro]]
+|name_ATH=[[Athletic Club (MG)|Athletic]]
+|name_ACG=[[Atlético Clube Goianiense|Atlético Goianiense]]
+|name_AVA=[[Avaí FC|Avaí]]
+|name_BSP=[[Botafogo Futebol Clube (SP)|Botafogo-SP]]
+|name_CEA=[[Ceará Sporting Club|Ceará]]
+|name_CRB=[[Clube de Regatas Brasil|CRB]]
+|name_CRI=[[Criciúma Esporte Clube|Criciúma]]
+|name_CUI=[[Cuiabá Esporte Clube|Cuiabá]]
+|name_FOR=[[Fortaleza Esporte Clube|Fortaleza]]
+|name_GOI=[[Goiás Esporte Clube|Goiás]]
+|name_JUV=[[Esporte Clube Juventude|Juventude]]
+|name_LON=[[Londrina Esporte Clube|Londrina]]
+|name_NAU=[[Clube Náutico Capibaribe|Náutico]]
+|name_NOV=[[Grêmio Novorizontino|Novorizontino]]
+|name_OPE=[[Operário Ferroviário Esporte Clube|Operário Ferroviário]]
+|name_PON=[[Associação Atlética Ponte Preta|Ponte Preta]]
+|name_SBE=[[São Bernardo Futebol Clube|São Bernardo]]
+|name_SPO=[[Sport Club do Recife|Sport]]
+|name_VIL=[[Vila Nova Futebol Clube|Vila Nova]]
+
+<!--Notes here-->
+
+<!--Update team qualifications here (defined below)-->
+|result1=PRO |result2=PRO |result3=POSF |result4=POSF |result5=POSF |result6=POSF
+|result17=REL |result18=REL |result19=REL |result20=REL
+
+<!---Competition rules-->
+|class_rules=1) points; 2) wins; 3) goal difference; 4) goals scored; 5) head-to-head results (only between 2 teams); 6) fewest red cards; 7) fewest yellow cards; 8) drawing of lots.<ref>{{cite web|url=https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/REC_Brasileiro_Serie_B_2026_dc12c977f7.pdf |title=Regulamento Específico da Competição Brasileiro Série B 2026 |publisher=CBF |language=Portuguese |date=6 February 2026}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|show_limit=5
+|res_col_header=PR
+|col_PRO=green1 |text_PRO=Promotion to [[2027 Campeonato Brasileiro Série A]]
+|col_POSF=blue1 |text_POSF=Advance to the [[#Promotion play-offs|promotion play-offs]]
+|col_REL=red1 |text_REL=Relegation to [[2027 Campeonato Brasileiro Série C]]
+}}</onlyinclude>
+
+==Positions by round==
+The table lists the positions of teams after each week of matches. In order to preserve chronological evolvements, any postponed matches were not included to the round at which they were originally scheduled, but added to the full round they were played immediately afterwards.
+
+{{#invoke:sports rbr table|table|sortable=n|legendpos=br
+|team1 = América Mineiro
+| pos1 = 17/20/18/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/19/19/19/19/19/19/19/19/19/19/19/19/19/19/19/19/19/19/19
+|team2 = Athletic
+| pos2 = 5/6/8/3/6/13/13/13/14/10/9/9/11/11/9/11/12/12/11/11/11/8/9/10/13/11/12/10/13/13/14/15/13/14/14/14/14/13
+|team3 = Atlético Goianiense
+| pos3 = 15/19/20/16/17/14/14/10/11/14/14/13/13/13/11/13/10/10/8/7/9/11/10/9/7/8/7/6/7/6/6/6/6/6/8/9/8/6
+|team4 = Avaí
+| pos4 = 4/2/2/2/5/12/12/12/15/15/17/17/18/18/18/18/18/18/17/18/18/17/16/16/16/17/17/17/17/17/17/17/17/17/17/17/17/17
+|team5 = Botafogo-SP
+| pos5 = 1/1/4/9/8/10/10/15/17/17/16/16/16/15/16/14/14/15/14/15/13/13/14/14/15/15/15/16/16/16/16/16/16/13/12/12/12/12
+|team6 = Ceará
+| pos6 = 11/10/6/1/3/6/9/14/9/11/13/12/14/14/15/17/17/17/18/16/16/16/17/17/17/16/16/15/15/15/15/14/15/16/16/16/16/16
+|team7 = CRB
+| pos7 = 8/15/14/18/19/19/18/17/13/8/12/15/15/16/14/15/15/13/12/8/7/9/6/7/6/6/8/7/8/7/7/7/7/7/6/6/6/7
+|team8 = Criciúma
+| pos8 = 7/7/12/7/10/4/6/7/8/9/8/6/6/5/3/3/1/1/1/1/1/1/1/2/3/2/5/5/6/5/4/5/5/5/5/4/4/5
+|team9 = Cuiabá
+| pos9 = 12/12/16/17/15/17/15/16/16/16/15/14/10/10/13/10/11/11/15/14/15/14/12/12/11/13/10/11/10/10/10/10/11/11/13/13/13/14
+|team10 = Fortaleza
+| pos10 = 20/18/13/8/2/2/1/3/5/5/5/4/4/8/7/4/6/5/5/4/3/4/5/5/5/5/4/4/2/3/5/4/4/4/4/5/5/4
+|team11 = Goiás
+| pos11 = 3/5/1/6/12/16/17/11/6/6/6/10/12/12/10/9/9/7/7/9/8/10/11/11/10/12/13/12/11/11/12/11/9/9/9/7/7/8
+|team12 = Juventude
+| pos12 = 19/17/19/15/11/5/7/9/10/12/10/11/8/6/5/6/5/2/4/2/2/2/2/1/1/1/1/2/4/2/2/1/3/3/2/2/2/2
+|team13 = Londrina
+| pos13 = 2/4/10/13/16/18/19/19/18/18/18/18/17/17/17/16/16/16/16/17/17/18/18/18/18/18/18/18/18/18/18/18/18/18/18/18/18/18
+|team14 = Náutico
+| pos14 = 16/8/5/10/14/8/8/4/2/2/4/7/7/9/12/12/13/14/13/13/14/15/15/15/12/10/11/14/14/14/13/13/14/15/15/15/15/15
+|team15 = Novorizontino
+| pos15 = 18/16/15/12/4/11/11/6/7/7/7/5/5/4/2/2/4/6/6/6/6/7/4/4/4/3/2/1/3/4/3/3/2/2/1/1/1/1
+|team16 = Operário Ferroviário
+| pos16 = 6/3/3/5/7/9/5/8/12/13/11/8/9/7/6/5/3/3/2/3/4/5/7/8/9/7/6/8/5/8/8/9/10/10/10/11/10/10
+|team17 = Ponte Preta
+| pos17 = 14/14/17/19/18/15/16/18/19/19/19/19/19/19/19/19/19/19/19/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20/20
+|team18 = São Bernardo
+| pos18 = 10/13/11/14/9/3/2/1/1/1/3/2/1/2/4/7/7/8/10/12/12/12/13/13/14/14/14/13/12/12/11/12/12/12/11/10/11/11
+|team19 = Sport
+| pos19 = 13/11/9/11/13/7/3/2/3/3/1/3/3/3/8/8/8/9/9/10/10/6/8/6/8/9/9/9/9/9/9/8/8/8/7/8/9/9
+|team20 = Vila Nova
+| pos20 = 9/9/7/4/1/1/4/5/4/4/2/1/2/1/1/1/2/4/3/5/5/3/3/3/2/4/3/3/1/1/1/2/1/1/3/3/3/3
+| color_1 =gold   |text_1=Champions, promoted to [[2027 Campeonato Brasileiro Série A|Campeonato Brasileiro Série A]]
+| color_2=green1|text_2=Promotion to [[2027 Campeonato Brasileiro Série A|Campeonato Brasileiro Série A]]
+| color_3-6=blue1|text_3-6=Advance to the [[#Promotion play-offs|promotion play-offs]]
+| color_17-=red1  |text_17-=Relegation to [[2027 Campeonato Brasileiro Série C|Campeonato Brasileiro Série C]]
+|source=[https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2026 CBF]
+}}
+
+==Results==
+{{#invoke:sports results|main
+|source=[https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2026 CBF]
+|update=complete
+|matches_style=FBR|solid_cell=grey
+|team1=AME |team2=ATH |team3=ACG |team4=AVA |team5=BSP |team6=CEA |team7=CRB |team8=CRI |team9=CUI |team10=FOR |team11=GOI |team12=JUV |team13=LON |team14=NAU |team15=NOV |team16=OPE |team17=PON |team18=SBE |team19=SPO |team20=VIL
+
+|name_AME=[[América Futebol Clube (MG)|América Mineiro]]
+|name_ATH=[[Athletic Club (MG)|Athletic]]
+|name_ACG=[[Atlético Clube Goianiense|Atlético Goianiense]]
+|name_AVA=[[Avaí FC|Avaí]]
+|name_BSP=[[Botafogo Futebol Clube (SP)|Botafogo-SP]]
+|name_CEA=[[Ceará Sporting Club|Ceará]]
+|name_CRB=[[Clube de Regatas Brasil|CRB]]
+|name_CRI=[[Criciúma Esporte Clube|Criciúma]]
+|name_CUI=[[Cuiabá Esporte Clube|Cuiabá]]
+|name_FOR=[[Fortaleza Esporte Clube|Fortaleza]]
+|name_GOI=[[Goiás Esporte Clube|Goiás]]
+|name_JUV=[[Esporte Clube Juventude|Juventude]]
+|name_LON=[[Londrina Esporte Clube|Londrina]]
+|name_NAU=[[Clube Náutico Capibaribe|Náutico]]
+|name_NOV=[[Grêmio Novorizontino|Novorizontino]]
+|name_OPE={{nowrap|[[Operário Ferroviário Esporte Clube|Operário Ferroviário]]}}
+|name_PON=[[Associação Atlética Ponte Preta|Ponte Preta]]
+|name_SBE=[[São Bernardo Futebol Clube|São Bernardo]]
+|name_SPO=[[Sport Club do Recife|Sport]]
+|name_VIL=[[Vila Nova Futebol Clube|Vila Nova]]
+
+|match_AME_ATH=1–3
+|match_AME_ACG=1–2
+|match_AME_AVA=0–2
+|match_AME_BSP=1–2
+|match_AME_CEA=1–1
+|match_AME_CRB=1–2
+|match_AME_CRI=0–1
+|match_AME_CUI=1–0
+|match_AME_FOR=0–1
+|match_AME_GOI=1–0
+|match_AME_JUV=0–1
+|match_AME_LON=1–1
+|match_AME_NAU=2–1
+|match_AME_NOV=0–3
+|match_AME_OPE=1–0
+|match_AME_PON=2–0
+|match_AME_SBE=0–2
+|match_AME_SPO=0–0
+|match_AME_VIL=1–2
+
+|match_ATH_AME=1–1
+|match_ATH_ACG=2–3
+|match_ATH_AVA=1–0
+|match_ATH_BSP=1–1
+|match_ATH_CEA=2–1
+|match_ATH_CRB=0–2
+|match_ATH_CRI=2–0
+|match_ATH_CUI=0–0
+|match_ATH_FOR=1–0
+|match_ATH_GOI=1–1
+|match_ATH_JUV=1–1
+|match_ATH_LON=2–2
+|match_ATH_NAU=0–1
+|match_ATH_NOV=1–4
+|match_ATH_OPE=0–1
+|match_ATH_PON=2–1
+|match_ATH_SBE=2–1
+|match_ATH_SPO=1–2
+|match_ATH_VIL=5–0
+
+|match_ACG_AME=2–0
+|match_ACG_ATH=0–0
+|match_ACG_AVA=2–1
+|match_ACG_BSP=3–0
+|match_ACG_CEA=2–1
+|match_ACG_CRB=3–3
+|match_ACG_CRI=4–0
+|match_ACG_CUI=1–0
+|match_ACG_FOR=1–0
+|match_ACG_GOI=1–1
+|match_ACG_JUV=0–0
+|match_ACG_LON=2–1
+|match_ACG_NAU=1–2
+|match_ACG_NOV=0–1
+|match_ACG_OPE=3–1
+|match_ACG_PON=2–0
+|match_ACG_SBE=0–1
+|match_ACG_SPO=1–1
+|match_ACG_VIL=0–2
+
+|match_AVA_AME=2–1
+|match_AVA_ATH=0–0
+|match_AVA_ACG=0–1
+|match_AVA_BSP=0–2
+|match_AVA_CEA=0–1
+|match_AVA_CRB=0–1
+|match_AVA_CRI=1–2
+|match_AVA_CUI=1–0
+|match_AVA_FOR=0–0
+|match_AVA_GOI=0–2
+|match_AVA_JUV=2–0
+|match_AVA_LON=2–1
+|match_AVA_NAU=2–0
+|match_AVA_NOV=3–3
+|match_AVA_OPE=0–0
+|match_AVA_PON=1–2
+|match_AVA_SBE=2–1
+|match_AVA_SPO=2–1
+|match_AVA_VIL=1–1
+
+|match_BSP_AME=2–1
+|match_BSP_ATH=1–2
+|match_BSP_ACG=1–1
+|match_BSP_AVA=3–1
+|match_BSP_CEA=1–0
+|match_BSP_CRB=0–1
+|match_BSP_CRI=1–1
+|match_BSP_CUI=1–2
+|match_BSP_FOR=4–0
+|match_BSP_GOI=1–3
+|match_BSP_JUV=4–2
+|match_BSP_LON=4–0
+|match_BSP_NAU=1–1
+|match_BSP_NOV=1–3
+|match_BSP_OPE=2–1
+|match_BSP_PON=2–0
+|match_BSP_SBE=1–2
+|match_BSP_SPO=1–1
+|match_BSP_VIL=0–1
+
+|match_CEA_AME=0–1
+|match_CEA_ATH=0–0
+|match_CEA_ACG=0–1
+|match_CEA_AVA=2–1
+|match_CEA_BSP=0–1
+|match_CEA_CRB=0–1
+|match_CEA_CRI=1–0
+|match_CEA_CUI=1–3
+|match_CEA_FOR=2–1
+|match_CEA_GOI=0–2
+|match_CEA_JUV=2–2
+|match_CEA_LON=2–1
+|match_CEA_NAU=1–0
+|match_CEA_NOV=2–1
+|match_CEA_OPE=1–2
+|match_CEA_PON=2–0
+|match_CEA_SBE=1–1
+|match_CEA_SPO=2–1
+|match_CEA_VIL=3–3
+
+|match_CRB_AME=3–1
+|match_CRB_ATH=2–3
+|match_CRB_ACG=3–1
+|match_CRB_AVA=0–1
+|match_CRB_BSP=0–1
+|match_CRB_CEA=1–1
+|match_CRB_CRI=2–1
+|match_CRB_CUI=3–0
+|match_CRB_FOR=1–1
+|match_CRB_GOI=2–2
+|match_CRB_JUV=0–1
+|match_CRB_LON=2–1
+|match_CRB_NAU=2–1
+|match_CRB_NOV=0–0
+|match_CRB_OPE=3–0
+|match_CRB_PON=4–2
+|match_CRB_SBE=2–3
+|match_CRB_SPO=2–1
+|match_CRB_VIL=2–0
+
+|match_CRI_AME=1–0
+|match_CRI_ATH=1–1
+|match_CRI_ACG=1–1
+|match_CRI_AVA=3–0
+|match_CRI_BSP=1–0
+|match_CRI_CEA=1–1
+|match_CRI_CRB=3–1
+|match_CRI_CUI=2–0
+|match_CRI_FOR=0–2
+|match_CRI_GOI=1–0
+|match_CRI_JUV=0–2
+|match_CRI_LON=1–0
+|match_CRI_NAU=0–0
+|match_CRI_NOV=0–1
+|match_CRI_OPE=0–2
+|match_CRI_PON=2–0
+|match_CRI_SBE=1–0
+|match_CRI_SPO=1–0
+|match_CRI_VIL=2–0
+
+|match_CUI_AME=1–0
+|match_CUI_ATH=3–0
+|match_CUI_ACG=0–1
+|match_CUI_AVA=0–1
+|match_CUI_BSP=1–1
+|match_CUI_CEA=0–2
+|match_CUI_CRB=2–0
+|match_CUI_CRI=1–1
+|match_CUI_FOR=1–1
+|match_CUI_GOI=1–1
+|match_CUI_JUV=1–2
+|match_CUI_LON=2–2
+|match_CUI_NAU=3–0
+|match_CUI_NOV=0–0
+|match_CUI_OPE=1–0
+|match_CUI_PON=2–0
+|match_CUI_SBE=1–2
+|match_CUI_SPO=0–0
+|match_CUI_VIL=1–0
+
+|match_FOR_AME=0–3
+|match_FOR_ATH=2–2
+|match_FOR_ACG=0–0
+|match_FOR_AVA=1–0
+|match_FOR_BSP=1–0
+|match_FOR_CEA=1–1
+|match_FOR_CRB=2–2
+|match_FOR_CRI=3–2
+|match_FOR_CUI=0–0
+|match_FOR_GOI=4–1
+|match_FOR_JUV=2–1
+|match_FOR_LON=3–0
+|match_FOR_NAU=1–1
+|match_FOR_NOV=1–0
+|match_FOR_OPE=1–1
+|match_FOR_PON=2–0
+|match_FOR_SBE=1–1
+|match_FOR_SPO=2–1
+|match_FOR_VIL=1–0
+
+|match_GOI_AME=3–1
+|match_GOI_ATH=2–1
+|match_GOI_ACG=0–1
+|match_GOI_AVA=2–1
+|match_GOI_BSP=1–0
+|match_GOI_CEA=2–0
+|match_GOI_CRB=2–1
+|match_GOI_CRI=1–0
+|match_GOI_CUI=0–2
+|match_GOI_FOR=0–1
+|match_GOI_JUV=0–1
+|match_GOI_LON=1–0
+|match_GOI_NAU=0–0
+|match_GOI_NOV=0–4
+|match_GOI_OPE=0–3
+|match_GOI_PON=1–0
+|match_GOI_SBE=2–1
+|match_GOI_SPO=1–1
+|match_GOI_VIL=1–0
+
+|match_JUV_AME=3–0
+|match_JUV_ATH=0–2
+|match_JUV_ACG=2–2
+|match_JUV_AVA=1–0
+|match_JUV_BSP=2–0
+|match_JUV_CEA=2–0
+|match_JUV_CRB=2–1
+|match_JUV_CRI=0–0
+|match_JUV_CUI=2–0
+|match_JUV_FOR=0–0
+|match_JUV_GOI=2–0
+|match_JUV_LON=1–0
+|match_JUV_NAU=4–0
+|match_JUV_NOV=0–0
+|match_JUV_OPE=3–0
+|match_JUV_PON=3–0
+|match_JUV_SBE=2–2
+|match_JUV_SPO=0–1
+|match_JUV_VIL=1–0
+
+|match_LON_AME=1–3
+|match_LON_ATH=2–0
+|match_LON_ACG=0–0
+|match_LON_AVA=3–2
+|match_LON_BSP=0–0
+|match_LON_CEA=0–0
+|match_LON_CRB=5–0
+|match_LON_CRI=0–2
+|match_LON_CUI=1–0
+|match_LON_FOR=1–2
+|match_LON_GOI=2–2
+|match_LON_JUV=0–0
+|match_LON_NAU=2–1
+|match_LON_NOV=1–4
+|match_LON_OPE=1–2
+|match_LON_PON=6–0
+|match_LON_SBE=1–3
+|match_LON_SPO=1–2
+|match_LON_VIL=0–1
+
+|match_NAU_AME=4–0
+|match_NAU_ATH=2–1
+|match_NAU_ACG=1–1
+|match_NAU_AVA=1–0
+|match_NAU_BSP=1–0
+|match_NAU_CEA=1–0
+|match_NAU_CRB=0–3
+|match_NAU_CRI=0–1
+|match_NAU_CUI=1–0
+|match_NAU_FOR=0–1
+|match_NAU_GOI=0–1
+|match_NAU_JUV=0–0
+|match_NAU_LON=2–1
+|match_NAU_NOV=0–2
+|match_NAU_OPE=3–3
+|match_NAU_PON=1–0
+|match_NAU_SBE=0–3
+|match_NAU_SPO=3–1
+|match_NAU_VIL=0–2
+
+|match_NOV_AME=3–0
+|match_NOV_ATH=2–1
+|match_NOV_ACG=3–0
+|match_NOV_AVA=3–1
+|match_NOV_BSP=1–0
+|match_NOV_CEA=2–1
+|match_NOV_CRB=1–1
+|match_NOV_CRI=0–1
+|match_NOV_CUI=1–1
+|match_NOV_FOR=2–1
+|match_NOV_GOI=3–0
+|match_NOV_JUV=0–1
+|match_NOV_LON=1–3
+|match_NOV_NAU=2–2
+|match_NOV_OPE=2–1
+|match_NOV_PON=5–1
+|match_NOV_SBE=0–0
+|match_NOV_SPO=2–1
+|match_NOV_VIL=2–1
+
+|match_OPE_AME=1–0
+|match_OPE_ATH=1–0
+|match_OPE_ACG=1–0
+|match_OPE_AVA=1–2
+|match_OPE_BSP=1–2
+|match_OPE_CEA=2–2
+|match_OPE_CRB=3–0
+|match_OPE_CRI=1–1
+|match_OPE_CUI=0–0
+|match_OPE_FOR=0–0
+|match_OPE_GOI=0–2
+|match_OPE_JUV=2–1
+|match_OPE_LON=3–0
+|match_OPE_NAU=2–6
+|match_OPE_NOV=2–1
+|match_OPE_PON=3–2
+|match_OPE_SBE=1–3
+|match_OPE_SPO=3–2
+|match_OPE_VIL=0–0
+
+|match_PON_AME=1–0
+|match_PON_ATH=1–1
+|match_PON_ACG=1–1
+|match_PON_AVA=0–2
+|match_PON_BSP=0–0
+|match_PON_CEA=1–1
+|match_PON_CRB=1–0
+|match_PON_CRI=1–2
+|match_PON_CUI=1–2
+|match_PON_FOR=2–2
+|match_PON_GOI=1–2
+|match_PON_JUV=0–2
+|match_PON_LON=1–4
+|match_PON_NAU=1–1
+|match_PON_NOV=0–2
+|match_PON_OPE=0–2
+|match_PON_SBE=0–2
+|match_PON_SPO=1–3
+|match_PON_VIL=0–1
+
+|match_SBE_AME=1–1
+|match_SBE_ATH=2–2
+|match_SBE_ACG=1–0
+|match_SBE_AVA=1–1
+|match_SBE_BSP=0–1
+|match_SBE_CEA=3–4
+|match_SBE_CRB=3–1
+|match_SBE_CRI=0–1
+|match_SBE_CUI=2–2
+|match_SBE_FOR=0–1
+|match_SBE_GOI=1–0
+|match_SBE_JUV=0–1
+|match_SBE_LON=1–2
+|match_SBE_NAU=1–1
+|match_SBE_NOV=1–1
+|match_SBE_OPE=1–2
+|match_SBE_PON=3–0
+|match_SBE_SPO=0–0
+|match_SBE_VIL=3–2
+
+|match_SPO_AME=3–0
+|match_SPO_ATH=1–1
+|match_SPO_ACG=1–1
+|match_SPO_AVA=2–2
+|match_SPO_BSP=3–3
+|match_SPO_CEA=2–0
+|match_SPO_CRB=1–2
+|match_SPO_CRI=2–1
+|match_SPO_CUI=1–1
+|match_SPO_FOR=0–2
+|match_SPO_GOI=3–0
+|match_SPO_JUV=2–1
+|match_SPO_LON=2–1
+|match_SPO_NAU=2–0
+|match_SPO_NOV=1–0
+|match_SPO_OPE=2–2
+|match_SPO_PON=2–0
+|match_SPO_SBE=2–1
+|match_SPO_VIL=1–1
+
+|match_VIL_AME=1–0
+|match_VIL_ATH=1–1
+|match_VIL_ACG=2–1
+|match_VIL_AVA=2–0
+|match_VIL_BSP=1–0
+|match_VIL_CEA=2–0
+|match_VIL_CRB=2–2
+|match_VIL_CRI=1–0
+|match_VIL_CUI=0–0
+|match_VIL_FOR=2–1
+|match_VIL_GOI=2–0
+|match_VIL_JUV=2–2
+|match_VIL_LON=2–0
+|match_VIL_NAU=4–3
+|match_VIL_NOV=2–2
+|match_VIL_OPE=2–1
+|match_VIL_PON=6–0
+|match_VIL_SBE=2–1
+|match_VIL_SPO=0–1
+}}
+
+==Promotion play-offs==
+The play-offs were played on a home-and-away [[two-legged tie|two-legged]] basis, with the higher-seeded team hosting the second leg. If tied on aggregate, the higher-seeded team would be promoted to the 2027 Campeonato Brasileiro Série A.
+
+{{TwoLegStart}}
+{{TwoLegResult|[[Atlético Clube Goianiense|Atlético Goianiense]]|Goiás|1–3|'''[[Vila Nova Futebol Clube|Vila Nova]]'''|Goiás|[[#Atlético Goianiense v Vila Nova|1–1]]|[[#Vila Nova v Atlético Goianiense|0–2]]}}
+{{TwoLegResult|[[Criciúma Esporte Clube|Criciúma]]|Santa Catarina|1–2|'''[[Fortaleza Esporte Clube|Fortaleza]]'''|Ceará|[[#Criciúma v Fortaleza|1–0]]|[[#Fortaleza v Criciúma|0–2]]}}
+|}
+
+===Group A===
+{{football box
+|id=Atlético Goianiense v Vila Nova
+|date=22 November 2026
+|time=18:30
+|team1=[[Atlético Clube Goianiense|Atlético Goianiense]] {{flagicon|Goiás}}
+|score=1–1
+|report=https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2026/atletico-goianiense-saf-x-vila-nova/835477
+|team2={{flagicon|Goiás}} [[Vila Nova Futebol Clube|Vila Nova]]
+|goals1=[[Daniel Peixoto (footballer)|Peixoto]] {{goal|5}}
+|goals2=[[Tiago Pagnussat]] {{goal|72}}
+|stadium=[[Estádio Antônio Accioly]], [[Goiânia]]
+|attendance=
+|referee=Flávio Rodrigues de Souza ([[Federação Paulista de Futebol|São Paulo]])
+}}
+----
+{{football box
+|id=Vila Nova v Atlético Goianiense
+|date=27 November 2026
+|time=20:00
+|team1=[[Vila Nova Futebol Clube|Vila Nova]] {{flagicon|Goiás}}
+|score=2–0
+|report=https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2026/vila-nova-x-atletico-goianiense-saf/835479
+|team2={{flagicon|Goiás}} [[Atlético Clube Goianiense|Atlético Goianiense]]
+|goals1=[[Junior Barreto|Barreto]] {{goal|52|o.g.}}<br>[[João Vieira (footballer, born 1997)|João Vieira]] {{goal|76}}
+|goals2=
+|stadium=[[Estádio Onésio Brasileiro Alvarenga]], [[Goiânia]]
+|attendance=
+|referee=[[Anderson Daronco]]  ([[Federação Gaúcha de Futebol|Rio Grande do Sul]])
+}}
+
+===Group B===
+{{football box
+|id=Criciúma v Fortaleza
+|date=22 November 2026
+|time=16:00
+|team1=[[Criciúma Esporte Clube|Criciúma]] {{flagicon|Santa Catarina}}
+|score=1–0
+|report=https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2026/criciuma-x-fortaleza-saf/835478
+|team2={{flagicon|Ceará}} [[Fortaleza Esporte Clube|Fortaleza]]
+|goals1=[[Marcelo Hermes]] {{goal|53}}
+|goals2=
+|stadium=[[Estádio Heriberto Hülse]], [[Criciúma]]
+|attendance=
+|referee=Rafael Rodrigo Klein ([[Federação Gaúcha de Futebol|Rio Grande do Sul]])
+}}
+----
+{{football box
+|id=Fortaleza v Criciúma
+|date=28 November 2026
+|time=20:00
+|team1=[[Fortaleza Esporte Clube|Fortaleza]] {{flagicon|Ceará}}
+|score=2–0
+|report=https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/serie-b/2026/fortaleza-saf-x-criciuma/835480
+|team2={{flagicon|Santa Catarina}} [[Criciúma Esporte Clube|Criciúma]]
+|goals1=[[Maílton]] {{goal|26}}<br>[[Lucas Gazal]] {{goal|45+3}}
+|goals2=
+|stadium=[[Castelão (Fortaleza)|Castelão]], [[Fortaleza]]
+|attendance=
+|referee=[[Raphael Claus]] ([[Federação Paulista de Futebol|São Paulo]])
+}}
+
+==References==
+{{Reflist}}
+
+{{Campeonato Brasileiro Série B}}
+{{2026 in Brazilian football}}
+
+{{DEFAULTSORT:2026 Campeonato Brasileiro Serie B}}
+[[Category:Campeonato Brasileiro Série B seasons]]
+[[Category:2026 in Brazilian football leagues|2]]
+[[Category:2026 in Brazilian football]]
+[[Category:2026 in South American football leagues|Brazil]]

@@ -1,0 +1,2174 @@
+{{short description|Football league}}
+{{Infobox football league season
+| image = 
+| competition = [[Campeonato Brasileiro Série A]]
+| season = [[2025 in Brazilian football|2025]]
+| dates = 29 March – 7 December 2025<ref name=GE/>
+| num_teams = 20
+| winners = [[CR Flamengo|Flamengo]] (8th title)
+| continentalcup1 = [[2026 Copa Libertadores|Copa Libertadores]]
+| continentalcup1 qualifiers = {{nowrap|Flamengo (via [[2025 Copa Libertadores|Copa Libertadores]])}}<br/>[[SC Corinthians Paulista|Corinthians]] (via [[2025 Copa do Brasil|Copa do Brasil]])<br/>[[SE Palmeiras|Palmeiras]]<br/>[[Cruzeiro EC|Cruzeiro]]<br/>[[Mirassol Futebol Clube|Mirassol]]<br/>[[Fluminense FC|Fluminense]]<br/>[[Botafogo FR|Botafogo]]<br/>[[Esporte Clube Bahia|Bahia]]
+| continentalcup2 = [[2026 Copa Sudamericana|Copa Sudamericana]]
+| continentalcup2 qualifiers = [[São Paulo FC|São Paulo]]<br/>[[Grêmio FBPA|Grêmio]]<br/>[[Red Bull Bragantino]]<br/>[[Clube Atlético Mineiro|Atlético Mineiro]]<br/>[[Santos FC|Santos]]<br/>[[CR Vasco da Gama|Vasco da Gama]]
+| relegated = [[Ceará Sporting Club|Ceará]]<br/>[[Fortaleza Esporte Clube|Fortaleza]]<br/>[[Esporte Clube Juventude|Juventude]]<br/>[[Sport Club do Recife|Sport]]
+| matches = 380
+| total goals = 959
+| league topscorer = [[Kaio Jorge]] (21 goals)
+| biggest home win = Flamengo 8–0 [[Esporte Clube Vitória|Vitória]]<br/>(25 August)
+| biggest away win = Santos 0–6 Vasco da Gama<br/>(17 August)
+| highest scoring = Flamengo 8–0 Vitória<br/>(25 August)
+| longest wins = 5 games<br>São Paulo
+| longest unbeaten = 12 games<br>Flamengo
+| longest winless = 16 games<br>Sport
+| longest losses = 11 games<br>Sport
+| highest attendance = 
+| lowest attendance = 
+| average attendance = 26,222<ref>https://www.worldfootball.net/competition/co112/brazil-serie-a/se84017/2025/attendance/</ref>
+| prevseason = [[2024 Campeonato Brasileiro Série A|2024]]
+| nextseason = [[2026 Campeonato Brasileiro Série A|2026]]
+}}
+
+The '''2025 Campeonato Brasileiro Série A''' (officially the '''Brasileirão Betano 2025''' for sponsorship reasons) was the 69th season of the [[Campeonato Brasileiro Série A]], the top level of professional football in Brazil, and the 23rd edition in a double round-robin since its establishment in 2003. The competition began on 29 March and ended on 7 December 2025.<ref name=GE>{{cite web|url=https://ge.globo.com/futebol/noticia/2024/11/12/calendario-do-futebol-brasileiro-em-2025-veja-as-datas.ghtml|title=Calendário do futebol brasileiro em 2025: veja as datas|trans-title=2025 Brazilian football calendar: see dates|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=12 November 2024|accessdate=14 November 2024}}</ref><ref>{{cite web|url=https://ge.globo.com/futebol/noticia/2025/08/23/cbf-muda-calendario-de-2025-antecipa-fim-do-brasileirao-e-adia-final-da-copa-do-brasil.ghtml|title=CBF muda calendário de 2025, antecipa fim do Brasileirão e adia final da Copa do Brasil|trans-title=CBF changes the 2025 calendar, brings forward the end of the Brasileirão and postpones the Copa do Brasil final|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=23 August 2025|accessdate=22 September 2025}}</ref>
+
+[[CR Flamengo|Flamengo]] were the champions, clinching their ninth league title on the penultimate matchday of the season after defeating [[Ceará Sporting Club|Ceará]] 1–0 on 3 December 2025.<ref>{{cite web|url=https://ge.globo.com/rj/futebol/brasileirao-serie-a/jogo/03-12-2025/flamengo-ceara.ghtml|title=É campeão! Flamengo vence o Ceará e conquista o título do Brasileirão|trans-title=They're champions! Flamengo beat Ceará and claim the ''Brasileirão'' title|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=3 December 2025|access-date=3 December 2025}}</ref> The top six teams as well as the [[2025 Copa do Brasil]] champions qualified for the [[2026 Copa Libertadores|Copa Libertadores]]. Meanwhile, the next six best-placed teams not qualified for Copa Libertadores qualified for the [[2026 Copa Sudamericana|Copa Sudamericana]], and the last four were relegated to [[Campeonato Brasileiro Série B|Série B]] for 2026.
+
+[[Botafogo de Futebol e Regatas|Botafogo]] were the defending champions, having won their third title in the previous season.
+
+==Teams==
+Twenty teams competed in the league: the top 16 teams from the previous season and four teams promoted from the [[2024 Campeonato Brasileiro Série B|Série B]].
+
+[[Santos FC|Santos]] became the first club to be promoted on 11 November 2024 after a 2–0 win over [[Coritiba Foot Ball Club|Coritiba]].<ref>{{cite web|url=https://www.uol.com.br/esporte/futebol/ultimas-noticias/2024/11/11/coritiba-x-santos-como-foi-o-jogo-brasileirao-serie-b.htm|title=Santos vence o Coritiba com golaço, põe fim ao pesadelo e volta à Série A|trans-title=Santos defeat Coritiba with a great goal, put the nightmare to an end and return to the Série A|publisher=[[Universo Online|UOL Esporte]]|language=pt-BR|date=11 November 2024|accessdate=14 November 2024}}</ref> [[Mirassol Futebol Clube|Mirassol]], [[Sport Club do Recife|Sport]] and [[Ceará Sporting Club|Ceará]] all achieved promotion in the last round, on 24 November.<ref>{{cite web|url=https://www.terra.com.br/esportes/futebol/brasileiro-serie-b/sobem-mirassol-sport-e-ceara-veja-a-ultima-rodada-da-serie-b,dbdb58c25aec3869ae8178a9959af6a1yqfba2sv.html|title=Sobem Mirassol, Sport e Ceará. Veja a última rodada da Série B|trans-title=Mirassol, Sport and Ceará promote. Check out the last round of the Série B|publisher=[[Terra (company)|Terra]]|language=pt-BR|date=24 November 2024|accessdate=24 November 2024}}</ref>
+
+{{Location map+ |Brazil |width=500|float=right |caption=Location of teams in '''2025 Série A''' |places=
+{{location map~ |Brazil |lat=-19.930161 |long=-44.015653 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''{{nowrap|[[Clube Atlético Mineiro|Atlético Mineiro]]}}'''</div> |position=left|mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-12.9789022 |long=-38.5063587 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Esporte Clube Bahia|Bahia]]'''</div> |position=left|mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-3.807278 |long=-38.5246218 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Ceará Sporting Club|Ceará]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-19.865907 |long=-43.971069 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Cruzeiro Esporte Clube|Cruzeiro]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-3.807278 |long=-38.5246218 |label=<div style="font-size:80%;position:relative;left:2px;top:1px">'''[[Fortaleza Esporte Clube|Fortaleza]]'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-29.9739843 |long=-51.1970725 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Grêmio FBPA|Grêmio]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-30.0654803 |long=-51.2380358 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[SC Internacional|Internacional]]'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-29.162314 |long=-51.176265 |label=<div style="font-size:80%;position:relative;left:0px;top:0px">'''[[Esporte Clube Juventude|Juventude]]'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-20.82242 |long=-49.5085855 |label=<div style="font-size:80%;position:relative;left:1px;top:1px">'''[[Mirassol Futebol Clube|Mirassol]]'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-22.9654139 |long=-46.5369361 |label=<div style="font-size:80%;position:relative;left:3px;top:-5px">'''{{nowrap|[[Red Bull Bragantino]]}}'''</div> |position=left |mark=Arrows 12x12 se.svg}}
+{{location map~ |Brazil |lat=-23.9510794 |long=-46.3388549 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Santos FC|Santos]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-8.050000 |long=-34.900002 |label=<div style="font-size:80%;position:relative;right:-1px;top:2px">'''[[Sport Club do Recife|Sport]]'''</div> |position=left|mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-12.9196328 |long=-38.4289764 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''[[Esporte Clube Vitória|Vitória]]'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+{{location map~ |Brazil |lat=-23.6815314 |long=-46.8755015 |label=<div style="font-size:80%;position:relative;left:1px;top:1px">'''[[2025 Campeonato Paulista|<span style="color:black !important">São Paulo</span>]]'''</div> |position=left |mark=Arrows 12x12 e.svg}}
+{{location map~ |Brazil |lat=-22.9132525 |long=-43.7261847 |label=<div style="font-size:80%;position:relative;right:1px;top:1px">'''{{nowrap|[[2025 Campeonato Carioca|<span style="color:black !important">Rio de Janeiro</span>]]}}'''</div> |position=right |mark=Arrows 12x12 w.svg}}
+
+{{location map~ |Brazil |lat=4.0 |long=-74.25 |label={{nowrap|'''Rio de Janeiro teams:'''}}<br>[[Botafogo de Futebol e Regatas|Botafogo]]<br>[[Clube de Regatas do Flamengo|Flamengo]]<br>[[Fluminense FC|Fluminense]]<br>[[CR Vasco da Gama|Vasco da Gama]]<br>'''São Paulo teams:'''<br>[[SE Palmeiras|Palmeiras]]<br>[[São Paulo FC|São Paulo]] <br>[[SC Corinthians Paulista|Corinthians]]|position=right |mark=TransparentPlaceholder.png |background = #F9F9F9 }}
+}}
+
+{{col-begin|width=auto}}
+{{col-break}}
+{| class="wikitable"
+|-
+! style="text-align:center;"|Pos.
+! width=300|Relegated from [[2024 Campeonato Brasileiro Série A|2024 Série A]]
+|- style="background: #FFBBBB;"
+|17th
+|'''[[Club Athletico Paranaense|Athletico Paranaense]]'''
+|- style="background: #FFBBBB;" 
+|18th
+|'''[[Criciúma Esporte Clube|Criciúma]]'''
+|- style="background: #FFBBBB;" 
+|19th
+|'''[[Atlético Clube Goianiense|Atlético Goianiense]]'''
+|- style="background: #FFBBBB;" 
+|20th
+|'''[[Cuiabá Esporte Clube|Cuiabá]]'''
+|}
+{{col-break}}
+{| class="wikitable"
+|-
+! style="text-align:center;"|Pos.
+! width=300|Promoted from [[2024 Campeonato Brasileiro Série B|2024 Série B]]
+|- style="background: #BBF3BB;" 
+|1st
+|'''[[Santos FC|Santos]]'''
+|- style="background: #BBF3BB;" 
+|2nd
+|'''[[Mirassol Futebol Clube|Mirassol]]'''
+|- style="background: #BBF3BB;" 
+|3rd
+|'''[[Sport Club do Recife|Sport]]'''
+|- style="background: #BBF3BB;" 
+|4th
+|'''[[Ceará Sporting Club|Ceará]]'''
+|}
+{{col-end}}
+
+===Number of teams by state===
+{| class="wikitable sortable" style="text-align:center"
+|-
+! {{Abbr|N.T.|Number of teams}}
+! [[States of Brazil|State]]
+! Team(s)
+|-
+|6
+|align=left|{{flag|São Paulo}} || [[Sport Club Corinthians Paulista|Corinthians]], [[Mirassol Futebol Clube|Mirassol]], [[SE Palmeiras|Palmeiras]], [[Red Bull Bragantino]], [[Santos FC|Santos]] and [[São Paulo FC|São Paulo]]
+|-
+|4
+|align=left|{{flag|Rio de Janeiro}} || [[Botafogo de Futebol e Regatas|Botafogo]], [[CR Flamengo|Flamengo]], [[Fluminense FC|Fluminense]] and [[CR Vasco da Gama|Vasco da Gama]]
+|-
+|3
+|align=left|{{flag|Rio Grande do Sul}} || [[Grêmio FBPA|Grêmio]], [[SC Internacional|Internacional]] and [[Esporte Clube Juventude|Juventude]]
+|-
+|rowspan=3|2
+|align=left|{{flag|Bahia}} || [[Esporte Clube Bahia|Bahia]] and [[Esporte Clube Vitória|Vitória]]
+|-
+|align=left|{{flag|Ceará}} || [[Ceará Sporting Club|Ceará]] and [[Fortaleza Esporte Clube|Fortaleza]]
+|-
+|align=left|{{flag|Minas Gerais}} || [[Clube Atlético Mineiro|Atlético Mineiro]] and [[Cruzeiro Esporte Clube|Cruzeiro]]
+|-
+|1
+|align=left|{{flag|Pernambuco}} || [[Sport Club do Recife|Sport]]
+|}
+
+===Stadiums and locations===
+{| class="wikitable sortable" style="text-align: left;"
+|-
+! Team
+! Location
+! State
+! Stadium
+! Turf
+! Capacity
+|-
+|[[Clube Atlético Mineiro|Atlético Mineiro]]
+|[[Belo Horizonte]]
+|{{flag|Minas Gerais}}
+|[[Arena MRV]]
+|[[Artificial turf|Artificial]]
+|align=center | 44,892
+|-
+|[[Esporte Clube Bahia|Bahia]]
+|[[Salvador, Bahia|Salvador]]
+|{{flag|Bahia}}
+|[[Arena Fonte Nova|Casa de Apostas Arena Fonte Nova]]
+|[[Grass|Natural]]
+|align=center | 49,500
+|-
+|[[Botafogo de Futebol e Regatas|Botafogo]]
+|[[Rio de Janeiro]]
+|{{flag|Rio de Janeiro}}
+|[[Estádio Olímpico Nilton Santos|Olímpico Nilton Santos]]
+|[[Artificial turf|Artificial]]
+|align=center | 44,661
+|-
+|[[Ceará Sporting Club|Ceará]]
+|[[Fortaleza]]
+|{{flag|Ceará}}
+|[[Castelão (Ceará)|Castelão]]
+|[[Grass|Natural]]
+|align=center | 57,876
+|-
+|[[Sport Club Corinthians Paulista|Corinthians]]
+|[[São Paulo]]
+|{{flag|São Paulo}}
+|[[Arena Corinthians|Neo Química Arena]]
+|[[Hybrid grass|Hybrid]]
+|align=center | 47,252
+|-
+|[[Cruzeiro Esporte Clube|Cruzeiro]]
+|[[Belo Horizonte]]
+|{{flag|Minas Gerais}}
+|[[Mineirão]]
+|[[Grass|Natural]]
+|align=center | 66,658
+|-
+|[[CR Flamengo|Flamengo]]
+|rowspan="2"|[[Rio de Janeiro]]
+|rowspan="2"|{{flag|Rio de Janeiro}}
+|rowspan="2"|[[Maracanã Stadium|Maracanã]]
+|rowspan="2"|[[Hybrid grass|Hybrid]]
+|rowspan="2"align="center" | 78,838
+|-
+|[[Fluminense FC|Fluminense]]
+|-
+|[[Fortaleza Esporte Clube|Fortaleza]]
+|[[Fortaleza]]
+|{{flag|Ceará}}
+|[[Castelão (Ceará)|Castelão]]
+|[[Grass|Natural]]
+|align=center | 57,876
+|-
+|[[Grêmio FBPA|Grêmio]]
+| rowspan="2" |[[Porto Alegre]]
+| rowspan="3" |{{flag|Rio Grande do Sul}}
+|[[Arena do Grêmio]]
+|[[Hybrid grass|Hybrid]]
+|align=center | 60,540
+|-
+|[[SC Internacional|Internacional]]
+|[[Estádio Beira-Rio|Beira-Rio]]
+|[[Grass|Natural]]
+|align=center | 49,055
+|-
+|[[Esporte Clube Juventude|Juventude]]
+|[[Caxias do Sul]]
+|[[Estádio Alfredo Jaconi|Alfredo Jaconi]]
+|[[Grass|Natural]]
+|align=center | 19,924
+|-
+|[[Mirassol Futebol Clube|Mirassol]]
+|[[Mirassol]]
+|rowspan="5"|{{flag|São Paulo}}
+|[[Estádio Municipal José Maria de Campos Maia|Campos Maia]]
+|[[Grass|Natural]]
+|align=center | 14,534
+|-
+|[[SE Palmeiras|Palmeiras]]
+|[[São Paulo]]
+|[[Allianz Parque]]
+|[[Artificial turf|Artificial]]
+|align=center | 43,713
+|-
+|[[Red Bull Bragantino]]
+|[[Bragança Paulista]]
+|[[Estádio Cícero de Souza Marques|Cícero de Souza Marques]]
+|[[Grass|Natural]]
+|align=center | 12,000
+|-
+|[[Santos FC|Santos]]
+|[[Santos, São Paulo|Santos]]
+|[[Estádio Urbano Caldeira|Vila Belmiro]]
+|[[Grass|Natural]]
+|align=center | 16,068 
+|-
+|[[São Paulo FC|São Paulo]]
+|[[São Paulo]]
+|[[Estádio do Morumbi|MorumBIS]]
+|[[Grass|Natural]]
+|align=center | 66,671
+|-
+|[[Sport Club do Recife|Sport]]
+|[[Recife]]
+|{{flag|Pernambuco}}
+|[[Estádio Ilha do Retiro|Ilha do Retiro]]
+|[[Grass|Natural]]
+|align=center |32,983
+|-
+|[[CR Vasco da Gama|Vasco da Gama]]
+|[[Rio de Janeiro]]
+|{{flag|Rio de Janeiro}}
+|[[Estádio São Januário|São Januário]]
+|[[Grass|Natural]]
+|align=center | 24,584
+|-
+|[[Esporte Clube Vitória|Vitória]]
+|[[Salvador, Bahia|Salvador]]
+|{{flag|Bahia}}
+|[[Barradão]]
+|[[Grass|Natural]]
+|align=center | 30,793
+|}
+{{clear}}
+
+==Personnel and kits==
+{| class="wikitable sortable"
+|-
+! rowspan="1" |Team
+! rowspan="1" |Head coach
+! rowspan="1" |Captain
+! rowspan="1" |Kit manufacturer
+! rowspan="1" |Main sponsor
+! rowspan="1" |Other sponsors
+|-
+| Atlético Mineiro
+| {{flagicon|ARG}} [[Jorge Sampaoli]]
+| {{flagicon|PAR}} [[Júnior Alonso]]
+| [[Adidas]]<ref>{{cite web | url= https://atletico.com.br/galo-e-adidas-anunciam-parceria/ | title= Galo e adidas anunciam parceria | date= 1 July 2022 | access-date= 15 July 2022 | publisher= Atlético Mineiro official website |language=pt-BR}}</ref>
+| H2Bet<ref>{{cite web|url=https://www.cnnbrasil.com.br/esportes/futebol/atletico-mineiro/h2bet-e-o-novo-patrocinador-master-do-atletico-mg/|title=H2Bet é o novo patrocinador máster do Atlético-MG|trans-title=H2Bet is the new main sponsor of Atlético-MG|publisher=[[CNN Brasil]]|language=pt-BR|date=18 December 2024|accessdate=7 February 2025}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Multimarcas Consórcios, Vilma Alimentos
+* '''Back:''' [[Banco BMG|Galo BMG]], Supermercados BH
+* '''Sleeves:''' [[Gerdau]]
+* '''Shorts:''' Auto Truck, ABC da Construção
+* '''Socks:''' ''None''
+* '''Number:''' Mundiale
+}}
+}}
+|-
+| Bahia
+| {{flagicon|BRA}} [[Rogério Ceni]]
+| {{flagicon|BRA}} [[Éverton Ribeiro]]
+| [[Puma SE|Puma]]<ref>{{Cite web |last=Buzato |first=Juliano |date=2025-03-29 |title=PUMA lança novas camisas do EC Bahia para 2025-2026 » Mantos do Futebol |url=https://mantosdofutebol.com.br/2025/03/camisas-ec-bahia-2025-2026-puma/ |access-date=2025-03-30 |website=Mantos do Futebol |language=pt-BR}}</ref>
+| Viva Sorte Bet<ref>{{cite web|url=https://ge.globo.com/ba/futebol/times/bahia/noticia/2025/01/23/bahia-anuncia-novo-patrocinador-master.ghtml|title=Bahia anuncia novo patrocinador máster|trans-title=Bahia announce new main sponsor|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=23 January 2025|accessdate=7 February 2025}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Atacadão Dos Pisos, Viva Sorte Bet
+* '''Back:''' ''None''
+* '''Sleeves:''' Canaã Alimentos
+* '''Shorts:''' ITS Brasil, Axi
+* '''Socks:''' UniCesumar
+* '''Number:''' ''None''
+}}
+}}
+|-
+| Botafogo
+| {{flagicon|ITA}} [[Davide Ancelotti]]
+| {{flagicon|BRA}} [[Marlon Freitas]]
+| [[Reebok]]<ref>{{cite web |url=https://www.botafogo.com.br/ler-noticia.php?cod=7226 |title=Botafogo + Reebok |date=10 April 2022 |publisher=Botafogo Site Oficial |language=pt-BR}}</ref>
+| Vbet<ref>{{cite web|url=https://www.botafogo.com.br/noticias/bem-vinda|title=Bem-vinda|trans-title=Welcome|publisher=Botafogo FR|language=pt-BR|date=6 January 2025|accessdate=7 February 2025}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' ''None''
+* '''Sleeves:''' [[Centrum (multivitamin)|Centrum]]
+* '''Shorts:''' ''None''
+* '''Socks:''' LifeFit
+* '''Number:''' ''None''
+}}
+}}
+|-
+| Ceará
+| {{flagicon|BRA}} [[Léo Condé]]
+| {{flagicon|BRA}} [[Luiz Otávio (footballer, born 1988)|Luiz Otávio]]
+| Vozão{{efn|name=CMK|Club-manufactured kit}}
+| Esportes da Sorte
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Viva Ceará, Giga+Fibra
+* '''Back:''' Matrix Energia, [[Unimed (organization)|Unimed Fortaleza]]
+* '''Sleeves:''' Transceará
+* '''Shorts:''' Transceará, SP Combustíveis, Sankhya
+* '''Socks:''' ''None''
+* '''Number:''' Voke
+}}
+}}
+|-
+| Corinthians
+| {{flagicon|BRA}} [[Dorival Júnior]]
+| {{flagicon|PAR}} [[Ángel Romero (footballer)|Ángel Romero]]
+| [[Nike, Inc.|Nike]]<ref>{{cite web | url= http://www.espn.com.br/blogs/varalespn/750060_corinthians-renova-com-a-nike-ate-2029-e-fatura-bolada-em-luvas | title= Corinthians renova com a Nike até 2029 e fatura 'bolada' em luvas | date= 13 December 2017 | access-date= 27 February 2020 | publisher= ESPN Brasil |language=pt-BR}}</ref>
+| Esportes da Sorte<ref>{{Cite web |title=Esportes da Sorte é o novo patrocinador máster do Corinthians |url=https://www.corinthians.com.br/noticias/esportes-da-sorte-e-o-novo-patrocinador-master-do-corinthians1 |date=25 July 2024 |access-date=16 August 2024 |website=corinthians.com.br |language=pt-br}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Appgas
+* '''Back:''' EZZE Seguros, AREA Material Elétrico
+* '''Sleeves:''' [[Banco BMG]]
+* '''Shorts:''' UniCesumar
+* '''Socks:''' KSK Consórcio
+* '''Number:''' ''None''
+}}
+}}
+|-
+| Cruzeiro
+| {{flagicon|POR}} [[Leonardo Jardim]]
+| {{flagicon|BRA}} [[Lucas Silva (footballer, born 1993)|Lucas Silva]]
+| [[Adidas]]
+| [[Betfair]]<ref>{{cite web | url= https://ge.globo.com/futebol/times/cruzeiro/noticia/2023/01/28/cruzeiro-estreia-camisa-e-revela-novo-patrocinador-do-clube.ghtml | title= Com a presença de Ronaldo, Cruzeiro estreia camisa e revela novo patrocinador do clube | date= 28 January 2023 | access-date= 15 March 2023 | publisher= ge.globo |language=pt-BR}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' CIMED, [[Perdigão S.A.|Perdigão Na Brasa]]
+* '''Back:''' Vilma Alimentos, Supermercados BH
+* '''Sleeves:''' [[Surf (detergent)|Surf]]
+* '''Shorts:''' [[Betfair]]
+* '''Socks:''' Kodilar Alimentos
+* '''Number:''' MM Aluguel de Carros
+}}
+}}
+|-
+| Flamengo
+| {{flagicon|BRA}} [[Filipe Luís]]
+| {{flagicon|BRA}} [[Bruno Henrique (footballer, born 1990)|Bruno Henrique]]
+| [[Adidas]]<ref>{{cite web | url= http://www.sambafoot.com/en/news/40523_flamengo_approve____150_million_adidas_kit_deal.html | title= Flamengo approve €150 million Adidas kit deal | date= 20 December 2012 | access-date= 27 February 2020 | publisher= sambafoot.com}}</ref>
+| [[Betano (company)|Betano]]<ref>{{Cite web |url=https://ge.globo.com/futebol/times/flamengo/noticia/2025/08/18/flamengo-acerta-com-casa-de-apostas-e-tera-o-maior-patrocinio-do-futebol-brasileiro.ghtml |title=Flamengo anuncia maior patrocínio do futebol brasileiro |publisher=ge.globo |language=pt-br |date=18 August 2025 |access-date=18 August 2025}}</ref><ref>{{Cite web |url=https://www.flamengo.com.br/noticias/institucional/nota-oficial---novo-parceiro-master |title=Nota Oficial - Novo parceiro master |publisher=Flamengo.com.br |language=pt-br |date=18 August 2025 |access-date=18 August 2025}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' [[Banco de Brasília|BRB]]
+* '''Back:''' Hapvida, Assist Card
+* '''Sleeves:''' [[Shopee]]
+* '''Shorts:''' ABC da Construção
+* '''Socks:''' [[Zé Delivery]]
+* '''Number:''' [[Texaco]]
+}}
+}}
+|-
+| Fluminense
+| {{flagicon|ARG}} [[Luis Zubeldía]]
+| {{flagicon|BRA}} [[Thiago Silva]]
+| [[Umbro]]<ref>{{cite web | url= https://globoesporte.globo.com/futebol/times/fluminense/noticia/fluminense-anuncia-assinatura-de-contrato-com-a-umbro.ghtml | title= Fluminense anuncia assinatura de contrato com a Umbro por três anos | date= 12 December 2019 | access-date= 12 December 2019 | publisher= Globoesporte.com |language=pt-BR}}</ref>
+| Superbet<ref>{{Cite web |last=Esporte |first=Redação Máquina do |date=2024-04-01 |title=Superbet substituirá Betano como patrocinadora máster do Fluminense |url=https://maquinadoesporte.com.br/futebol/superbet-substituira-betano-como-patrocinadora-master-do-fluminense/ |access-date=2024-04-04 |website=Máquina do Esporte |language=pt-BR}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Frescatto
+* '''Back:''' Universidade Iguaçu
+* '''Sleeves:''' Zinzane
+* '''Shorts:''' ''None''
+* '''Socks:''' ''None''
+* '''Number:''' Predialnet
+}}
+}}
+|-
+| Fortaleza
+| {{flagicon|ARG}} [[Martín Palermo]]
+| {{flagicon|BRA}} [[Tinga (footballer, born 1993)|Tinga]]
+| Volt Sport<ref>{{cite web |url=https://onefootball.com/fr/news/fortaleza-ec-vestira-volt-sport-em-2023-36663826 |title=Fortaleza EC vestirá Volt Sport em 2023 |trans-title=Fortaleza EC will wear Volt Sport in 2023 |date=25 January 2023 | access-date=29 January 2023 |publisher=Onefootball |language=pt-BR}}</ref>
+| Cassino.Bet<ref>{{cite web|url=https://fortaleza1918.com.br/fortaleza-e-cassino-fecham-maior-contrato-de-patrocinio-da-historia-do-clube/|title=Fortaleza e Cassino fecham maior contrato de patrocínio da história do clube|trans-title=Fortaleza and Cassino sign biggest sponsorship contract of the club's history|publisher=Fortaleza EC|language=pt-BR|date=30 January 2025|accessdate=7 February 2025}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Viva Fortaleza, Banco Inter, Giga+ Fibra
+* '''Back:''' [[Unimed (organization)|Unimed Fortaleza]]
+* '''Sleeves:''' ''None''
+* '''Shorts:''' Matrix Fitness
+* '''Socks:''' Tecla T, Hantec Markets, SP Combustíveis
+* '''Number:''' Ftrade Brasil
+}}
+}}
+|-
+| Grêmio
+| {{flagicon|BRA}} [[Mano Menezes]]
+| {{flagicon|ARG}} [[Walter Kannemann]]
+| [[Umbro]]
+| Alfa / Energia Bet
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Pix das Estrelas / Tintas Coral
+* '''Back:''' [[Banrisul]], [[Unimed (organization)|Unimed]]
+* '''Sleeves:''' [[Banrisul|Vero]]
+* '''Shorts:''' ''None''
+* '''Socks:''' ''None''
+* '''Number:''' Marquespan
+}}
+}}
+|-
+| Internacional
+| {{flagicon|BRA}} [[Abel Braga]]
+| {{flagicon|BRA}} [[Alan Patrick (footballer, born 1991)|Alan Patrick]]
+| [[Adidas]]<ref>{{cite web | url= https://ge.globo.com/rs/futebol/times/internacional/noticia/inter-muda-formato-em-contrato-com-nova-fornecedora-veja-detalhes.ghtml | title= Inter muda formato em contrato com nova fornecedora; veja detalhes | date= 2 January 2020 | access-date= 10 December 2021 | publisher= ge |language=pt-BR}}</ref>
+| Alfa
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' [[Banrisul]], [[Unimed (organization)|Unimed]]
+* '''Sleeves:''' [[Banrisul|Vero Banrisul]]
+* '''Shorts:''' [[Zé Delivery]]
+* '''Socks:''' ''None''
+* '''Number:''' Marquespan
+}}
+}}
+|-
+| Juventude
+| {{flagicon|BRA}} [[Thiago Carpini]]
+| {{flagicon|BRA}} [[Jadson (footballer, born 1993)|Jadson]]
+| 19treze{{efn|name=CMK}}
+| [[Stake.com]]<ref>{{Cite web |title=Esporte Clube Juventude - Site Oficial - Notícias |url=https://www.juventude.com.br/noticias/stake-e-a-nova-patrocinadora-master-do-esporte-clube-juventude |access-date=2024-01-09 |website=www.juventude.com.br |language=en}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Randon Corp, Ademicon
+* '''Back:''' RodOil, Humana Saúde
+* '''Sleeves:''' ''None''
+* '''Shorts:''' ''None''
+* '''Socks:''' ''None''
+* '''Number:''' ''None''
+}}
+}}
+|-
+| Mirassol
+| {{flagicon|BRA}} [[Rafael Guanaes]]
+| {{flagicon|BRA}} [[Gabriel (footballer, born 1990)|Gabriel]]
+| [[Athleta (association football brand)|Athleta]]
+| Guaraná Poty
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Ruiz Coffees, Ecori, Bet7K, Cozimax, 
+* '''Back:''' Rede Sol Supermercados, Pacaembu Construtora, Industrias Santa Maria, DS Tecnologia Automotiva, Ecori
+* '''Sleeves:''' Kodilar Alimentos
+* '''Shorts:''' RedeSol Supermercados, Bet7k, Lumavi
+* '''Socks:''' Lumavi
+* '''Number:''' Mtech
+}}
+}}
+|-
+| Palmeiras
+| {{flagicon|POR}} [[Abel Ferreira]]
+| {{flagicon|PAR}} [[Gustavo Gómez]]
+| [[Puma SE|Puma]]<ref>{{cite web | url= https://www.sportspro.com/news/palmeiras-puma-kit-deal/ | title= Palmeiras ink kit supply deal with Puma | date= 23 March 2018 | access-date= 27 February 2020 | publisher= SportsPro}}</ref>
+| [[Sportingbet]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' [[SE Palmeiras|Avanti]]
+* '''Back:''' Grupo Fictor
+* '''Sleeves:''' Sil
+* '''Shorts:''' UNIASSELVI
+* '''Socks:''' ''None''
+* '''Number:''' Sportingbet
+}}
+}}
+|-
+| Red Bull Bragantino
+| {{flagicon|BRA}} [[Vagner Mancini]]
+| {{flagicon|BRA}} [[Cleiton (footballer, born 1997)|Cleiton]]
+| [[Puma SE|Puma]]<ref>{{cite web|url=https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/times/bragantino/noticia/2024/12/20/bragantino-fecha-acordo-com-nova-fornecedora-de-material-esportivo.ghtml|title=Bragantino fecha acordo com nova fornecedora de material esportivo|trans-title=Bragantino sign deal with new kit supplier|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=20 December 2024|accessdate=20 December 2024}}</ref>
+| [[Red Bull]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' [[Red Bull]], Asaas, Betfast
+* '''Sleeves:''' Betfast
+* '''Shorts:''' ''None''
+* '''Socks:''' ''None''
+* '''Number:''' ''None''
+}}
+}}
+|-
+| Santos
+| {{flagicon|ARG}} [[Juan Pablo Vojvoda]]
+| {{flagicon|BRA}} [[Neymar]]
+| [[Umbro]]
+| Bet7K
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Canção Alimentos, Farmácias Nissei, Havan
+* '''Back:''' Viva Sorte, Placo
+* '''Sleeves:''' Kicaldo
+* '''Shorts:''' Next10 Nutrition, UNIASSELVI
+* '''Socks:''' Pague Safe
+* '''Number:''' Loovi Seguros
+}}
+}}
+|-
+| São Paulo
+| {{flagicon|ARG}} [[Hernán Crespo]]
+| {{flagicon|ARG}} [[Jonathan Calleri]]
+| [[New Balance]]<ref>{{cite web |last1=Costa |first1=Andre da Silva |title=São Paulo terá uniforme da New Balance a partir do Paulistão e jogará a Copinha com marca própria |url=https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-tera-uniforme-da-new-balance-a-partir-do-paulistao-e-jogara-a-copinha-com-marca-propria/ |website=Gazeta Esportiva |access-date=14 December 2023 |language=pt-BR |date=13 December 2023}}</ref>
+| Superbet<ref>{{Cite web |date=2023-12-19 |title=São Paulo fecha acordo com casa de apostas e receberá R$ 156 milhões em três anos |url=https://ge.globo.com/futebol/times/sao-paulo/noticia/2023/12/19/sao-paulo-fecha-acordo-com-casa-de-apostas-e-recebera-r-156-milhoes-em-tres-anos.ghtml |access-date=2024-04-04 |website=ge |language=pt-br}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Ademicon, Elgin
+* '''Back:''' Superbet, Blue Plano de Saúde
+* '''Sleeves:''' ''None''
+* '''Shorts:''' ABC da Construção
+* '''Socks:''' ''None''
+* '''Number:''' [[eFootball]]
+}}
+}}
+|-
+| Sport
+| {{flagicon|BRA}} [[César Lucena]] (caretaker)
+| {{flagicon|BRA}} [[Rafael Thyere]]
+| [[Umbro]]
+| Betnacional<ref>{{cite web|url=https://sportrecife.com.br/o-clube/quem-ama-volta-betnacional-retorna-ao-sport-com-o-maior-patrocinio-master-da-historia-do-clube/|title=Quem ama volta: Betnacional retorna ao Sport com o maior patrocínio máster da história do clube|trans-title=The one who loves comes back: Betnacional returns to Sport with the biggest main sponsorship of the club's history|publisher=Sport Club do Recife|language=pt-BR|date=6 February 2025|accessdate=7 February 2025}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Hebron, Moura Dubeux
+* '''Back:''' Betnacional, Somar Special Care
+* '''Sleeves:''' Z.RO Bank
+* '''Shorts:''' ''None''
+* '''Socks:''' ''None''
+* '''Number:''' Imply
+}}
+}}
+|-
+| Vasco da Gama
+| {{flagicon|BRA}} [[Fernando Diniz]]
+| {{flagicon|ARG}} [[Pablo Vegetti]]
+| [[Kappa (brand)|Kappa]]
+| [[Betfair]]<ref>{{Cite web |title=Vasco e Betfair fecham o maior patrocínio master da história do clube « Vasco da Gama |url=https://vasco.com.br/uncategorized/vasco-e-betfair-fecham-o-maior-patrocinio-master-da-historia-do-clube/ |access-date=2024-05-09 |language=pt-BR}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Viva Sorte
+* '''Back:''' [[Banco BMG]], [[Betfair]]
+* '''Sleeves:''' [[Zé Delivery]]
+* '''Shorts:''' Viva Sorte, Intermac Assistance
+* '''Socks:''' Consórcio Tradição
+* '''Number:''' R10 Score
+}}
+}}
+|-
+| Vitória
+| {{flagicon|BRA}} [[Jair Ventura]]
+| {{flagicon|PAR}} [[Raúl Cáceres]]
+| Volt Sport
+| Bet7K<ref>{{cite web|url=https://www.band.uol.com.br/band-vale/noticias/7k-bet-e-nova-patrocinadora-master-do-esporte-clube-vitoria-202501151203|title=7k Bet é Nova Patrocinadora Master do Esporte Clube Vitória|trans-title=7K Bet is the new main sponsor of Esporte Clube Vitória|publisher=[[Rede Bandeirantes|Band]]|language=pt-BR|date=15 January 2025|accessdate=7 February 2025}}</ref>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Viva Sorte, Fatal Model, Atacadão Pisos
+* '''Back:''' ''None''
+* '''Sleeves:''' ''None''
+* '''Shorts:''' ITS Brasil
+* '''Socks:''' ''None''
+* '''Number:''' Grupo SBS
+}}
+}}
+|}
+
+;Notes
+{{notelist}}
+
+===Coaching changes===
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing head coach
+!Manner of departure
+!Date of vacancy
+!Position in table
+!Incoming head coach
+!Date of appointment
+!Ref
+|-
+|Santos
+|{{flagicon|BRA}} [[Leandro Zago]]
+|End of caretaker spell
+|22 November 2024
+|rowspan=6|''Pre-season''
+|{{flagicon|POR}} [[Pedro Caixinha]]
+|23 December 2024
+|<ref>{{cite web|url=https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2024/12/23/pedro-caixinha-e-o-novo-treinador-do-santos.ghtml|title=Pedro Caixinha é o novo treinador do Santos|trans-title=Pedro Caixinha is the new head coach of Santos|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=23 December 2024|accessdate=23 December 2024}}</ref>
+|-
+|Mirassol
+|{{flagicon|BRA}} [[Mozart (footballer)|Mozart]]
+|Contract ended
+|26 November 2024
+|{{flagicon|BRA}} [[Eduardo Barroca]]
+|17 December 2024
+|<ref>{{cite web|url=https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2024/11/26/acertado-com-o-coritiba-mozart-se-despede-do-mirassol-desejo-sucesso-na-serie-a.ghtml|title=Acertado com o Coritiba, Mozart se despede do Mirassol: "Desejo sucesso na Série A"|trans-title=Signed with Coritiba, Mozart bids farewell from Mirassol: "I wish them luck in the Série A"|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=26 November 2024|accessdate=26 November 2024}}</ref><ref>{{cite web|url=https://www.gazetaesportiva.com/times/mirassol/mirassol-confirma-contratacao-do-tecnico-eduardo-barroca/|title=Mirassol confirma contratação do técnico Eduardo Barroca|trans-title=Mirassol confirm signing of head coach Eduardo Barroca|publisher=Gazeta Esportiva|language=pt-BR|date=17 December 2024|accessdate=17 December 2024}}</ref>
+|-
+|Atlético Mineiro
+|{{flagicon|BRA}} [[Lucas Gonçalves]]
+|rowspan=2|End of caretaker spell
+|rowspan=2|8 December 2024
+|{{flagicon|BRA}} [[Cuca (footballer, born 1963)|Cuca]]
+|29 December 2024
+|<ref>{{cite web|url=https://atletico.com.br/cuca-volta-ao-galo/|title=Cuca está de volta ao Galo!|trans-title=Cuca is back at ''Galo''!|publisher=Clube Atlético Mineiro|language=pt-BR|date=29 December 2024|accessdate=30 December 2024}}</ref>
+|-
+|Vasco da Gama
+|{{flagicon|BRA}} [[Felipe (footballer, born 1977)|Felipe]]
+|{{flagicon|BRA}} [[Fábio Carille]]
+|19 December 2024
+|<ref>{{cite web|url=https://vasco.com.br/futebol/fabio-carille-e-o-novo-treinador-do-vasco-da-gama-para-a-temporada-2025/|title=Fábio Carille é o novo treinador do Vasco da Gama para a temporada 2025|trans-title=Fábio Carille is the new head coach of Vasco da Gama for the 2025 season|publisher=CR Vasco da Gama|language=pt-BR|date=19 December 2024|accessdate=20 December 2024}}</ref>
+|-
+|Grêmio
+|{{flagicon|BRA}} [[Renato Gaúcho]]
+|Contract ended
+|9 December 2024
+|{{flagicon|BOL}} [[Gustavo Quinteros]]
+|28 December 2024
+|<ref>{{cite web|url=https://ge.globo.com/rs/futebol/times/gremio/noticia/2024/12/09/gremio-anuncia-saida-do-tecnico-renato-portaluppi.ghtml|title=Grêmio anuncia saída do técnico Renato Gaúcho|trans-title=Grêmio announce departure of head coach Renato Gaúcho|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=9 December 2024|accessdate=9 December 2024}}</ref><ref>{{cite web|url=https://gremio.net/noticias/detalhes/28323/gustavo-quinteros-e-o-novo-tecnico-do-gremio|title=Gustavo Quinteros é o novo técnico do Grêmio|trans-title=Gustavo Quinteros is the new head coach of Grêmio|publisher=Grêmio FBPA|language=pt-BR|date=28 December 2024|accessdate=29 December 2024}}</ref>
+|-
+|Botafogo
+|{{flagicon|POR}} [[Artur Jorge (footballer, born 1972)|Artur Jorge]]
+|Signed by [[Al-Rayyan SC|Al-Rayyan]]
+|3 January 2025
+|{{flagicon|BRA}} [[Carlos Leiria]] (caretaker)
+|5 January 2025
+|<ref>{{cite web|url=https://botafogo.com.br/noticias/nota-oficial-artur-jorge|title=Nota oficial – Artur Jorge|trans-title=Official note – Artur Jorge|publisher=Botafogo FR|language=pt-BR|date=3 January 2024|accessdate=4 January 2025}}</ref>
+|-
+|rowspan="2"|Cruzeiro
+|{{flagicon|BRA}} [[Fernando Diniz]]
+|Sacked
+|27 January 2025
+|rowspan="6"|''State leagues''
+|{{flagicon|BRA}} [[Wesley Carvalho]] (caretaker)
+|27 January 2025
+|<ref>{{cite web|url=https://www.cruzeiro.com.br/noticias/comunicado-oficial-fernando-diniz-deixa-o-comando-tecnico-do-cruzeiro|title=COMUNICADO OFICIAL: Fernando Diniz deixa o comando técnico do Cruzeiro|trans-title=OFFICIAL ANNOUNCEMENT: Fernando Diniz leaves the technical command of Cruzeiro|publisher=Cruzeiro EC|language=pt-BR|date=27 January 2025|accessdate=27 January 2025}}</ref>
+|-
+|{{flagicon|BRA}} [[Wesley Carvalho]]
+|rowspan="2"|End of caretaker spell
+|9 February 2025
+|{{flagicon|POR}} [[Leonardo Jardim]]
+|4 February 2025
+|<ref>{{cite web|url=https://www.cruzeiro.com.br/noticias/leonardo-jardim-e-o-novo-tecnico-do-cruzeiro|title=Leonardo Jardim é o novo técnico do Cruzeiro|trans-title=Leonardo Jardim is the new head coach of Cruzeiro|publisher=Cruzeiro EC|language=pt-BR|date=4 February 2025|accessdate=4 February 2025}}</ref>
+|-
+|Botafogo
+|{{flagicon|BRA}} [[Carlos Leiria]]
+|13 February 2025
+|{{flagicon|BRA}} [[Cláudio Caçapa]] (caretaker)
+|13 February 2025
+|<ref>{{cite web|url=https://ge.globo.com/futebol/times/botafogo/noticia/2025/02/13/botafogo-anuncia-cacapa.ghtml|title=Botafogo anuncia volta de Caçapa para comandar equipe no lugar de Carlos Leiria|trans-title=Botafogo announce the return of Caçapa to take over the team in the place of Carlos Leiria|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=13 February 2025|accessdate=13 February 2025}}</ref>
+|-
+|Mirassol
+|{{flagicon|BRA}} [[Eduardo Barroca]]
+|Mutual agreement
+|21 February 2025
+|{{flagicon|BRA}} [[Ivan Baitello]] (caretaker)
+|21 February 2025
+|<ref>{{cite web|url=https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2025/02/21/eduardo-barroca-e-demitido-do-mirassol-apos-dois-meses-no-cargo.ghtml|title=Eduardo Barroca é demitido do Mirassol após dois meses no cargo|trans-title=Eduardo Barroca is sacked from Mirassol after two months in charge|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=21 February 2025|accessdate=23 February 2025}}</ref>
+|-
+|Botafogo
+|{{flagicon|BRA}} [[Cláudio Caçapa]]
+|rowspan="2"|End of caretaker spell
+|28 February 2025
+|{{flagicon|POR}} [[Renato Paiva]]
+|28 February 2025
+|<ref>{{cite web|url=https://botafogo.com.br/noticias/botafogo-renato-paiva-novo-treinador|title=Bem-vindo|trans-title=Welcome|publisher=Botafogo FR|language=pt-BR|date=28 February 2025|accessdate=28 February 2025}}</ref>
+|-
+|Mirassol
+|{{flagicon|BRA}} [[Ivan Baitello]]
+|13 March 2025
+|{{flagicon|BRA}} [[Rafael Guanaes]]
+|13 March 2025
+|<ref>{{cite web|url=https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2025/03/13/mirassol-acerta-com-o-tecnico-rafael-guanaes.ghtml|title=Mirassol acerta com o técnico Rafael Guanaes|trans-title=Mirassol sign with head coach Rafael Guanaes|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=13 March 2025|accessdate=15 March 2025}}</ref>
+|-
+|rowspan="2"|Fluminense
+|{{flagicon|BRA}} [[Mano Menezes]]
+|Sacked
+|30 March 2025
+|rowspan="2"|19th
+|{{flagicon|BRA}} [[Marcão (footballer, born 1972)|Marcão]] (caretaker)
+|30 March 2025
+|<ref>{{cite web|url=https://www.fluminense.com.br/noticia/nota-oficial-mano-menezes|title=Nota oficial - Mano Menezes|trans-title=Official note - Mano Menezes|publisher=Fluminense FC|language=pt-BR|date=30 March 2025|accessdate=31 March 2025}}</ref>
+|-
+|{{flagicon|BRA}} [[Marcão (footballer, born 1972)|Marcão]]
+|End of caretaker spell
+|3 April 2025
+|{{flagicon|BRA}} [[Renato Gaúcho]]
+|3 April 2025
+|<ref>{{cite web|url=https://www.fluminense.com.br/noticia/renato-gaucho-e-o-novo-tecnico-do-fluminense|title=Renato Gaúcho é o novo técnico do Fluminense|trans-title=Renato Gaúcho is the new head coach of Fluminense|publisher=Fluminense FC|language=pt-BR|date=3 April 2025|accessdate=4 April 2025}}</ref>
+|-
+|Santos
+|{{flagicon|POR}} [[Pedro Caixinha]]
+|rowspan="3"|Sacked
+|14 April 2025
+|18th
+|{{flagicon|BRA}} [[César Sampaio]] (caretaker)
+|14 April 2025
+|<ref>{{cite web|url=https://www.santosfc.com.br/pedro-caixinha-deixa-o-comando-tecnico-do-santos-fc/|title=Pedro Caixinha deixa o comando técnico do Santos FC|trans-title=Pedro Caixinha leaves the technical command of Santos FC|publisher=Santos FC|language=pt-BR|date=14 April 2025|accessdate=14 April 2025}}</ref>
+|-
+|Grêmio
+|{{flagicon|BOL}} [[Gustavo Quinteros]]
+|16 April 2025
+|17th
+|{{flagicon|BRA}} [[James Freitas]] (caretaker)
+|rowspan="2"|17 April 2025
+|<ref>{{cite web|url=https://gremio.net/noticias/detalhes/28739/gremio-comunica-a-saida-do-tecnico-gustavo-quinteros|title=Grêmio comunica a saída do técnico Gustavo Quinteros|trans-title=Grêmio announce the departure of head coach Gustavo Quinteros|publisher=Grêmio FBPA|language=pt-BR|date=16 April 2025|accessdate=17 April 2025}}</ref><ref>{{cite web|url=https://www.lance.com.br/gremio/gremio-pode-ser-comandado-no-gre-nal-447-por-interino-que-conhece-bem-roger.html|title=Grêmio pode ser comandado no Gre-Nal 447 por interino que conhece bem Roger|trans-title=Grêmio could be led in the 447th ''Gre-Nal'' by an interim who knows Roger well|publisher=[[Lance!]]|language=pt-BR|date=17 April 2025|accessdate=17 April 2025}}</ref>
+|-
+|Corinthians
+|{{flagicon|ARG}} [[Ramón Díaz]]
+|17 April 2025
+|13th
+|{{flagicon|BRA}} [[Orlando Ribeiro (footballer)|Orlando Ribeiro]] (caretaker)
+|<ref>{{cite web|url=https://www.corinthians.com.br/noticias/ramon-diaz-deixa-o-comando-tecnico-do-corinthians|title=Ramón Díaz deixa o comando técnico do Corinthians|trans-title=Ramón Díaz leaves the technical command of Corinthians|publisher=SC Corinthians Paulista|language=pt-BR|date=17 April 2025|accessdate=17 April 2025}}</ref>
+|-
+|Grêmio
+|{{flagicon|BRA}} [[James Freitas]]
+|End of caretaker spell
+|21 April 2025
+|18th
+|{{flagicon|BRA}} [[Mano Menezes]]
+|21 April 2025
+|<ref>{{cite web|url=https://ge.globo.com/rs/futebol/times/gremio/noticia/2025/04/21/gremio-anuncia-contratacao-de-mano-menezes-exatamente-20-anos-apos-primeira-passagem.ghtml|title=Grêmio anuncia contratação de Mano Menezes exatamente 20 anos após primeira passagem|trans-title=Grêmio announce the signing of Mano Menezes exactly 20 years after his first stint|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=21 April 2025|access-date=21 April 2025}}</ref>
+|-
+|Vasco da Gama
+|{{flagicon|BRA}} [[Fábio Carille]]
+|Sacked
+|27 April 2025
+|11th
+|{{flagicon|BRA}} [[Felipe (footballer, born 1977)|Felipe]] (caretaker)
+|27 April 2025
+|<ref>{{cite web|url=https://ge.globo.com/futebol/times/vasco/noticia/2025/04/27/fabio-carille-e-demitido-do-vasco.ghtml|title=Fábio Carille é demitido do Vasco|trans-title=Fábio Carille is sacked from Vasco|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=27 April 2025|accessdate=28 April 2025}}</ref>
+|-
+|Corinthians
+|{{flagicon|BRA}} [[Orlando Ribeiro (footballer)|Orlando Ribeiro]]
+|rowspan="2"|End of caretaker spell
+|28 April 2025
+|12th
+|{{flagicon|BRA}} [[Dorival Júnior]]
+|28 April 2025
+|<ref>{{cite web|url=https://ge.globo.com/futebol/times/corinthians/noticia/2025/04/28/corinthians-anuncia-a-contratacao-do-tecnico-dorival-junior.ghtml|title=Corinthians anuncia a contratação do técnico Dorival Júnior|trans-title=Corinthians announce the signing of coach Dorival Júnior|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=28 April 2025|accessdate=28 April 2025}}</ref>
+|-
+|Santos
+|{{flagicon|BRA}} [[César Sampaio]]
+|29 April 2025
+|19th
+|{{flagicon|BRA}} [[Cleber Xavier]]
+|29 April 2025
+|<ref>{{cite web|url=https://www.santosfc.com.br/cleber-xavier-e-o-novo-tecnico-do-santos-fc/|title=Cleber Xavier é o novo técnico do Santos FC|trans-title=Cleber Xavier is the new head coach of Santos FC|publisher=Santos FC|language=pt-BR|date=29 April 2025|accessdate=29 April 2025}}</ref>
+|-
+|Sport
+|{{flagicon|POR}} [[Pepa (footballer)|Pepa]]
+|Sacked
+|3 May 2025
+|20th
+|{{flagicon|POR}} [[António Oliveira (footballer, born 1982)|António Oliveira]]
+|9 May 2025
+|<ref>{{cite web|url=https://sportrecife.com.br/futebol/comunicado-pepa/|title=Comunicado: Pepa|trans-title=Announcement: Pepa|publisher=Sport Club do Recife|language=pt-BR|date=3 May 2025|accessdate=5 May 2025}}</ref><ref>{{cite web|url=https://sportrecife.com.br/futebol/antonio-oliveira-e-o-novo-tecnico-do-sport/|title=António Oliveira é o novo técnico do Sport|trans-title=António Oliveira is the new head coach of Sport|publisher=Sport Club do Recife|language=pt-BR|date=9 May 2025|accessdate=10 May 2025}}</ref>
+|-
+|Vasco da Gama
+|{{flagicon|BRA}} [[Felipe (footballer, born 1977)|Felipe]]
+|End of caretaker spell
+|10 May 2025
+|17th
+|{{flagicon|BRA}} [[Fernando Diniz]]
+|9 May 2025
+|<ref>{{cite web|url=https://vasco.com.br/vasco/fernando-diniz-e-o-novo-treinador-do-vasco/|title=Fernando Diniz é o novo treinador do Vasco|trans-title=Fernando Diniz is the new head coach of Vasco|publisher=CR Vasco da Gama|language=pt-BR|date=9 May 2025|accessdate=10 May 2025}}</ref>
+|-
+|Juventude
+|{{flagicon|BRA}} [[Fábio Matias]]
+|Mutual agreement
+|11 May 2025
+|18th
+|{{flagicon|BRA}} [[Cláudio Tencati]]
+|13 May 2025
+|<ref>{{cite web|url=https://ge.globo.com/rs/futebol/times/juventude/noticia/2025/05/11/apos-nova-goleada-juventude-anuncia-saida-do-tecnico-fabio-matias.ghtml|title=Após nova goleada, Juventude anuncia saída do técnico Fábio Matias|trans-title=After another thrashing, Juventude announce the departure of head coach Fábio Matias|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=11 May 2025|accessdate=12 May 2025}}</ref><ref>{{cite web|url=https://www.juventude.com.br/blog/claudio-tencati-e-o-novo-treinador-do-juventude|title=Claudio Tencati é o novo treinador do Juventude|trans-title=Claudio Tencati is the new head coach of Juventude|publisher=EC Juventude|language=pt-BR|date=13 May 2025|accessdate=14 May 2025}}</ref>
+|-
+|Sport
+|{{flagicon|POR}} [[António Oliveira (footballer, born 1982)|António Oliveira]]
+|Sacked
+|4 June 2025
+|20th
+|{{flagicon|BRA}} [[Daniel Paulista]]
+|7 June 2025
+|<ref>{{cite web|url=https://sportrecife.com.br/futebol/sport-comunica-a-saida-de-antonio-oliveira/|title=Sport comunica a saída de António Oliveira|trans-title=Sport announce the departure of António Oliveira|publisher=Sport Club do Recife|language=pt-BR|date=4 June 2025|accessdate=4 June 2025}}</ref><ref>{{cite web|url=https://sportrecife.com.br/futebol/de-volta-pra-casa-daniel-paulista-e-o-novo-tecnico-do-sport/|title=De volta pra casa: Daniel Paulista é o novo técnico do Sport|trans-title=Back home: Daniel Paulista is the new head coach of Sport|publisher=Sport Club do Recife|language=pt-BR|date=7 June 2025|accessdate=9 June 2025}}</ref>
+|-
+|São Paulo
+|{{flagicon|ARG}} [[Luis Zubeldía]]
+|Mutual agreement
+|16 June 2025
+|14th
+|{{flagicon|ARG}} [[Hernán Crespo]]
+|18 June 2025
+|<ref>{{cite web|url=https://www.saopaulofc.net/sao-paulo-define-a-saida-de-luis-zubeldia/|title=Luis Zubeldía deixa o comando técnico do São Paulo|trans-title=Luis Zubeldía leaves the technical command of São Paulo|publisher=São Paulo FC|language=pt-BR|date=16 June 2025|accessdate=16 June 2025}}</ref><ref>{{cite web|url=https://www.saopaulofc.net/sao-paulo-acerta-o-retorno-de-hernan-crespo/|title=São Paulo acerta o retorno de Hernán Crespo|trans-title=São Paulo arranges the return of Hernán Crespo|publisher=São Paulo FC|language=pt-BR|date=18 June 2025|accessdate=26 June 2025}}</ref>
+|-
+|Botafogo
+|{{flagicon|POR}} [[Renato Paiva]]
+|rowspan="4"|Sacked
+|30 June 2025
+|8th
+|{{flagicon|ITA}} [[Davide Ancelotti]]{{efn-lr|[[Cláudio Caçapa]] was the caretaker head coach in the 13th round against Vasco as Ancelotti was not registered on time.<ref>{{cite web|url=https://ge.globo.com/futebol/times/botafogo/noticia/2025/07/12/cacapa-analisa-vitoria-do-botafogo-sobre-o-vasco.ghtml|title=Caçapa detalha dinâmica com Davide no Botafogo e brinca com situação no jogo: "Auxiliar de luxo"|trans-title=Caçapa details dynamics with Davide at Botafogo and jokes about situation in the match: "Luxury assistant"|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=12 July 2025|accessdate=25 February 2026}}</ref>}}
+|8 July 2025
+|<ref>{{cite web|url=https://ge.globo.com/futebol/times/botafogo/noticia/2025/06/30/renato-paiva-deixa-o-comando-do-botafogo.ghtml|title=Renato Paiva é demitido do Botafogo|trans-title=Renato Paiva is sacked from Botafogo|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=30 June 2025|accessdate=30 June 2025}}</ref><ref>{{cite web|url=https://botafogo.com.br/noticias/botafogo-oficializa-davide-ancelotti-novo-tecnico-clube|title=Davide Ancelotti é do Botafogo|trans-title=Davide Ancelotti belongs to Botafogo|publisher=Botafogo FR|language=pt-BR|date=8 July 2025|accessdate=9 July 2025}}</ref>
+|-
+|Vitória
+|{{flagicon|BRA}} [[Thiago Carpini]]
+|9 July 2025
+|16th
+|{{flagicon|BRA}} [[Fábio Carille]]
+|9 July 2025
+|<ref>{{cite web|url=https://ge.globo.com/ba/futebol/times/vitoria/noticia/2025/07/09/vitoria-demite-thiago-carpini.ghtml|title=Vitória demite Thiago Carpini|trans-title=Vitória sack Thiago Carpini|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=9 July 2025|accessdate=9 July 2025}}</ref><ref>{{cite web|url=https://ge.globo.com/ba/futebol/times/vitoria/noticia/2025/07/09/vitoria-acerta-a-contratacao-de-fabio-carille.ghtml|title=Vitória acerta a contratação de Fábio Carille|trans-title=Vitória sign Fábio Carille|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=9 July 2025|accessdate=9 July 2025}}</ref>
+|-
+|Fortaleza
+|{{flagicon|ARG}} [[Juan Pablo Vojvoda]]
+|14 July 2025
+|18th
+|{{flagicon|POR}} [[Renato Paiva]]
+|17 July 2025
+|<ref>{{cite web|url=https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2025/07/14/vojvoda-nao-e-mais-o-tecnico-do-fortaleza.ghtml|title=Vojvoda não é mais o técnico do Fortaleza|trans-title=Vojvoda is no longer the head coach of Fortaleza|publisher=[[Grupo Globo|ge]]|language=pt-br|date=14 July 2025|access-date=14 July 2025}}</ref><ref>{{cite web|url=https://fortaleza1918.com.br/renato-paiva-e-o-novo-treinador-do-fortaleza/|title=Renato Paiva é o novo treinador do Fortaleza|trans-title=Renato Paiva is the new head coach of Fortaleza|publisher=Fortaleza EC|language=pt-BR|date=17 July 2025|accessdate=18 July 2025}}</ref>
+|-
+|rowspan="2"|Juventude
+|{{flagicon|BRA}} [[Cláudio Tencati]]
+|29 July 2025
+|rowspan="2"|19th
+|{{flagicon|BRA}} [[Gerson (footballer, born 1981)|Gerson Ramos]] (caretaker)
+|1 August 2025
+|<ref>{{cite web|url=https://www.juventude.com.br/blog/juventude-anuncia-a-saida-do-tecnico-claudio-tencati|title=Juventude anuncia a saída do técnico Claudio Tencati|trans-title=Juventude announce the departure of head coach Claudio Tencati|publisher=EC Juventude|language=pt-BR|date=29 July 2025|accessdate=4 August 2025}}</ref><ref>{{cite web|url=https://ge.globo.com/rs/futebol/times/juventude/noticia/2025/08/01/interino-comanda-preparacao-do-juventude-e-deve-ser-o-tecnico-contra-o-santos.ghtml|title=Interino comanda preparação do Juventude e deve ser o técnico contra o Santos|trans-title=Interim is in charge of Juventude's preparation and may be the head coach against Santos|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=1 August 2025|accessdate=4 August 2025}}</ref>
+|-
+|{{flagicon|BRA}} [[Gerson (footballer, born 1981)|Gerson Ramos]]
+|End of caretaker spell
+|4 August 2025
+|{{flagicon|BRA}} [[Thiago Carpini]]
+|4 August 2025
+|<ref>{{cite web|url=https://www.juventude.com.br/blog/juventude-confirma-o-retorno-do-tecnico-thiago-carpini|title=Juventude confirma o retorno do técnico Thiago Carpini|trans-title=Juventude confirm the return of head coach Thiago Carpini|publisher=EC Juventude|language=pt-BR|date=4 August 2025|accessdate=5 August 2025}}</ref>
+|-
+|Santos
+|{{flagicon|BRA}} [[Cleber Xavier]]
+|rowspan="4"|Sacked
+|17 August 2025
+|15th
+|{{flagicon|ARG}} [[Juan Pablo Vojvoda]]{{efn-lr|[[Matheus Bachi]] was the interim head coach in the 21st round against Bahia.<ref>{{cite web|url=https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2025/08/19/matheus-bachi-assume-o-santos-como-interino-enquanto-diretoria-busca-novo-treinador.ghtml|title=Matheus Bachi assume o Santos como interino enquanto diretoria busca novo treinador|trans-title=Matheus Bachi takes over Santos as an interim while board seek new head coach|publisher=[[Grupo Globo|ge]]|language=pt-br|date=19 August 2025|access-date=20 August 2025}}</ref>}}
+|22 August 2025
+|<ref>{{cite web|url=https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2025/08/17/santos-demite-cleber-xavier.ghtml|title=Santos demite Cleber Xavier|trans-title=Santos sack Cleber Xavier|publisher=[[Grupo Globo|ge]]|language=pt-br|date=17 August 2025|access-date=17 August 2025}}</ref><ref>{{cite web|url=https://www.santosfc.com.br/juan-pablo-vojvoda-e-o-novo-tecnico-do-santos-fc/|title=Juan Pablo Vojvoda é o novo técnico do Santos FC|trans-title=Juan Pablo Vojvoda is the new head coach of Santos FC|publisher=Santos FC|language=pt-BR|date=22 August 2025|accessdate=22 August 2025}}</ref>
+|-
+|Vitória
+|{{flagicon|BRA}} [[Fábio Carille]]
+|25 August 2025
+|17th
+|{{flagicon|BRA}} [[Rodrigo Chagas]]{{efn-lr|Originally as caretaker head coach, appointed on a permanent basis on 3 September 2025.<ref>{{cite web|url=https://ge.globo.com/ba/futebol/times/vitoria/noticia/2025/09/03/vitoria-efetiva-rodrigo-chagas-como-tecnico-para-sequencia-da-temporada.ghtml|title=Vitória efetiva Rodrigo Chagas como técnico e anuncia novo auxiliar|trans-title=Vitória permanently appoint Rodrigo Chagas as head coach and announce new assistant|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=3 September 2025|accessdate=16 September 2025}}</ref>}}
+|26 August 2025
+|<ref>{{cite web|url=https://ge.globo.com/ba/futebol/times/vitoria/noticia/2025/08/26/vitoria-demite-tecnico-fabio-carille-apos-derrota-de-goleada-para-o-flamengo.ghtml|title=Vitória demite técnico Fábio Carille após derrota de goleada para o Flamengo|trans-title=Vitória sack head coach Fábio Carille after heavy defeat to Flamengo|publisher=[[Grupo Globo|ge]]|language=pt-br|date=26 August 2025|access-date=26 August 2025}}</ref>
+|-
+|Atlético Mineiro
+|{{flagicon|BRA}} [[Cuca (footballer, born 1963)|Cuca]]
+|29 August 2025
+|12th
+|{{flagicon|BRA}} [[Lucas Gonçalves]] (caretaker)
+|29 August 2025
+|<ref>{{cite web|url=https://atletico.com.br/atletico-informa-a-saida-do-tecnico-cuca/|title=Atlético informa a saída do técnico Cuca|trans-title=Atlético informs the departure of head coach Cuca|publisher=Clube Atlético Mineiro|language=pt-br|date=29 August 2025|access-date=29 August 2025}}</ref><ref>{{cite web|url=https://onefootball.com/pt-br/noticias/lucas-goncalves-sera-o-tecnico-do-galo-contra-o-vitoria-41584731|title=Lucas Gonçalves será o técnico do Galo contra o Vitória|trans-title=Lucas Gonçalves will be the head coach of ''Galo'' against Vitória|publisher=Onefootball|language=pt-br|date=29 August 2025|access-date=31 August 2025}}</ref>
+|-
+|Fortaleza
+|{{flagicon|POR}} [[Renato Paiva]]
+|rowspan="2"|2 September 2025
+|19th
+|{{flagicon|ARG}} [[Martín Palermo]]
+|3 September 2025
+|<ref>{{cite web|url=https://www.uol.com.br/esporte/futebol/ultimas-noticias/gazeta-esportiva/2025/09/02/fortaleza-demite-tecnico-renato-paiva-veja-detalhes.htm|title=Fortaleza demite técnico Renato Paiva; veja detalhes|trans-title=Fortaleza sack head coach Renato Paiva; see details|publisher=[[Universo Online|UOL Esporte]]|language=pt-BR|date=2 September 2025|accessdate=2 September 2025}}</ref><ref>{{cite web|url=https://fortaleza1918.com.br/martin-palermo-e-o-novo-tecnico-do-fortaleza/|title=Martín Palermo é o novo técnico do Fortaleza|trans-title=Martín Palermo is the new head coach of Fortaleza|publisher=Fortaleza EC|language=pt-BR|date=3 September 2025|accessdate=10 September 2025}}</ref>
+|-
+|Atlético Mineiro
+|{{flagicon|BRA}} [[Lucas Gonçalves]]
+|End of caretaker spell
+|14th
+|{{flagicon|ARG}} [[Jorge Sampaoli]]
+|2 September 2025
+|<ref>{{cite web|url=https://ge.globo.com/futebol/times/atletico-mg/noticia/2025/09/02/atletico-mg-acerta-com-jorge-sampaoli.ghtml|title=Atlético-MG oficializa a contratação de Jorge Sampaoli|trans-title=Atlético-MG make official the signing of Jorge Sampaoli|publisher=[[Grupo Globo|ge]]|language=pt-br|date=2 September 2025|access-date=2 September 2025}}</ref>
+|-
+|Internacional
+|{{flagicon|BRA}} [[Roger Machado (footballer)|Roger Machado]]
+|Sacked
+|21 September 2025
+|13th
+|{{flagicon|ARG}} [[Ramón Díaz]]
+|24 September 2025
+|<ref>{{cite web|url=https://internacional.com.br/noticias/masculino/nota-oficial-desligamento-de-roger-machado|title=Nota oficial - desligamento de Roger Machado|trans-title=Official note - sacking of Roger Machado|publisher=SC Internacional|language=pt-BR|date=21 September 2025|accessdate=22 September 2025}}</ref><ref>{{cite web|url=https://internacional.com.br/noticias/masculino/ramon-diaz-e-o-novo-tecnico-do-internacional|title=Ramón Díaz é o novo técnico do Internacional|trans-title=Ramón Díaz is the new head coach of Internacional|publisher=SC Internacional|language=pt-BR|date=24 September 2025|accessdate=25 September 2025}}</ref>
+|-
+|Fluminense
+|{{flagicon|BRA}} [[Renato Gaúcho]]
+|Resigned
+|rowspan="2"|24 September 2025
+|8th
+|{{flagicon|ARG}} [[Luis Zubeldía]]{{efn-lr|[[Marcão (footballer, born 1972)|Marcão]] was the interim head coach in the 25th round against Botafogo.}}
+|25 September 2025
+|<ref>{{cite web|url=https://www.fluminense.com.br/noticia/nota-oficial-renato-gaucho|title=Nota oficial - Renato Gaúcho|trans-title=Official note - Renato Gaúcho|publisher=Fluminense FC|language=pt-BR|date=24 September 2025|accessdate=25 September 2025}}</ref><ref>{{cite web|url=https://www.fluminense.com.br/noticia/luis-zubeldia-e-o-novo-tecnico-do-fluminense|title=Luis Zubeldía é o novo técnico do Fluminense|trans-title=Luis Zubeldía is the new head coach of Fluminense|publisher=Fluminense FC|language=pt-BR|date=25 September 2025|accessdate=26 September 2025}}</ref>
+|-
+|Vitória
+|{{flagicon|BRA}} [[Rodrigo Chagas]]
+|Demoted to assistant coach
+|17th
+|{{flagicon|BRA}} [[Jair Ventura]]
+|24 September 2025
+|<ref>{{cite web|url=https://atarde.com.br/esportes/vitoria-nao-vai-demitir-rodrigo-chagas-apos-chegada-de-novo-tecnico-1351995|title=Jair Ventura chega, mas Rodrigo Chagas não sai; entenda mudança no Vitória|trans-title=Jair Ventura arrives, but Rodrigo Chagas does not leave; understand the changes at Vitória|publisher=A Tarde|language=pt-BR|date=23 September 2025|accessdate=25 September 2025}}</ref><ref>{{cite web|url=https://ecvitoria.com.br/public/noticias/noticia.php?art=1102|title=Vitória oficializa a contratação do técnico Jair Ventura que assume nesta quarta-feira|trans-title=Vitória turn official the signing of head coach Jair Ventura who takes over this Wednesday|publisher=EC Vitória|language=pt-BR|date=24 September 2025|accessdate=25 September 2025}}</ref>
+|-
+|Red Bull Bragantino
+|{{flagicon|BRA}} [[Fernando Seabra]]
+|rowspan="3"|Sacked
+|27 October 2025
+|12th
+|{{flagicon|BRA}} [[Vagner Mancini]]
+|30 October 2025
+|<ref>{{cite web|url=https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/times/bragantino/noticia/2025/10/27/bragantino-anuncia-demissao-do-tecnico-fernando-seabra.ghtml|title=Bragantino anuncia demissão do técnico Fernando Seabra|trans-title=Bragantino announce the dismissal of head coach Fernando Seabra|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=27 October 2025|accessdate=27 October 2025}}</ref><ref>{{cite web|url=https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/times/bragantino/noticia/2025/10/30/bragantino-anuncia-o-tecnico-vagner-mancini.ghtml|title=Bragantino anuncia o técnico Vagner Mancini|trans-title=Bragantino announce the head coach Vagner Mancini|publisher=[[Grupo Globo|ge]]|language=pt-BR|date=30 October 2025|accessdate=31 October 2025}}</ref>
+|-
+|Sport
+|{{flagicon|BRA}} [[Daniel Paulista]]
+|28 October 2025
+|20th
+|{{flagicon|BRA}} [[César Lucena]] (caretaker){{efn-lr|Caretaker head coach until the end of the season.}}
+|28 October 2025
+|<ref>{{cite web|url=https://sportrecife.com.br/futebol/sport-comunica-a-saida-do-tecnico-daniel-paulista/|title=Sport comunica a saída do técnico Daniel Paulista|trans-title=Sport announce the departure of head coach Daniel Paulista|publisher=Sport Club do Recife|language=pt-BR|date=28 October 2025|accessdate=28 October 2025}}</ref>
+|-
+|Internacional
+|{{flagicon|ARG}} [[Ramón Díaz]]
+|29 November 2025
+|17th
+|{{flagicon|BRA}} [[Abel Braga]]
+|29 November 2025
+|<ref>{{cite web|url=https://ge.globo.com/rs/futebol/times/internacional/noticia/2025/11/29/inter-demite-ramon-diaz-a-duas-rodadas-do-fim-do-brasileirao.ghtml|title=Inter demite Ramón Díaz a duas rodadas do fim do Brasileirão|trans-title=Inter sack Ramón Díaz two rounds before the end of the ''Brasileirão''|publisher=[[Grupo Globo|ge]]|language=pt-br|date=29 November 2025|access-date=29 November 2025}}</ref><ref>{{cite web|url=https://ge.globo.com/rs/futebol/times/internacional/noticia/2025/11/29/inter-anuncia-o-tecnico-abel-braga.ghtml|title=Inter anuncia o técnico Abel Braga|trans-title=Inter announce the head coach Abel Braga|publisher=[[Grupo Globo|ge]]|language=pt-br|date=29 November 2025|access-date=29 November 2025}}</ref>
+|}
+;Notes
+{{notelist-lr}}
+
+==Foreign players==
+The clubs can have a maximum of nine foreign players in their Campeonato Brasileiro squads per match, but there is no limit of foreigners in the clubs' squads.
+
+* Players marked in '''bold''' indicate they are registered during mid-season transfer window.
+* Players marked in ''italics'' indicate they had left their respective clubs during mid-season transfer window.
+
+{| class="wikitable sortable" style="font-size: 80%"
+|-
+! style="width:9%"| Club
+! style="width:7%"| Player 1
+! style="width:7%"| Player 2
+! style="width:7%"| Player 3
+! style="width:7%"| Player 4
+! style="width:7%"| Player 5
+! style="width:7%"| Player 6
+! style="width:7%"| Player 7
+! style="width:7%"| Player 8
+! style="width:7%"| Player 9
+! style="width:7%"| Player 10
+! style="width:7%"| Player 11
+! style="width:7%"| Player 12
+! style="width:7%"| Former players
+|-
+| Atlético Mineiro
+| {{flagicon|ARG}} [[Fausto Vera]]
+| {{flagicon|ARG}} [[Renzo Saravia]]
+| {{flagicon|ARG}} [[Tomás Cuello]]
+| {{flagicon|CHI}} [[Iván Román]]
+| {{flagicon|ECU}} [[Alan Franco (footballer, born 1998)|Alan Franco]]
+| {{flagicon|PAR}} [[Júnior Alonso]]
+|
+|
+|
+|
+|
+| 
+| {{flagicon|COL}} ''[[Brahian Palacios]]''
+|-
+| Bahia
+| {{flagicon|ARG}} '''[[Mateo Sanabria]]'''
+| {{flagicon|ARG}} [[Santiago Ramos Mingo]]
+| {{flagicon|COL}} [[Santiago Arias]]
+| {{flagicon|URU}} [[Michel Araújo]]
+| {{flagicon|URU}} [[Nicolás Acevedo]]
+|
+|
+|
+|
+|
+|
+|
+| {{flagicon|URU}} ''[[Luciano Rodríguez]]''
+|-
+| Botafogo
+| {{flagicon|ANG}} [[Bastos (footballer, born 1991)|Bastos]]
+| {{flagicon|ARG}} [[Alexander Barboza]]
+| {{flagicon|ARG}} '''[[Álvaro Montoro]]'''
+| {{flagicon|ARG}} '''[[Joaquín Correa]]'''
+| {{flagicon|COL}} '''[[Jordan Barrera]]'''
+| {{flagicon|ECU}} '''[[Cristhian Loor]]'''
+| {{flagicon|PAN}} '''[[Kadir Barría]]'''
+| {{flagicon|ESP}} '''[[Chris Ramos]]'''
+| {{flagicon|URU}} [[Gonzalo Mastriani]]
+| {{flagicon|URU}} [[Mateo Ponte]]
+| {{flagicon|URU}} [[Santiago Rodríguez (footballer, born 2000)|Santiago Rodríguez]]
+| {{flagicon|VEN}} [[Jefferson Savarino]]
+|
+|-
+| Ceará
+| {{flagicon|ARG}} [[Lucas Mugni]]
+| {{flagicon|PAR}} [[Antonio Galeano]]
+| {{flagicon|POR}} [[Rafael Ramos (footballer)|Rafael Ramos]]
+|
+|
+|
+|
+|
+|
+|
+|
+|
+| {{flagicon|ARG}} ''[[Alejandro Martínez (Argentine footballer)|Alejandro Martínez]]''<br>{{flagicon|PAR}} ''[[Jorge Recalde (footballer)|Jorge Recalde]]''
+|-
+| Corinthians
+| {{flagicon|ARG}} [[Fabrizio Angileri]]
+| {{flagicon|ARG}} [[Rodrigo Garro]]
+| {{flagicon|ECU}} [[Félix Torres (footballer, born 1997)|Félix Torres]]
+| {{flagicon|NED}} [[Memphis Depay]]
+| {{flagicon|PAR}} [[Ángel Romero (footballer)|Ángel Romero]]
+| {{flagicon|PER}} [[André Carrillo]]
+| {{flagicon|ESP}} [[Héctor Hernández (footballer, born 1995)|Héctor Hernández]]
+| {{flagicon|VEN}} [[José Andrés Martínez]]
+|
+|
+|
+|
+| {{flagicon|ECU}} ''[[Diego Palacios]]''
+|-
+| Cruzeiro 
+| {{flagicon|ARG}} [[Lucas Romero]]
+| {{flagicon|ARG}} [[Lucas Villalba]]
+| {{flagicon|COL}} '''[[Luis Sinisterra]]'''
+| {{flagicon|COD}} [[Yannick Bolasie]]
+| {{flagicon|ECU}} '''[[Keny Arroyo]]'''
+| {{flagicon|PAR}} [[Mateo Gamarra]]
+|
+|
+|
+|
+|
+|
+| {{flagicon|ARG}} ''[[Juan Dinenno]]''<br>{{flagicon|ARG}} ''[[Lautaro Díaz]]''
+|-
+| Flamengo
+| {{flagicon|ARG}} [[Agustín Rossi (footballer)|Agustín Rossi]]
+| {{flagicon|CHI}} [[Erick Pulgar]]
+| {{flagicon|COL}} '''[[Jorge Carrascal]]'''
+| {{flagicon|ECU}} [[Gonzalo Plata]]
+| {{flagicon|ESP}} '''[[Saúl (footballer, born 1994)|Saúl Ñíguez]]'''
+| {{flagicon|URU}} [[Giorgian de Arrascaeta]]
+| {{flagicon|URU}} [[Guillermo Varela]]
+| {{flagicon|URU}} [[Matías Viña]]
+| {{flagicon|URU}} [[Nicolás de la Cruz]]
+|
+|
+|
+| {{flagicon|NGA}} ''[[Shola Ogundana]]''
+|-
+| Fluminense
+| {{flagicon|ARG}} [[Germán Cano]]
+| {{flagicon|ARG}} [[Juan Pablo Freytes]]
+| {{flagicon|ARG}} '''[[Luciano Acosta]]'''
+| {{flagicon|COL}} [[Gabriel Fuentes]]
+| {{flagicon|COL}} [[Kevin Serna]]
+| {{flagicon|COL}} '''[[Santiago Moreno (footballer)|Santiago Moreno]]'''
+| {{flagicon|PAR}} [[Rubén Lezcano]]
+| {{flagicon|URU}} [[Agustín Canobbio]]
+| {{flagicon|URU}} [[Facundo Bernal]]
+| {{flagicon|URU}} [[Joaquín Lavega]]
+| {{flagicon|VEN}} '''[[Yeferson Soteldo]]'''
+|
+| {{flagicon|COL}} ''[[Jhon Arias (footballer)|Jhon Arias]]''
+|-
+| Fortaleza
+| {{flagicon|ARG}} [[Emanuel Brítez]]
+| {{flagicon|ARG}} [[Emmanuel Martínez (footballer, born 1994)|Emmanuel Martínez]]
+| {{flagicon|ARG}} [[Eros Mancuso]]
+| {{flagicon|ARG}} [[Gastón Ávila]]
+| {{flagicon|ARG}} '''[[José María Herrera]]'''
+| {{flagicon|ARG}} [[Juan Martín Lucero]]
+| {{flagicon|ARG}} [[Tomás Pochettino]]
+| {{flagicon|CHI}} [[Benjamín Kuscevic]]
+| {{flagicon|COL}} '''[[Yeison Guzmán]]'''
+| {{flagicon|PAR}} '''[[Adam Bareiro]]'''
+| 
+|
+| {{flagicon|ARG}} ''[[Pol Fernández]]''<br>{{flagicon|COL}} ''[[Dylan Borrero]]''<br>{{flagicon|VEN}} ''[[Kervin Andrade]]''
+|-
+| Grêmio
+| {{flagicon|ARG}} [[Cristian Pavon]]
+| {{flagicon|ARG}} [[Franco Cristaldo]]
+| {{flagicon|ARG}} [[Walter Kannemann]]
+| {{flagicon|BEL}} [[Francis Amuzu]]
+| {{flagicon|CHI}} [[Alexander Aravena]]
+| {{flagicon|COL}} [[Gustavo Cuéllar]]
+| {{flagicon|COL}} [[Miguel Monsalve]]
+| {{flagicon|DEN}} [[Martin Braithwaite]]
+| {{flagicon|PAR}} '''[[Fabián Balbuena]]'''
+| {{flagicon|PAR}} [[Mathías Villasanti]]
+| {{flagicon|PER}} '''[[Erick Noriega]]'''
+| {{flagicon|URU}} [[Cristian Olivera]]
+| {{flagicon|URU}} ''[[Matías Arezo]]''
+|-
+| Internacional
+| {{flagicon|ARG}} [[Alexandro Bernabei]]
+| {{flagicon|ARG}} [[Braian Aguirre]]
+| {{flagicon|ARG}} [[Gabriel Mercado]]
+| {{flagicon|COL}} [[Johan Carbonero]]
+| {{flagicon|COL}} [[Rafael Santos Borré]]
+| {{flagicon|PAR}} '''[[Alan Benítez]]'''
+| {{flagicon|PAR}} [[Óscar Romero (footballer)|Óscar Romero]]
+| {{flagicon|URU}} '''[[Alan Rodríguez (Uruguayan footballer)|Alan Rodríguez]]'''
+| {{flagicon|URU}} [[Sergio Rochet]]
+|
+|
+|
+| {{flagicon|ECU}} ''[[Enner Valencia]]''<br>{{flagicon|URU}} ''[[Agustín Rogel]]''
+|-
+| Juventude
+| {{flagicon|ARG}} '''[[Juan Sforza]]'''
+| {{flagicon|COL}} [[Daniel Giraldo]]
+| {{flagicon|COL}} [[Emerson Batalla]]
+| {{flagicon|URU}} '''[[Gastón Guruceaga (footballer, born 1995)|Gastón Guruceaga]]'''
+| {{flagicon|VEN}} [[Wilker Ángel]]
+|
+|
+| 
+| 
+|
+|
+|
+|
+|-
+| Mirassol
+|
+|
+|
+|
+| 
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+| Palmeiras
+| {{flagicon|ARG}} [[Agustín Giay]]
+| {{flagicon|ARG}} [[Aníbal Moreno]]
+| {{flagicon|ARG}} [[José Manuel López (footballer)|José Manuel López]]
+| {{flagicon|PAR}} [[Gustavo Gómez]]
+| {{flagicon|PAR}} '''[[Ramón Sosa]]'''
+| {{flagicon|URU}} [[Emiliano Martínez (footballer, born 1999)|Emiliano Martínez]]
+| {{flagicon|URU}} [[Facundo Torres]]
+| {{flagicon|URU}} [[Joaquín Piquerez]]
+|
+|
+|
+|
+| {{flagicon|COL}} ''[[Richard Ríos]]''
+|-
+| Red Bull Bragantino
+| {{flagicon|COL}} [[Henry Mosquera]]
+| {{flagicon|COL}} [[Sergio Palacios]]
+| {{flagicon|ECU}} [[José Hurtado (footballer)|José Hurtado]]
+| {{flagicon|PAR}} [[Isidro Pitta]]
+| {{flagicon|URU}} [[Agustín Sant'Anna]]
+| {{flagicon|URU}} [[Guzmán Rodríguez]]
+| {{flagicon|URU}} [[Ignacio Laquintana]]
+| {{flagicon|URU}} [[Thiago Borbas]]
+|
+|
+|
+|
+|
+|-
+| Santos
+| {{flagicon|ALG}} '''[[Billal Brahimi]]'''
+| {{flagicon|ARG}} '''[[Adonis Frías]]'''
+| {{flagicon|ARG}} [[Álvaro Barreal]]
+| {{flagicon|ARG}} [[Benjamín Rollheiser]]
+| {{flagicon|ARG}} [[Gonzalo Escobar (footballer)|Gonzalo Escobar]]
+| {{flagicon|ARG}} '''[[Lautaro Díaz]]'''
+| {{flagicon|PAR}} '''[[Alexis Duarte]]'''
+| {{flagicon|PAR}} '''[[Gustavo Caballero]]'''
+| {{flagicon|VEN}} [[Nicola Profeta]]
+| {{flagicon|VEN}} [[Tomás Rincón]]
+| 
+|
+| {{flagicon|ARG}} ''[[Julio Furch]]''<br>{{flagicon|ARG}} ''[[Leonardo Godoy]]''<br>{{flagicon|COL}} ''[[Alejandro Villarreal]]''<br>{{flagicon|VEN}} ''[[Yeferson Soteldo]]''
+|-
+| São Paulo
+| {{flagicon|ARG}} [[Alan Franco (footballer, born 1996)|Alan Franco]]
+| {{flagicon|ARG}} '''[[Emiliano Rigoni]]'''
+| {{flagicon|ARG}} [[Enzo Díaz (footballer, born 1995)|Enzo Díaz]]
+| {{flagicon|ARG}} [[Jonathan Calleri]]
+| {{flagicon|ARG}} '''[[Juan Dinenno]]'''
+| {{flagicon|CHI}} '''[[Gonzalo Tapia]]'''
+| {{flagicon|ECU}} [[Robert Arboleda]]
+| {{flagicon|PAR}} [[Damián Bobadilla]]
+| {{flagicon|POR}} [[Cédric Soares]]
+| {{flagicon|VEN}} [[Nahuel Ferraresi]]
+|
+|
+|
+|-
+| Sport
+| {{flagicon|ARG}} [[Rodrigo Atencio]]
+| {{flagicon|COL}} [[Christian Rivera (Colombian footballer)|Christian Rivera]]
+| {{flagicon|POR}} [[Gonçalo Paciência]]
+| {{flagicon|POR}} [[João Silva (footballer, born 1999)|João Silva]]
+| {{flagicon|POR}} [[Sérgio Oliveira]]
+| {{flagicon|URU}} '''[[Ignacio Ramírez (footballer)|Ignacio Ramírez]]'''
+|
+|
+|
+|
+|
+|
+| {{flagicon|ARG}} ''[[Christian Ortiz]]''<br>{{flagicon|ARG}} ''[[Leonel Di Plácido]]''<br>{{flagicon|URU}} ''[[Fabricio Domínguez]]''
+|-
+| Vasco da Gama
+| {{flagicon|ANG}} [[Loide Augusto]]
+| {{flagicon|ARG}} [[Benjamín Garré]]
+| {{flagicon|ARG}} [[Pablo Vegetti]]
+| {{flagicon|CHI}} [[Jean Meneses]]
+| {{flagicon|COL}} '''[[Andrés Gómez (footballer)|Andrés Gómez]]'''
+| {{flagicon|COL}} '''[[Carlos Cuesta (footballer)|Carlos Cuesta]]'''
+| {{flagicon|POR}} [[Nuno Moreira]]
+| {{flagicon|URU}} [[Mauricio Lemos]]
+| {{flagicon|URU}} [[José Luis Rodríguez (footballer, born 1997)|Puma Rodríguez]]
+|
+|
+|
+| {{flagicon|ARG}} ''[[Juan Sforza]]''<br>{{flagicon|ARG}} ''[[Manuel Capasso]]''<br>{{flagicon|FRA}} ''[[Dimitri Payet]]''
+|-
+| Vitória
+| {{flagicon|ECU}} '''[[Kike Saverio]]'''
+| {{flagicon|PAR}} [[Raúl Cáceres]]
+| {{flagicon|POR}} '''[[Rúben Ismael]]'''
+| {{flagicon|POR}} '''[[Rúben Rodrigues (footballer, born 1996)|Rúben Rodrigues]]'''
+| {{flagicon|ESP}} '''[[Aitor Cantalapiedra]]'''
+| {{flagicon|URU}} '''[[Renzo López]]'''
+|
+|
+|
+| 
+| 
+|
+|
+|}
+
+=== Dual nationality ===
+Players who are [[Brazilian nationality law|Brazilian]] nationals but also hold [[dual citizenship]] or represent another [[FIFA]] nation in international football are not regarded as foreign players and do not take up a foreign player slot.
+
+{{Div col|colwidth=20em}}
+* {{flagicon|BEL}} [[Wanderson (footballer, born 7 October 1994)|Wanderson]] (Cruzeiro)
+* {{flagicon|ITA}} '''[[Jorginho (footballer, born December 1991)|Jorginho]]''' (Flamengo)
+* {{flagicon|KOR}} [[Chico (footballer, born 1993)|Chico]] (Mirassol)
+* {{flagicon|ITA}} '''[[Rafael Tolói]]''' (São Paulo)
+* {{flagicon|ITA}} [[Lucas Piton]] (Vasco da Gama)
+{{div col end}}
+
+==Standings==
+===League table===
+<onlyinclude>{{#invoke:Sports table|main|style=WDL
+|update=complete
+|source=[https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2025 CBF]
+|show_limit=5
+
+<!--Update team positions here-->
+|team_order=FLA, PAL, CRU, MIR, FLU, BOT, BAH, SPA, GRE, RBB, CAM, SAN, COR, VAS, VIT, INT, CEA, FOR, JUV, SPO
+
+<!--Notes here-->
+
+<!--Team definitions (wikilinks in table)-->
+|name_CAM=[[Clube Atlético Mineiro|Atlético Mineiro]]
+|name_BAH=[[Esporte Clube Bahia|Bahia]]
+|name_BOT=[[Botafogo de Futebol e Regatas|Botafogo]]
+|name_CEA=[[Ceará Sporting Club|Ceará]]
+|name_COR=[[Sport Club Corinthians Paulista|Corinthians]]
+|name_CRU=[[Cruzeiro Esporte Clube|Cruzeiro]]
+|name_FLA=[[CR Flamengo|Flamengo]]
+|name_FLU=[[Fluminense FC|Fluminense]]
+|name_FOR=[[Fortaleza Esporte Clube|Fortaleza]]
+|name_GRE=[[Grêmio FBPA|Grêmio]]
+|name_INT=[[SC Internacional|Internacional]]
+|name_JUV=[[Esporte Clube Juventude|Juventude]]
+|name_MIR=[[Mirassol Futebol Clube|Mirassol]]
+|name_PAL=[[SE Palmeiras|Palmeiras]]
+|name_RBB=[[Red Bull Bragantino]]
+|name_SAN=[[Santos FC|Santos]]
+|name_SPA=[[São Paulo FC|São Paulo]]
+|name_SPO=[[Sport Club do Recife|Sport]]
+|name_VAS=[[CR Vasco da Gama|Vasco da Gama]]
+|name_VIT=[[Esporte Clube Vitória|Vitória]]
+
+<!--Update team qualifications here (defined below)-->
+|result1=LIBG |result2=LIBG |result3=LIBG |result4=LIBG |result5=LIBG |result6=LIB2 |result7=LIB2 |result13=LIB-CB
+|result8=CSA |result9=CSA |result10=CSA |result11=CSA |result12=CSA |result14=CSA
+|result17=REL |result18=REL |result19=REL |result20=REL
+
+<!--Update team results here and then (if needed positions above). Don't forget to update the date above (update parameter)-->
+|win_CAM=12|draw_CAM=12|loss_CAM=14|gf_CAM=43|ga_CAM=44
+|win_BAH=17|draw_BAH=9 |loss_BAH=12|gf_BAH=50|ga_BAH=47
+|win_BOT=17|draw_BOT=12|loss_BOT=9 |gf_BOT=58|ga_BOT=38
+|win_CEA=11|draw_CEA=10|loss_CEA=17|gf_CEA=34|ga_CEA=40|status_CEA=R
+|win_COR=12|draw_COR=11|loss_COR=15|gf_COR=42|ga_COR=47
+|win_CRU=19|draw_CRU=13|loss_CRU=6 |gf_CRU=55|ga_CRU=31
+|win_FLA=23|draw_FLA=10|loss_FLA=5 |gf_FLA=78|ga_FLA=27|status_FLA=C
+|win_FLU=19|draw_FLU=7 |loss_FLU=12|gf_FLU=50|ga_FLU=39
+|win_FOR=11|draw_FOR=10|loss_FOR=17|gf_FOR=44|ga_FOR=58|status_FOR=R
+|win_GRE=13|draw_GRE=10|loss_GRE=15|gf_GRE=47|ga_GRE=50
+|win_INT=11|draw_INT=11|loss_INT=16|gf_INT=44|ga_INT=57
+|win_JUV=9 |draw_JUV=8 |loss_JUV=21|gf_JUV=35|ga_JUV=69|status_JUV=R
+|win_MIR=18|draw_MIR=13|loss_MIR=7 |gf_MIR=63|ga_MIR=39
+|win_PAL=23|draw_PAL=7 |loss_PAL=8 |gf_PAL=66|ga_PAL=33
+|win_RBB=14|draw_RBB=6 |loss_RBB=18|gf_RBB=45|ga_RBB=57
+|win_SAN=12|draw_SAN=11|loss_SAN=15|gf_SAN=45|ga_SAN=50
+|win_SPA=14|draw_SPA=9 |loss_SPA=15|gf_SPA=43|ga_SPA=47
+|win_SPO=2 |draw_SPO=11|loss_SPO=25|gf_SPO=28|ga_SPO=75|status_SPO=R
+|win_VAS=13|draw_VAS=6 |loss_VAS=19|gf_VAS=55|ga_VAS=60
+|win_VIT=11|draw_VIT=12|loss_VIT=15|gf_VIT=35|ga_VIT=52
+
+<!---Competition rules-->
+|class_rules=1) points; 2) wins; 3) goal difference; 4) goals scored; 5) head-to-head results (only between two teams); 6) fewest red cards; 7) fewest yellow cards; 8) drawing of lots.<ref>{{cite web |url=https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grsa9ybqykir/b/portalcbf/o/REC%20-%20Brasileiro%20S%C3%A9rie%20A%202025%20(1).pdf |title=Regulamento Específico da Competição Brasileiro Série A 2025 |publisher=CBF |language=pt-br |date=12 February 2025 |access-date=13 February 2025 |archive-url=https://web.archive.org/web/20251203082205/https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grsa9ybqykir/b/portalcbf/o/REC%20-%20Brasileiro%20S%C3%A9rie%20A%202025%20(1).pdf |archive-date=3 December 2025 |url-status=dead}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_LIBG=green1 |text_LIBG=Qualification for [[2026 Copa Libertadores#Group stage|Copa Libertadores group stage]]
+|col_LIB-CB=green1 |text_LIB-CB=Qualification for [[2026 Copa Libertadores#Group stage|Copa Libertadores group stage]]
+|col_LIB2=green2 |text_LIB2={{nowrap|Qualification for [[2026 Copa Libertadores#Second stage|Copa Libertadores second stage]]}}
+|col_CSA=blue1 |text_CSA=Qualification for [[2026 Copa Sudamericana#Group stage|Copa Sudamericana group stage]]
+|col_REL=red1 |text_REL=Relegation to [[2026 Campeonato Brasileiro Série B|Campeonato Brasileiro Série B]]
+|status_text_X=Assured of Copa Sudamericana, but may still qualify for Copa Libertadores
+|note_res_LIBG=Flamengo qualified for the Copa Libertadores group stage by winning the [[2025 Copa Libertadores]].
+|note_res_LIB-CB=Corinthians qualified for the Copa Libertadores group stage by winning the [[2025 Copa do Brasil]].
+}}</onlyinclude>
+
+== Results ==
+{{#invoke:Sports results|main
+|update=complete
+|source=[https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2025 CBF]
+|matches_style=FBR
+|team1=CAM |team2=BAH |team3=BOT |team4=CEA |team5=COR |team6=CRU |team7=FLA |team8=FLU |team9=FOR |team10=GRE |team11=INT |team12=JUV |team13=MIR |team14=PAL |team15=RBB |team16=SAN |team17=SPA |team18=SPO |team19=VAS |team20=VIT
+
+|name_CAM=[[Clube Atlético Mineiro|Atlético Mineiro]]
+|name_BAH=[[Esporte Clube Bahia|Bahia]]
+|name_BOT=[[Botafogo de Futebol e Regatas|Botafogo]]
+|name_CEA=[[Ceará Sporting Club|Ceará]]
+|name_COR=[[Sport Club Corinthians Paulista|Corinthians]]
+|name_CRU=[[Cruzeiro Esporte Clube|Cruzeiro]]
+|name_FLA=[[CR Flamengo|Flamengo]]
+|name_FLU=[[Fluminense FC|Fluminense]]
+|name_FOR=[[Fortaleza Esporte Clube|Fortaleza]]
+|name_GRE=[[Grêmio FBPA|Grêmio]]
+|name_INT=[[SC Internacional|Internacional]]
+|name_JUV=[[Esporte Clube Juventude|Juventude]]
+|name_MIR=[[Mirassol Futebol Clube|Mirassol]]
+|name_PAL=[[SE Palmeiras|Palmeiras]]
+|name_RBB={{nowrap|[[Red Bull Bragantino]]}}
+|name_SAN=[[Santos FC|Santos]]
+|name_SPA=[[São Paulo FC|São Paulo]]
+|name_SPO=[[Sport Club do Recife|Sport]]
+|name_VAS=[[CR Vasco da Gama|Vasco da Gama]]
+|name_VIT=[[Esporte Clube Vitória|Vitória]]
+
+|match_CAM_BAH=3–0
+|match_CAM_BOT=1–0
+|match_CAM_CEA=1–0
+|match_CAM_COR=0–0
+|match_CAM_CRU=[[Clássico Mineiro|1–1]]
+|match_CAM_FLA=[[Clube de Regatas do Flamengo–Clube Atlético Mineiro rivalry|1–1]]
+|match_CAM_FLU=3–2
+|match_CAM_FOR=3–3
+|match_CAM_GRE=1–3
+|match_CAM_INT=2–0
+|match_CAM_JUV=0–0
+|match_CAM_MIR=1–0
+|match_CAM_PAL=0–3
+|match_CAM_RBB=2–1
+|match_CAM_SAN=1–1
+|match_CAM_SPA=0–0
+|match_CAM_SPO=3–1
+|match_CAM_VAS=5–0
+|match_CAM_VIT=2–2
+
+|match_BAH_CAM=2–1
+|match_BAH_BOT=1–0
+|match_BAH_CEA=1–0
+|match_BAH_COR=1–1
+|match_BAH_CRU=1–2
+|match_BAH_FLA=1–0
+|match_BAH_FLU=3–3
+|match_BAH_FOR=2–3
+|match_BAH_GRE=4–0
+|match_BAH_INT=1–0
+|match_BAH_JUV=3–0
+|match_BAH_MIR=1–1
+|match_BAH_PAL=1–0
+|match_BAH_RBB=2–1
+|match_BAH_SAN=2–0
+|match_BAH_SPA=2–1
+|match_BAH_SPO=2–0
+|match_BAH_VAS=1–0
+|match_BAH_VIT=2–1
+
+|match_BOT_CAM=1–0
+|match_BOT_BAH=2–1
+|match_BOT_CEA=3–2
+|match_BOT_COR=1–1
+|match_BOT_CRU=0–2
+|match_BOT_FLA=0–3
+|match_BOT_FLU=[[Clássico Vovô|2–0]]
+|match_BOT_FOR=4–2
+|match_BOT_GRE=3–2
+|match_BOT_INT=4–0
+|match_BOT_JUV=2–0
+|match_BOT_MIR=3–3
+|match_BOT_PAL=0–1
+|match_BOT_RBB=4–1
+|match_BOT_SAN=2–2
+|match_BOT_SPA=2–2
+|match_BOT_SPO=3–2
+|match_BOT_VAS=3–0
+|match_BOT_VIT=0–0
+
+|match_CEA_CAM=0–1
+|match_CEA_BAH=1–1
+|match_CEA_BOT=0–2
+|match_CEA_COR=0–1
+|match_CEA_CRU=1–1
+|match_CEA_FLA=1–1
+|match_CEA_FLU=2–0
+|match_CEA_FOR=1–1
+|match_CEA_GRE=2–0
+|match_CEA_INT=1–2
+|match_CEA_JUV=0–1
+|match_CEA_MIR=0–2
+|match_CEA_PAL=1–3
+|match_CEA_RBB=1–0
+|match_CEA_SAN=3–0
+|match_CEA_SPA=1–1
+|match_CEA_SPO=2–0
+|match_CEA_VAS=2–1
+|match_CEA_VIT=1–0
+
+|match_COR_CAM=1–0
+|match_COR_BAH=1–2
+|match_COR_BOT=2–2
+|match_COR_CEA=0–1
+|match_COR_CRU=0–0
+|match_COR_FLA=1–2
+|match_COR_FLU=0–2
+|match_COR_FOR=1–1
+|match_COR_GRE=2–0
+|match_COR_INT=4–2
+|match_COR_JUV=1–1
+|match_COR_MIR=3–0
+|match_COR_PAL=[[Derby Paulista|1–1]]
+|match_COR_RBB=1–2
+|match_COR_SAN=[[Clássico Alvinegro|1–0]]
+|match_COR_SPA=[[Clássico Majestoso|3–1]]
+|match_COR_SPO=2–1
+|match_COR_VAS=3–0
+|match_COR_VIT=0–0
+
+|match_CRU_CAM=[[Clássico Mineiro|0–0]]
+|match_CRU_BAH=3–0
+|match_CRU_BOT=2–2
+|match_CRU_CEA=1–2
+|match_CRU_COR=3–0
+|match_CRU_FLA=2–1
+|match_CRU_FLU=0–0
+|match_CRU_FOR=1–0
+|match_CRU_GRE=4–1
+|match_CRU_INT=2–1
+|match_CRU_JUV=4–0
+|match_CRU_MIR=2–1
+|match_CRU_PAL=2–1
+|match_CRU_RBB=2–1
+|match_CRU_SAN=1–2
+|match_CRU_SPA=1–0
+|match_CRU_SPO=1–1
+|match_CRU_VAS=1–0
+|match_CRU_VIT=3–1
+
+|match_FLA_CAM=[[Clube de Regatas do Flamengo–Clube Atlético Mineiro rivalry|1–0]]
+|match_FLA_BAH=1–0
+|match_FLA_BOT=0–0
+|match_FLA_CEA=1–0
+|match_FLA_COR=4–0
+|match_FLA_CRU=0–0
+|match_FLA_FLU=[[Fla–Flu|1–0]]
+|match_FLA_FOR=5–0
+|match_FLA_GRE=1–1
+|match_FLA_INT=1–1
+|match_FLA_JUV=6–0
+|match_FLA_MIR=2–1
+|match_FLA_PAL=3–2
+|match_FLA_RBB=3–0
+|match_FLA_SAN=3–2
+|match_FLA_SPA=2–0
+|match_FLA_SPO=3–0
+|match_FLA_VAS=[[Clássico dos Milhões|1–1]]
+|match_FLA_VIT=8–0
+
+|match_FLU_CAM=3–0
+|match_FLU_BAH=2–0
+|match_FLU_BOT=[[Clássico Vovô|2–0]]
+|match_FLU_CEA=1–0
+|match_FLU_COR=0–1
+|match_FLU_CRU=0–2
+|match_FLU_FLA=[[Fla–Flu|2–1]]
+|match_FLU_FOR=2–1
+|match_FLU_GRE=1–0
+|match_FLU_INT=1–0
+|match_FLU_JUV=1–0
+|match_FLU_MIR=1–0
+|match_FLU_PAL=1–2
+|match_FLU_RBB=2–1
+|match_FLU_SAN=1–0
+|match_FLU_SPA=6–0
+|match_FLU_SPO=2–1
+|match_FLU_VAS=2–1
+|match_FLU_VIT=1–1
+
+|match_FOR_CAM=1–0
+|match_FOR_BAH=1–1
+|match_FOR_BOT=0–5
+|match_FOR_CEA=0–1
+|match_FOR_COR=2–1
+|match_FOR_CRU=0–2
+|match_FOR_FLA=1–0
+|match_FOR_FLU=2–0
+|match_FOR_GRE=2–2
+|match_FOR_INT=0–0
+|match_FOR_JUV=5–0
+|match_FOR_MIR=0–1
+|match_FOR_PAL=1–2
+|match_FOR_RBB=3–1
+|match_FOR_SAN=2–3
+|match_FOR_SPA=0–2
+|match_FOR_SPO=1–0
+|match_FOR_VAS=0–2
+|match_FOR_VIT=2–0
+
+|match_GRE_CAM=2–1
+|match_GRE_BAH=1–0
+|match_GRE_BOT=1–1
+|match_GRE_CEA=0–0
+|match_GRE_COR=1–1
+|match_GRE_CRU=0–1
+|match_GRE_FLA=0–2
+|match_GRE_FLU=1–2
+|match_GRE_FOR=2–1
+|match_GRE_INT=[[Grenal|1–1]]
+|match_GRE_JUV=3–1
+|match_GRE_MIR=0–1
+|match_GRE_PAL=3–2
+|match_GRE_RBB=1–1
+|match_GRE_SAN=1–0
+|match_GRE_SPA=2–0
+|match_GRE_SPO=0–1
+|match_GRE_VAS=2–0
+|match_GRE_VIT=3–1
+
+|match_INT_CAM=0–0
+|match_INT_BAH=2–2
+|match_INT_BOT=2–0
+|match_INT_CEA=1–0
+|match_INT_COR=1–1
+|match_INT_CRU=3–0
+|match_INT_FLA=1–3
+|match_INT_FLU=0–2
+|match_INT_FOR=2–1
+|match_INT_GRE=[[Grenal|2–3]]
+|match_INT_JUV=3–1
+|match_INT_MIR=1–1
+|match_INT_PAL=0–1
+|match_INT_RBB=3–1
+|match_INT_SAN=1–1
+|match_INT_SPA=1–2
+|match_INT_SPO=2–0
+|match_INT_VAS=1–1
+|match_INT_VIT=1–0
+
+|match_JUV_CAM=0–1
+|match_JUV_BAH=1–1
+|match_JUV_BOT=1–3
+|match_JUV_CEA=2–1
+|match_JUV_COR=2–1
+|match_JUV_CRU=3–3
+|match_JUV_FLA=0–2
+|match_JUV_FLU=1–1
+|match_JUV_FOR=1–2
+|match_JUV_GRE=0–2
+|match_JUV_INT=1–1
+|match_JUV_MIR=2–2
+|match_JUV_PAL=0–2
+|match_JUV_RBB=1–0
+|match_JUV_SAN=0–3
+|match_JUV_SPA=0–1
+|match_JUV_SPO=2–0
+|match_JUV_VAS=2–0
+|match_JUV_VIT=2–0
+
+|match_MIR_CAM=2–2
+|match_MIR_BAH=5–1
+|match_MIR_BOT=0–0
+|match_MIR_CEA=3–0
+|match_MIR_COR=2–1
+|match_MIR_CRU=1–1
+|match_MIR_FLA=3–3
+|match_MIR_FLU=2–1
+|match_MIR_FOR=1–1
+|match_MIR_GRE=4–1
+|match_MIR_INT=3–1
+|match_MIR_JUV=2–0
+|match_MIR_PAL=2–1
+|match_MIR_RBB=1–1
+|match_MIR_SAN=3–0
+|match_MIR_SPA=3–0
+|match_MIR_SPO=1–0
+|match_MIR_VAS=3–2
+|match_MIR_VIT=1–1
+
+|match_PAL_CAM=3–2
+|match_PAL_BAH=0–1
+|match_PAL_BOT=0–0
+|match_PAL_CEA=2–1
+|match_PAL_COR=[[Derby Paulista|2–0]]
+|match_PAL_CRU=0–0
+|match_PAL_FLA=0–2
+|match_PAL_FLU=0–0
+|match_PAL_FOR=4–1
+|match_PAL_GRE=1–0
+|match_PAL_INT=4–1
+|match_PAL_JUV=4–1
+|match_PAL_MIR=1–1
+|match_PAL_RBB=5–1
+|match_PAL_SAN=[[Clássico da Saudade|2–0]]
+|match_PAL_SPA=[[Choque-Rei|1–0]]
+|match_PAL_SPO=3–0
+|match_PAL_VAS=3–0
+|match_PAL_VIT=0–0
+
+|match_RBB_CAM=2–0
+|match_RBB_BAH=0–3
+|match_RBB_BOT=1–0
+|match_RBB_CEA=2–2
+|match_RBB_COR=2–1
+|match_RBB_CRU=1–0
+|match_RBB_FLA=1–2
+|match_RBB_FLU=4–2
+|match_RBB_FOR=0–1
+|match_RBB_GRE=1–0
+|match_RBB_INT=1–3
+|match_RBB_JUV=1–0
+|match_RBB_MIR=1–0
+|match_RBB_PAL=1–2
+|match_RBB_SAN=2–2
+|match_RBB_SPA=2–2
+|match_RBB_SPO=1–1
+|match_RBB_VAS=0–3
+|match_RBB_VIT=4–0
+
+|match_SAN_CAM=2–0
+|match_SAN_BAH=2–2
+|match_SAN_BOT=0–1
+|match_SAN_CEA=0–0
+|match_SAN_COR=[[Clássico Alvinegro|3–1]]
+|match_SAN_CRU=3–0
+|match_SAN_FLA=1–0
+|match_SAN_FLU=0–0
+|match_SAN_FOR=1–1
+|match_SAN_GRE=1–1
+|match_SAN_INT=1–2
+|match_SAN_JUV=3–1
+|match_SAN_MIR=1–1
+|match_SAN_PAL=[[Clássico da Saudade|1–0]]
+|match_SAN_RBB=1–2
+|match_SAN_SPA=[[San-São|1–0]]
+|match_SAN_SPO=3–0
+|match_SAN_VAS=0–6
+|match_SAN_VIT=0–1
+
+|match_SPA_CAM=2–0
+|match_SPA_BAH=2–0
+|match_SPA_BOT=1–0
+|match_SPA_CEA=0–1
+|match_SPA_COR=[[Clássico Majestoso|2–0]]
+|match_SPA_CRU=1–1
+|match_SPA_FLA=2–2
+|match_SPA_FLU=3–1
+|match_SPA_FOR=0–0
+|match_SPA_GRE=2–1
+|match_SPA_INT=3–0
+|match_SPA_JUV=2–1
+|match_SPA_MIR=0–2
+|match_SPA_PAL=[[Choque-Rei|2–3]]
+|match_SPA_RBB=0–1
+|match_SPA_SAN=[[San-São|2–1]]
+|match_SPA_SPO=0–0
+|match_SPA_VAS=1–3
+|match_SPA_VIT=2–0
+
+|match_SPO_CAM=2–4
+|match_SPO_BAH=0–0
+|match_SPO_BOT=0–1
+|match_SPO_CEA=1–1
+|match_SPO_COR=1–0
+|match_SPO_CRU=0–4
+|match_SPO_FLA=1–5
+|match_SPO_FLU=2–2
+|match_SPO_FOR=0–0
+|match_SPO_GRE=0–4
+|match_SPO_INT=1–1
+|match_SPO_JUV=0–2
+|match_SPO_MIR=1–2
+|match_SPO_PAL=1–2
+|match_SPO_RBB=0–1
+|match_SPO_SAN=2–2
+|match_SPO_SPA=2–2
+|match_SPO_VAS=2–3
+|match_SPO_VIT=1–3
+
+|match_VAS_CAM=1–1
+|match_VAS_BAH=3–1
+|match_VAS_BOT=0–2
+|match_VAS_CEA=2–2
+|match_VAS_COR=2–3
+|match_VAS_CRU=2–0
+|match_VAS_FLA=[[Clássico dos Milhões|0–0]]
+|match_VAS_FLU=2–0
+|match_VAS_FOR=3–0
+|match_VAS_GRE=1–1
+|match_VAS_INT=5–1
+|match_VAS_JUV=1–3
+|match_VAS_MIR=0–2
+|match_VAS_PAL=0–1
+|match_VAS_RBB=0–2
+|match_VAS_SAN=2–1
+|match_VAS_SPA=0–2
+|match_VAS_SPO=3–1
+|match_VAS_VIT=4–3
+
+|match_VIT_CAM=1–0
+|match_VIT_BAH=2–1
+|match_VIT_BOT=0–0
+|match_VIT_CEA=1–0
+|match_VIT_COR=0–1
+|match_VIT_CRU=0–0
+|match_VIT_FLA=1–2
+|match_VIT_FLU=0–1
+|match_VIT_FOR=2–1
+|match_VIT_GRE=1–1
+|match_VIT_INT=1–0
+|match_VIT_JUV=2–2
+|match_VIT_MIR=2–0
+|match_VIT_PAL=2–2
+|match_VIT_RBB=1–0
+|match_VIT_SAN=0–1
+|match_VIT_SPA=1–0
+|match_VIT_SPO=2–2
+|match_VIT_VAS=2–1
+}}
+
+==Season statistics==
+===Top scorers===
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Goals
+|-
+|1
+| align="left" |{{flagicon|BRA}} [[Kaio Jorge]]
+| align="left" |Cruzeiro
+|'''21'''
+|-
+|2
+| align="left" |{{flagicon|URU}} [[Giorgian de Arrascaeta]]
+| align="left" |Flamengo
+|'''18'''
+|-
+|3
+| align="left" |{{flagicon|BRA}} [[Vitor Roque]]
+| align="left" |Palmeiras
+|'''16'''
+|-
+|rowspan="2"|4
+| align="left" |{{flagicon|BRA}} [[Rayan (footballer, born 2006)|Rayan]]
+| align="left" |Vasco da Gama
+|rowspan="2"|'''14'''
+|-
+| align="left" |{{flagicon|ARG}} [[Pablo Vegetti]]
+| align="left" |Vasco da Gama
+|-
+|6
+| align="left" |{{flagicon|BRA}} [[Reinaldo (footballer, born 1989)|Reinaldo]]
+| align="left" |Mirassol
+|'''13'''
+|-
+|rowspan="3"|7
+| align="left" |{{flagicon|BRA}} [[Pedro (footballer, born 1997)|Pedro]]
+| align="left" |Flamengo
+|rowspan="3"|'''12'''
+|-
+| align="left" |{{flagicon|BRA}} [[Carlos Vinícius]]
+| align="left" |Grêmio
+|-
+| align="left" |{{flagicon|ARG}} [[José Manuel López (footballer)|José Manuel López]]
+| align="left" |Palmeiras
+|-
+|rowspan="3"|10
+| align="left" |{{flagicon|BRA}} [[Willian José]]
+| align="left" |Bahia
+|rowspan="3"|'''11'''
+|-
+| align="left" |{{flagicon|BRA}} [[Pedro Raul]]
+| align="left" |Ceará
+|-
+| align="left" |{{flagicon|BRA}} [[Alan Patrick (footballer, born 1991)|Alan Patrick]]
+| align="left" |Internacional
+|}
+<small>Source: [https://www.soccerway.com/brazil/serie-a-betano/standings/#/Yi0LvPEj/top-scorers/ Soccerway]</small>
+
+=== Hat-tricks ===
+{{main|List of Campeonato Brasileiro Série A hat-tricks}}
+{|class="wikitable"
+|-
+!Player
+!For
+!Against
+!Result
+!Date 
+!Ref.
+|-
+| {{flagicon|BRA}} [[Yuri Alberto]]
+| Corinthians
+| Internacional
+| align="center"|4–2 (H)
+| 3 May 2025
+| align="center"|<ref>{{Cite web |url=https://ge.globo.com/futebol/times/corinthians/noticia/2025/05/04/analise-corinthians-tem-noite-magica-em-itaquera-em-reencontro-com-espirito-guerreiro-de-2024.ghtml |title=Análise: Corinthians tem noite mágica em Itaquera em reencontro com espírito guerreiro de 2024 |publisher=[[Grupo Globo|ge]] |language=pt-br |date=3 May 2025 |access-date=3 May 2025}}</ref>
+|-
+| {{flagicon|BRA}} [[Kaio Jorge]]
+| Cruzeiro
+| Grêmio
+| align="center"|4–1 (H)
+| 13 July 2025
+| align="center"|<ref>{{Cite web |url=https://ge.globo.com/futebol/times/cruzeiro/noticia/2025/07/13/kaio-jorge-marca-dois-pelo-cruzeiro-ultrapassa-arrascaeta-e-vira-artilheiro-do-brasileirao.ghtml |title=Kaio Jorge tem hat-trick pelo Cruzeiro, ultrapassa Arrascaeta e vira artilheiro do Brasileirão |publisher=[[Grupo Globo|ge]] |language=pt-br |date=13 July 2025 |access-date=13 July 2025}}</ref>
+|-
+| {{flagicon|BRA}} [[Pedro (footballer, born 1997)|Pedro]]
+| Flamengo
+| Vitória
+| align="center"|8–0 (H)
+| 25 August 2025
+| align="center"|<ref>{{Cite web |url=https://ge.globo.com/rj/futebol/brasileirao-serie-a/jogo/25-08-2025/flamengo-vitoria.ghtml |title=Avassalador, Flamengo atropela o Vitória e impõe a maior goleada da era dos pontos corridos do Brasileirão |publisher=[[Grupo Globo|ge]] |language=pt-br |date=25 August 2025 |access-date=25 August 2025}}</ref>
+|-
+| {{flagicon|BRA}} [[Vitor Roque]]
+| Palmeiras
+| Internacional
+| align="center"|4–1 (H)
+| 13 September 2025
+| align="center"|<ref>{{Cite web |url=https://ge.globo.com/futebol/times/palmeiras/noticia/2025/09/13/vitor-roque-celebra-hat-trick-perfeito-no-palmeiras-de-direita-de-esquerda-e-de-cabeca.ghtml |title=Vitor Roque celebra "hat-trick perfeito" no Palmeiras: "De direita, de esquerda e de cabeça" |publisher=[[Grupo Globo|ge]] |language=pt-br |date=13 September 2025 |access-date=14 September 2025}}</ref>
+|-
+| {{flagicon|BRA}} [[Carlos Vinícius]]
+| Grêmio
+| Juventude
+| align="center"|3–1 (H)
+| 26 October 2025
+| align="center"|<ref>{{Cite web |url=https://ge.globo.com/rs/futebol/brasileirao-serie-a/jogo/26-10-2025/gremio-juventude.ghtml |title=Com três de Carlos Vinicius, Grêmio vence o Juventude e se recupera de goleada |publisher=[[Grupo Globo|ge]] |language=pt-br |date=26 October 2025 |access-date=26 October 2025}}</ref>
+|-
+| {{flagicon|BRA}} [[Deyverson]]
+| Fortaleza
+| Atlético Mineiro
+| align="center"|3–3 (A)
+| 12 November 2025
+| align="center"|<ref>{{Cite web |url=https://ge.globo.com/mg/futebol/brasileirao-serie-a/jogo/12-11-2025/atletico-mg-fortaleza.ghtml |title=Com hat-trick de Deyverson, Fortaleza busca empate contra Atlético-MG |publisher=[[Grupo Globo|ge]] |language=pt-br |date=12 November 2025 |access-date=26 November 2025}}</ref>
+|-
+| {{flagicon|BRA}} [[Neymar]]
+| Santos
+| Juventude
+| align="center"|3–0 (A)
+| 3 December 2025
+| align="center"|<ref>{{Cite web |url=https://ge.globo.com/rs/futebol/brasileirao-serie-a/jogo/03-12-2025/juventude-santos.ghtml |title=Neymar faz hat-trick, Santos vence Juventude e se aproxima de permanência na Série A |publisher=[[Grupo Globo|ge]] |language=pt-br |date=3 December 2025 |access-date=3 December 2025}}</ref>
+|}
+
+===Top assists===
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Assists
+|-
+|1
+| align="left" |{{flagicon|URU}} [[Giorgian de Arrascaeta]]
+| align="left" |Flamengo
+|'''14'''
+|-
+|rowspan="2"|2
+| align="left" |{{flagicon|BRA}} [[Kaio Jorge]]
+| align="left" |Cruzeiro
+|rowspan="2"|'''8'''
+|-
+| align="left" |{{flagicon|BRA}} [[Paulo Henrique (footballer, born July 1996)|Paulo Henrique]]
+| align="left" |Vasco da Gama
+|-
+|rowspan="6"|4
+| align="left" |{{flagicon|BRA}} [[Matheus Pereira (footballer, born 1996)|Matheus Pereira]]
+| align="left" |Cruzeiro
+|rowspan="6"|'''7'''
+|-
+| align="left" |{{flagicon|BRA}} [[Alan Patrick (footballer, born 1991)|Alan Patrick]]
+| align="left" |Internacional
+|-
+| align="left" |{{flagicon|BRA}} [[Maurício (footballer, born 2001)|Maurício]]
+| align="left" |Palmeiras
+|-
+| align="left" |{{flagicon|BRA}} [[Jhon Jhon]]
+| align="left" |Red Bull Bragantino
+|-
+| align="left" |{{flagicon|BRA}} [[Guilherme (footballer, born 1995)|Guilherme]]
+| align="left" |Santos
+|-
+| align="left" |{{flagicon|ITA}} [[Lucas Piton]]
+| align="left" |Vasco da Gama
+|-
+|rowspan="8"|10
+| align="left" |{{flagicon|BRA}} [[Ademir (footballer, born 1995)|Ademir]]
+| align="left" |Bahia
+|rowspan="8"|'''6'''
+|-
+| align="left" |{{flagicon|BRA}} [[Willian José]]
+| align="left" |Bahia
+|-
+| align="left" |{{flagicon|ARG}} [[Lucas Mugni]]
+| align="left" |Ceará
+|-
+| align="left" |{{flagicon|BRA}} [[William (footballer, born 1995)|William]]
+| align="left" |Cruzeiro
+|-
+| align="left" |{{flagicon|BRA}} [[Pedro (footballer, born 1997)|Pedro]]
+| align="left" |Flamengo
+|-
+| align="left" |{{flagicon|ARG}} [[Cristian Pavón]]
+| align="left" |Grêmio
+|-
+| align="left" |{{flagicon|BRA}} [[Reinaldo (footballer, born 1989)|Reinaldo]]
+| align="left" |Mirassol
+|-
+| align="left" |{{flagicon|BRA}} [[Lucas Lima (footballer, born 1990)|Lucas Lima]]
+| align="left" |Sport
+|}
+<small>Source: [https://www.soccerway.com/brazil/serie-a-betano/standings/#/Yi0LvPEj/top-scorers/ Soccerway]</small>
+
+===Clean sheets===
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Clean<br />sheets
+|-
+|1
+| align="left" |{{flagicon|ARG}} [[Agustín Rossi (footballer)|Agustín Rossi]]
+| align="left" |Flamengo
+|'''18'''
+|-
+|2
+| align="left" |{{flagicon|BRA}} [[Fábio (footballer, born 1980)|Fábio]]
+| align="left" |Fluminense
+|'''16'''
+|-
+|3
+| align="left" |{{flagicon|BRA}} [[Cássio (footballer, born 1987)|Cássio]]
+| align="left" |Cruzeiro
+|'''15'''
+|-
+|rowspan="2"|4
+| align="left" |{{flagicon|BRA}} [[Everson (footballer, born 1990)|Everson]]
+| align="left" |Atlético Mineiro
+|rowspan="2"|'''12'''
+|-
+| align="left" |{{flagicon|BRA}} [[Rafael (footballer, born 1989)|Rafael]]
+| align="left" |São Paulo
+|-
+|6
+| align="left" |{{flagicon|BRA}} [[Walter (footballer, born 1987)|Walter]]
+| align="left" |Mirassol
+|'''11'''
+|-
+|7
+| align="left" |{{flagicon|BRA}} [[Gabriel Brazão]]
+| align="left" |Santos
+|'''10'''
+|-
+|rowspan="5"|8
+| align="left" |{{flagicon|BRA}} [[Ronaldo (footballer, born August 1996)|Ronaldo]]
+| align="left" |Bahia
+|rowspan="5"|'''9'''
+|-
+| align="left" |{{flagicon|BRA}} [[John (footballer)|John]]
+| align="left" |Botafogo
+|-
+| align="left" |{{flagicon|BRA}} [[Hugo Souza]]
+| align="left" |Corinthians
+|-
+| align="left" |{{flagicon|BRA}} [[Weverton (footballer, born 1987)|Weverton]]
+| align="left" |Palmeiras
+|-
+| align="left" |{{flagicon|BRA}} [[Cleiton (footballer, born 1997)|Cleiton]]
+| align="left" |Red Bull Bragantino
+|}
+<small>Source: [https://fbref.com/en/comps/24/keepers/Serie-A-Stats#all_stats_keeper FBref.com]</small>
+
+==Awards==
+===Monthly awards===
+{| class="wikitable"
+|-
+!rowspan="2"|Month
+!colspan="2"|Player of the month
+!rowspan="2"|Ref.
+|-
+!Player
+!Club
+|-
+|April
+| {{flagicon|URU}} [[Giorgian de Arrascaeta]]
+|Flamengo
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/reel/DJVHghXvp0H/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA== |title=Com 6 jogos, 6 gols e 3 assistências, o jogador @betano_brasil do mês de maio foi o craque do @flamengo, @g10dearrascaeta |website=Brasileirão Instagram |date=7 May 2025 |language=pt-br}}</ref>
+|-
+|May
+| {{flagicon|BRA}} [[Kaio Jorge]]
+|Cruzeiro
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/reel/DKuFpw4sXQv/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==|title=🏆 Jogador do Mês de Maio! Ele brilhou, decidiu e fez a diferença! Kaio Jorge, do Cruzeiro, é o Craque do Mês no Brasileirão Betano! 💙⚽️ Merecimento total pela fase iluminada com a camisa celeste! 👏🔥 |website=Brasileirão Instagram |date=10 June 2025 |language=pt-br}}</ref>
+|-
+|June
+|colspan="3"|Not awarded
+|-
+|July
+| {{flagicon|BRA}} [[Kaio Jorge]]
+|Cruzeiro
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/reel/DNRIm8uvR7I/?utm_source=ig_web_copy_link |title=Ele decidiu! 💥 🦊 Kaio Jorge teve um julho perfeito: marcou 5 vezes e ainda deu 2 assistências em 4 jogos. O camisa 9 do Cruzeiro é o Jogador do Mês Betano! |website=Brasileirão Instagram |date=12 August 2025 |language=pt-br}}</ref>
+|-
+|August
+| {{flagicon|URU}} [[Giorgian de Arrascaeta]]
+|Flamengo
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/reel/DOeHgyGkYd-/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==|title=🔥 CRAQUE DO MÊS DE AGOSTO! 🫵 Com 3 gols e 5 assistências em 5 jogos, De Arrascaeta, do @flamengo, comandou o ataque rubro-negro com categoria! Maestro em campo! 🎩🔴⚫ |website=Brasileirão Instagram |date=14 September 2025 |language=pt-br}}</ref>
+|-
+|September
+| {{flagicon|BRA}} [[Vitor Roque]]
+|Palmeiras
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/reel/DPi4NspDyfZ/?utm_source=ig_web_copy_link |title=🏆 Destaque de Setembro no Brasileirão: Vitor Roque – Palmeiras! ⚽💚 Com gols decisivos, presença marcante e entregando tudo em campo, ele brilhou e levou para casa o prêmio de Jogador do Mês. 🌟 |website=Brasileirão Instagram |date=8 October 2025 |language=pt-br}}</ref>
+|-
+|October
+| {{flagicon|BRA}} [[Vitor Roque]]
+|Palmeiras
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/p/DRcUf7QEYBt/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA== |title=MERECIDO DEMAIS! ⭐️ Vitor Roque foi eleito o Craque do Mês Betano! |website=Brasileirão Instagram |date=24 November 2025 |language=pt-br}}</ref>
+|-
+|November
+| {{flagicon|URU}} [[Giorgian de Arrascaeta]]
+|Flamengo
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/reel/DSXYNaFkbpG/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA== |title=O mês virou, o destaque ficou. Arrascaeta, Jogador do Mês de novembro. 🔥 |website=Brasileirão Instagram |date=17 December 2025 |language=pt-br}}</ref>
+|-
+|}
+
+{| class="wikitable"
+|-
+!rowspan="2"|Month
+!colspan="2"|Goalkeeper of the month
+!rowspan="2"|Ref.
+|-
+!Player
+!Club
+|-
+|April
+| {{flagicon|BRA}} [[Weverton (footballer, born 1987)|Weverton]]
+|Palmeiras
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/reel/DJVHTAwPDRV/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA== |title=WEVERTON É O NOME DELE! Com 6 jogos, 16 defesas e 3 clean sheets, o goleiro @betano_brasil do mês de maio foi o PAREDÃO do @palmeiras, Weverton! 🧤 |website=Brasileirão Instagram |date=7 May 2025 |language=pt-br}}</ref>
+|-
+|May
+| {{flagicon|ARG}} [[Agustín Rossi (footballer)|Agustín Rossi]]
+|Flamengo
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/reel/DKuPHuAsWsY/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA== |title=Goleiro do Mês de Maio! Paredão rubro-negro! Rossi, do Flamengo, foi o grande destaque entre os goleiros no Brasileirão Betano! 🔴⚫️ Defesas decisivas, segurança lá atrás e muita raça! Merecido demais! 👏🔥 |website=Brasileirão Instagram |date=10 June 2025 |language=pt-br}}</ref>
+|-
+|June
+|colspan="3"|Not awarded
+|-
+|July
+| {{flagicon|ARG}} [[Agustín Rossi (footballer)|Agustín Rossi]]
+|Flamengo
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/reel/DNRIZMdvkVn/?utm_source=ig_web_copy_link |title=Paredão Rubro-Negro! 🔥🧤 Agustín Rossi brilhou no mês de julho: 5 jogos, 8 defesas e 3 partidas sem sofrer gols. O paredão do Mengo é o Goleiro do Mês Betano do Brasileirão! |website=Brasileirão Instagram |date=11 September 2025 |language=pt-br}}</ref>
+|-
+|August
+| {{flagicon|BRA}} [[Walter (footballer, born 1987)|Walter]]
+|Mirassol
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/reel/DOeHXU6kRbx/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA== |title=🏆 GOLEIRO DO MÊS DE AGOSTO O paredão Walter, do @mirassolfc, foi o grande destaque no segundo turno do Brasileirão Betano! 📊 5 jogos 🛡️ 18 defesas 🧱 1 jogo sem sofrer gols |website=Brasileirão Instagram |date=11 September 2025 |language=pt-br}}</ref>
+|-
+|September
+| {{flagicon|ARG}} [[Agustín Rossi (footballer)|Agustín Rossi]]
+|Flamengo
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/reel/DPi7jdCj1PD/?utm_source=ig_web_copy_link |title=Paredão Rubro-Negro! 🧤🚫 Muralha de Setembro no Brasileirão: Rossi – Flamengo! 🔴⚫ Com defesas espetaculares e segurança absoluta debaixo das traves, ele foi eleito o Goleiro do Mês. 🔒🔥 |website=Brasileirão Instagram |date=8 October 2025 |language=pt-br}}</ref>
+|-
+|October
+| {{flagicon|ARG}} [[Agustín Rossi (footballer)|Agustín Rossi]]
+|Flamengo
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/reel/DQxmf7WETkW/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA== |title=🏆 GOLEIRO DO MÊS DE OUTUBRO O paredão Rossi, do @flamengo, foi o grande destaque esse mês no Brasileirão Betano! 📊 5 jogos 🛡️ 19 defesas 🧱 2 jogos sem sofrer gols |website=Brasileirão Instagram |date=11 November 2025 |language=pt-br}}</ref>
+|-
+|November
+| {{flagicon|ARG}} [[Agustín Rossi (footballer)|Agustín Rossi]]
+|Flamengo
+| align="center"|<ref>{{cite web|url=https://www.instagram.com/reel/DSXYBj7kS9D/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ== |title=á em dezembro, relembramos quem se destacou em novembro. Goleiro do Mês: Rossi 🏆 |website=Brasileirão Instagram |date=17 December 2025 |language=pt-br}}</ref>
+|-
+|}
+
+===Season awards===
+{| class="wikitable" style="text-align:center"
+|-
+! colspan="8" | [[Prêmio Craque do Brasileirão#Team of the Year|Série A Team of the Year]]<ref>{{cite web|url=https://ge.globo.com/futebol/brasileirao-serie-a/noticia/2025/12/08/selecao-do-brasileirao-2025-veja-premiados.ghtml |title=Seleção do Brasileirão 2025: Flamengo e Cruzeiro dominam escalação; veja premiados |website=GloboEsporte |date=8 December 2025 |language=pt |archive-date=9 December 2025 |archive-url=https://archive.today/20251209035010/https://ge.globo.com/futebol/brasileirao-serie-a/noticia/2025/12/08/selecao-do-brasileirao-2025-veja-premiados.ghtml |url-status=live }}</ref>
+|-
+!Goalkeeper
+| colspan="7" | {{flagicon|ARG}} [[Agustín Rossi (footballer)|Agustín Rossi]] (Flamengo)
+|-
+!Defenders
+| colspan="3" | {{flagicon|BRA}} [[Paulo Henrique (footballer, born July 1996)|Paulo Henrique]] (Vasco da Gama)
+| colspan="2" | {{flagicon|BRA}} [[Fabrício Bruno]] (Cruzeiro)
+| {{flagicon|BRA}} [[Léo Pereira (footballer, born 1996)|Léo Pereira]] (Flamengo)
+| {{flagicon|BRA}} [[Reinaldo (footballer, born 1989)|Reinaldo]] (Mirassol)
+|-
+!Midfielders
+| colspan="3" | {{flagicon|BRA}} [[Matheus Pereira (footballer, born 1996)|Matheus Pereira]] (Cruzeiro)
+| {{flagicon|ITA}} [[Jorginho (footballer, born December 1991)|Jorginho]] (Flamengo)
+| colspan="2" | {{flagicon|ARG}} [[Lucas Romero]] (Cruzeiro)
+| {{flagicon|URU}} '''[[Giorgian de Arrascaeta]]''' (Flamengo)
+|-
+!Forwards
+| colspan="5" | {{flagicon|BRA}} [[Kaio Jorge]] (Cruzeiro)
+| colspan="2" | {{flagicon|BRA}} [[Vitor Roque]] (Palmeiras)
+|}
+Player marked '''bold''' won the "Best Player of the season award".
+
+==See also==
+* [[2025 Campeonato Brasileiro Série B]]
+* [[2025 Campeonato Brasileiro Série C]]
+* [[2025 Campeonato Brasileiro Série D]]
+
+==References==
+{{Reflist}}
+
+{{Campeonato Brasileiro Série A}}
+{{2025 in Brazilian football}}
+{{2025 in South American football (CONMEBOL)}}
+
+{{DEFAULTSORT:2025 Campeonato Brasileiro Serie A}}
+[[Category:2025 in Brazilian football leagues|1]]
+[[Category:2025 in South American football leagues|Brazil]]
+[[Category:Campeonato Brasileiro Série A seasons]]

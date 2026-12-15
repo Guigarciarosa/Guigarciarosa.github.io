@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Técnicos estrangeiros no Brasileirão</title>
+<meta name="description" content="Técnico estrangeiro ganha mais ou só pega o melhor elenco? Todos os técnicos da Série A de 2019 a 2026, com força do elenco medida pelas odds de fechamento.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+<script src="../../assets/app.js"></script>
+<script src="../../assets/vendor/echarts.min.js"></script>
+<style>
+  /* só desta página: veredito, chips de força, tabela ordenável */
+  .verdict { display: flex; flex-direction: column; gap: 10px; }
+  .verdict .q { font-weight: 600; font-size: 1.02rem; }
+  .verdict .tag-v { align-self: flex-start; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px;
+    border: 1px solid var(--border); background: var(--surface-2); color: var(--text-primary); }
+  .verdict .value { font-size: 2rem; }
+  .grp-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: 0; }
+  .rank { display: inline-block; min-width: 30px; text-align: center; font-size: 12px; font-weight: 600; padding: 1px 7px;
+    border-radius: 6px; background: var(--surface-2); color: var(--text-secondary); }
+  .rank.top { background: var(--text-primary); color: var(--bg); }
+  th.sort { cursor: pointer; user-select: none; }
+  th.sort::after { content: " ↕"; color: var(--text-muted); font-weight: 400; }
+  th.sort.asc::after { content: " ↑"; } th.sort.desc::after { content: " ↓"; }
+  .cmp { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+  @media (max-width: 760px) { .cmp { grid-template-columns: minmax(0, 1fr); } }
+  .chart { overflow: hidden; }
+  /* tabelas largas dentro do grid: a coluna não pode crescer além da tela */
+  @media (max-width: 760px) { .grid-2 { grid-template-columns: minmax(0, 1fr); } }
+  .cmp-row { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, 1fr); gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--border);
+    font-variant-numeric: tabular-nums; align-items: baseline; }
+  .cmp-row:last-child { border-bottom: 0; }
+  .cmp-row span:first-child { color: var(--text-secondary); font-size: 14px; }
+  .cmp-row b { text-align: right; overflow-wrap: anywhere; }
+  .cmp-head { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, 1fr); gap: 12px; font-size: 13px; color: var(--text-muted); padding-bottom: 6px; }
+  .cmp-head span:not(:first-child) { text-align: right; }
+  @media (max-width: 600px) { .cmp-row span:first-child { font-size: 13px; } .cmp-row b { font-size: 14px; } }
+  .chk { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--text-secondary); white-space: nowrap; }
+  .note { font-size: 13px; color: var(--text-muted); margin-top: 10px; }
+  .test-ok { color: var(--series-3); font-weight: 700; }
+  .test-no { color: var(--series-2); font-weight: 700; }
+  .star { width: 100%; height: auto; }
+  .star text { font: 12px var(--font); fill: var(--text-primary); }
+  .star .sub { font-size: 10.5px; fill: var(--text-muted); }
+  .star rect { fill: var(--surface-1); stroke: var(--border); }
+  .star rect.fato { fill: var(--surface-2); stroke: var(--text-muted); }
+  .star line { stroke: var(--text-muted); }
+  /* fotos dos técnicos (Wikimedia Commons); sem foto livre, as iniciais no lugar */
+  .av { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; flex: none; vertical-align: middle;
+    margin-right: 8px; box-shadow: 0 0 0 2px var(--surface-1), 0 0 0 4px var(--av-cor, var(--border)); background: var(--surface-2) center/cover;
+    font-size: 10px; font-weight: 700; color: var(--text-secondary); }
+  .av.g { width: 52px; height: 52px; font-size: 16px; margin: 0 0 8px; box-shadow: 0 0 0 2px var(--surface-1), 0 0 0 5px var(--av-cor, var(--border)); }
+  .cmp-head span:not(:first-child) { display: flex; flex-direction: column; align-items: flex-end; }
+  .filterbar .wrap > * { flex: none; white-space: nowrap; }   /* no celular a barra rola de lado em vez de espremer os botões */
+  details.creditos summary { cursor: pointer; font-weight: 600; }
+  details.creditos ul { columns: 2 280px; padding-left: 18px; margin: 12px 0 0; }
+  details.creditos li { break-inside: avoid; margin-bottom: 4px; }
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="../../"><span class="mono">GD</span>Guilherme Dias</a>
+  <nav class="nav-links">
+    <a href="#veredito">Veredito</a>
+    <a href="#elenco" class="hide-sm">Elenco x resultado</a>
+    <a href="#comparador">Comparador</a>
+    <a href="#clubes" class="hide-sm">Clubes</a>
+    <a href="#bastidores" class="hide-sm">Como foi feito</a>
+    <a href="../../docs.html?doc=projeto-2" class="hide-sm">Docs</a>
+  </nav>
+  <button class="theme-btn" onclick="alternarTema()" aria-label="Alternar tema">◐</button>
+</div></header>
+
+<!-- Os textos desta página ficam em textos.md: cada data-t="chave" puxa o bloco "## chave" de lá. -->
+<main>
+<section class="hero" style="padding-bottom:28px"><div class="wrap">
+  <div class="eyebrow" data-t="hero.eyebrow"></div>
+  <h1 data-t="hero.titulo"></h1>
+  <p class="lead" data-t="hero.texto"></p>
+  <div class="tags" style="margin-top:16px">
+    <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">DuckDB</span><span class="tag">Modelo estrela</span><span class="tag">ASOF JOIN</span><span class="tag">Qualidade de dados</span><span class="tag">ECharts</span>
+  </div>
+  <p style="margin-top:16px"><span class="badge"><span class="led"></span><span id="motor">carregando…</span></span></p>
+  <div class="grid grid-4" id="numeros" style="margin-top:28px"></div>
+</div></section>
+
+<section id="evolucao" style="padding-top:36px"><div class="wrap story">
+  <div>
+    <div class="eyebrow" style="color:var(--series-2)" data-t="evolucao.eyebrow"></div>
+    <div class="big-number" id="evo-num">–</div>
+    <p class="lead" id="evo-txt"></p>
+  </div>
+  <div class="card">
+    <p class="chart-title" data-t="grafico.evolucao.titulo"></p>
+    <p class="chart-sub" data-t="grafico.evolucao.sub"></p>
+    <div id="ch-evolucao" class="chart" role="img" aria-label="Número de técnicos estrangeiros por temporada"></div>
+  </div>
+</div></section>
+
+<section id="veredito"><div class="wrap">
+  <h2 data-t="veredito.titulo"></h2>
+  <p class="muted" data-t="veredito.intro"></p>
+  <div class="grid grid-3" id="vereditos" style="margin-top:20px"></div>
+</div></section>
+
+<div class="filterbar"><div class="wrap">
+  <span class="small muted" data-t="filtro.ver"></span>
+  <div class="seg" id="filtro" role="group" aria-label="Filtrar por nacionalidade">
+    <button data-f="todos" aria-pressed="true"><span data-t="filtro.todos"></span></button>
+    <button data-f="est"><span class="dot" style="background:var(--series-2)"></span><span data-t="filtro.est"></span></button>
+    <button data-f="br"><span class="dot" style="background:var(--series-1)"></span><span data-t="filtro.br"></span></button>
+  </div>
+  <span class="small muted" style="margin-left:6px" data-t="filtro.regua"></span>
+  <div class="seg" id="regua" role="group" aria-label="Medida da força do elenco">
+    <button data-r="valor" aria-pressed="true"><span data-t="filtro.valor"></span></button>
+    <button data-r="odds"><span data-t="filtro.odds"></span></button>
+  </div>
+  <label class="chk"><input type="checkbox" id="semTop"> <span data-t="filtro.semtop"></span></label>
+</div></div>
+
+<section id="elenco" style="padding-top:36px"><div class="wrap">
+  <h2 data-t="elenco.titulo"></h2>
+  <p class="muted" style="max-width:72ch" data-t="elenco.intro"></p>
+  <div class="grid grid-4" id="kpis" style="margin-top:20px"></div>
+  <div class="card" style="margin-top:18px">
+    <p class="chart-title" data-t="grafico.dispersao.titulo"></p>
+    <p class="chart-sub" id="sub-scatter"></p>
+    <div id="ch-scatter" class="chart tall" role="img" aria-label="Valor do elenco contra pontos por jogo, uma bolinha por técnico em cada clube"></div>
+  </div>
+  <div class="grid grid-2" style="margin-top:18px">
+    <div class="card">
+      <p class="chart-title" id="tit-faixa"></p>
+      <p class="chart-sub" id="sub-faixa"></p>
+      <div id="ch-faixa" class="chart" role="img" aria-label="Desempenho por nível de elenco"></div>
+    </div>
+    <div class="card">
+      <p class="chart-title" data-t="grafico.titulos.titulo"></p>
+      <p class="chart-sub" id="sub-titulos"></p>
+      <div id="ch-titulos" class="chart" role="img" aria-label="Taças por posição do campeão no ranking de elenco"></div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:18px">
+    <p class="chart-title" data-t="grafico.valor_temp.titulo"></p>
+    <p class="chart-sub" data-t="grafico.valor_temp.sub"></p>
+    <div id="ch-valor-temp" class="chart" role="img" aria-label="Valor médio do elenco por grupo e temporada"></div>
+  </div>
+  <p class="note" data-t="elenco.nota"></p>
+</div></section>
+
+<section id="titulos-sec"><div class="wrap">
+  <h2 id="tit-tacas"></h2>
+  <p class="muted" data-t="tacas.intro"></p>
+  <div class="table-wrap" style="max-height:460px;margin-top:16px"><table id="tab-titulos"></table></div>
+</div></section>
+
+<section id="duracao"><div class="wrap">
+  <h2 data-t="duracao.titulo"></h2>
+  <p class="muted" id="dur-txt"></p>
+  <div class="grid grid-2" style="margin-top:18px">
+    <div class="card">
+      <p class="chart-title" data-t="grafico.duracao.titulo"></p>
+      <p class="chart-sub" data-t="grafico.duracao.sub"></p>
+      <div id="ch-duracao" class="chart" role="img" aria-label="Distribuição da duração dos trabalhos"></div>
+    </div>
+    <div class="card">
+      <p class="chart-title" data-t="grafico.temporada.titulo"></p>
+      <p class="chart-sub" data-t="grafico.temporada.sub"></p>
+      <div id="ch-temporada" class="chart" role="img" aria-label="Pontos além do esperado por temporada"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="comparador"><div class="wrap">
+  <h2 data-t="comparador.titulo"></h2>
+  <p class="muted" data-t="comparador.intro"></p>
+  <div class="controls">
+    <label><span data-t="comparador.tecA"></span><select id="tecA"></select></label>
+    <label><span data-t="comparador.tecB"></span><select id="tecB"></select></label>
+  </div>
+  <div class="card" id="cmp"></div>
+  <div class="cmp" style="margin-top:18px">
+    <div><h3 id="cmpA-t"></h3><div class="table-wrap"><table id="cmpA"></table></div></div>
+    <div><h3 id="cmpB-t"></h3><div class="table-wrap"><table id="cmpB"></table></div></div>
+  </div>
+</div></section>
+
+<section id="clubes"><div class="wrap">
+  <h2 data-t="clubes.titulo"></h2>
+  <p class="muted" data-t="clubes.intro"></p>
+  <div class="controls"><label><span data-t="clubes.clube"></span><select id="clube"></select></label></div>
+  <div class="card">
+    <p class="chart-title" data-t="grafico.gantt.titulo"></p>
+    <div id="ch-gantt" class="chart" role="img" aria-label="Linha do tempo dos técnicos do clube"></div>
+  </div>
+  <div class="table-wrap" style="max-height:440px;margin-top:18px"><table id="tab-clubes"></table></div>
+</div></section>
+
+<section id="tecnicos"><div class="wrap">
+  <h2 data-t="tecnicos.titulo"></h2>
+  <p class="muted" data-t="tecnicos.intro"></p>
+  <div class="table-wrap" style="max-height:520px;margin-top:14px"><table id="tab-tecnicos"></table></div>
+</div></section>
+
+<section id="bastidores"><div class="wrap">
+  <div class="eyebrow" data-t="bastidores.eyebrow"></div>
+  <h2 data-t="bastidores.titulo"></h2>
+  <p class="lead" data-t="bastidores.texto"></p>
+  <div class="flow" style="margin-top:24px">
+    <div class="card step"><div class="n" data-t="passo1.n"></div><h3 data-t="passo1.titulo"></h3><p class="small muted" data-t="passo1.texto"></p></div>
+    <div class="card step"><div class="n" data-t="passo2.n"></div><h3><span class="medal" style="background:#b0793c"></span><span data-t="passo2.titulo"></span></h3><p class="small muted" data-t="passo2.texto"></p></div>
+    <div class="card step"><div class="n" data-t="passo3.n"></div><h3><span class="medal" style="background:#a3a6ad"></span><span data-t="passo3.titulo"></span></h3><p class="small muted" data-t="passo3.texto"></p></div>
+    <div class="card step"><div class="n" data-t="passo4.n"></div><h3><span class="medal" style="background:#d8b04a"></span><span data-t="passo4.titulo"></span></h3><p class="small muted" data-t="passo4.texto"></p></div>
+  </div>
+  <div class="grid grid-2" style="margin-top:28px">
+    <div class="card">
+      <h3 data-t="estrela.titulo"></h3>
+      <svg class="star" viewBox="0 0 520 300" role="img" aria-label="Diagrama do modelo estrela">
+        <line x1="260" y1="80" x2="100" y2="40"/><line x1="260" y1="80" x2="420" y2="40"/>
+        <line x1="260" y1="80" x2="260" y2="160"/><line x1="260" y1="160" x2="100" y2="250"/>
+        <line x1="260" y1="160" x2="420" y2="250"/><line x1="260" y1="160" x2="100" y2="160"/><line x1="260" y1="160" x2="420" y2="160"/>
+        <rect x="20" y="18" width="160" height="44" rx="8"/><text x="100" y="38" text-anchor="middle">dim_tecnico</text><text class="sub" x="100" y="53" text-anchor="middle">nome, país, estrangeiro</text>
+        <rect x="340" y="18" width="160" height="44" rx="8"/><text x="420" y="38" text-anchor="middle">dim_clube</text><text class="sub" x="420" y="53" text-anchor="middle">nome, UF</text>
+        <rect class="fato" x="180" y="58" width="160" height="44" rx="8"/><text x="260" y="78" text-anchor="middle">fato_passagem</text><text class="sub" x="260" y="93" text-anchor="middle">início, fim, dias, interino</text>
+        <rect class="fato" x="180" y="138" width="160" height="44" rx="8"/><text x="260" y="158" text-anchor="middle">fato_jogo</text><text class="sub" x="260" y="173" text-anchor="middle">pontos, odds, pts esperados</text>
+        <rect x="20" y="138" width="160" height="44" rx="8"/><text x="100" y="158" text-anchor="middle">dim_temporada</text><text class="sub" x="100" y="173" text-anchor="middle">2019–2026</text>
+        <rect x="340" y="138" width="160" height="44" rx="8"/><text x="420" y="158" text-anchor="middle">dim_forca_temporada</text><text class="sub" x="420" y="173" text-anchor="middle">valor do elenco, odds, ranking</text>
+        <rect class="fato" x="20" y="228" width="160" height="44" rx="8"/><text x="100" y="248" text-anchor="middle">fato_titulo</text><text class="sub" x="100" y="263" text-anchor="middle">competição, data, técnico</text>
+        <rect x="340" y="228" width="160" height="44" rx="8"/><text x="420" y="248" text-anchor="middle">dim_competicao</text><text class="sub" x="420" y="263" text-anchor="middle">nacional, continental</text>
+      </svg>
+      <p class="small muted" data-t="estrela.legenda"></p>
+    </div>
+    <div class="card">
+      <h3 data-t="testes.titulo"></h3>
+      <div class="table-wrap"><table id="testes"></table></div>
+    </div>
+  </div>
+
+  <div class="grid grid-2" style="margin-top:18px">
+    <div class="card">
+      <h3 data-t="fontes.titulo"></h3>
+      <div class="table-wrap"><table id="fontes"></table></div>
+    </div>
+    <div class="card">
+      <h3 data-t="limites.titulo"></h3>
+      <ul class="small muted" style="padding-left:18px;margin:0" data-t="limites.lista"></ul>
+      <p class="small" style="margin-top:16px"><a href="../../docs.html?doc=projeto-2">Documentação completa →</a> · <a href="https://github.com/guigarciarosa/guigarciarosa.github.io/tree/main/engenharia/tecnicos-estrangeiros">Código do pipeline →</a> · <a href="../../data/tecnicos_estrangeiros.json">Dados (JSON) →</a></p>
+    </div>
+  </div>
+  <details class="card creditos" style="margin-top:18px">
+    <summary data-t="fotos.titulo"></summary>
+    <p class="small muted" id="fotos-txt" style="margin-top:10px"></p>
+    <ul class="small muted" id="fotos-lista"></ul>
+  </details>
+</div></section>
+</main>
+
+<footer><div class="wrap" id="rodape"></div></footer>
+
+<script src="dashboard.js"></script>
+</body>
+</html>
